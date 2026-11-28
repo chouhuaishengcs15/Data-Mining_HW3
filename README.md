@@ -51,10 +51,8 @@ Data-Mining-HW3/
 
 ## 共用連結
 
-- GitHub 專案：待補
-- 書面共筆：待補
-- 共用簡報（製作版）：待補
-- 共用簡報（最終版）：待補
+- 書面共筆：https://docs.google.com/document/d/12vj4P7DeJq8rVH8796skxEE2C1wZGfbnRmtb-KZIHLw/edit?usp=sharing
+- 共用簡報：https://docs.google.com/presentation/d/1dRE76-iMDRVtxC_fB9vciPOfg0AEJIrUYgIaJdpuIl8/edit?usp=sharing
 - Overleaf：待補
 
 ## 共同協作
