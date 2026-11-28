@@ -26,7 +26,7 @@
 
 ## 連結與最終檔案
 
-- 共用簡報（製作版）：待補
+- 共用簡報（製作版）：https://docs.google.com/presentation/d/1dRE76-iMDRVtxC_fB9vciPOfg0AEJIrUYgIaJdpuIl8/edit?usp=sharing
 - 共用簡報（最終版）：待補
 - 最終檔名：`HW3_G03_presentation.pptx`（或 `.pdf`，完成後放在本資料夾）
 

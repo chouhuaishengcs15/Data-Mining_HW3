@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large or temporary artifacts (commit only what the team agrees to share)
+*.zip
+*.ckpt
+*.pt
+*.pth
+*.h5
+cache/
+tmp/

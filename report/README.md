@@ -24,6 +24,22 @@
 | AI Usage Statement | I1、全員 |
 | References | W1、全員 |
 
+## 配分（滿分 100，佔 HW3 成績 70%）
+
+| 章節 | 配分 |
+|---|---|
+| Abstract & §1 Introduction | 7 |
+| §2 Related Work | 6 |
+| §3 Task Definition & Data | 12 |
+| §4 Data Processing | 12 |
+| §5 Method | 13 |
+| §6 Experimental Setup（§6.1 5 分、§6.2 5 分） | 10 |
+| §7 Results（§7.1 8 分、§7.2 10 分） | 18 |
+| §8 Analysis（§8.1 7 分、§8.2 7 分） | 14 |
+| §9 Conclusion & Limitations | 5 |
+| Contributions of Each Member（含 AI 使用聲明） | 3 |
+| References | 不計頁數 |
+
 ## 協作方式
 
 沿用 HW2 的方式，各自在共用文件完成負責章節，附圖表、來源與對應實驗結果；內容確認後，由 I1 整理到 Overleaf，完成排版並匯出 PDF。
@@ -41,7 +57,7 @@ W1 蒐集至少三項真實且可查證的相關研究，並依正式結果撰�
 
 ## 連結與最終檔案
 
-- 書面共筆：待補
+- 書面共筆：https://docs.google.com/document/d/12vj4P7DeJq8rVH8796skxEE2C1wZGfbnRmtb-KZIHLw/edit?usp=sharing
 - Overleaf：待補
 - 最終 PDF：`HW3_G03_report.pdf`（完成後放在本資料夾）
 
