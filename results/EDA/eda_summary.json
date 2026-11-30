@@ -1,0 +1,222 @@
+{
+  "source": "history.csv (before 2020), wines.csv, catalog.csv; val questions for history length only",
+  "basic": {
+    "ratings": 105143,
+    "likes": 57696,
+    "like_rate": 0.5487,
+    "users": 10024,
+    "wines": 990,
+    "sparsity": 0.9894,
+    "like_matrix_sparsity_catalog": 0.99368
+  },
+  "long_tail": {
+    "wines": 911,
+    "head_wines": 183,
+    "tail_wines": 728,
+    "head_min_history_likes": 81,
+    "top5pct_wines": 46,
+    "top5pct_share_of_history_likes": 0.3872,
+    "share_of_wines_with_under_10_likes": 0.3908,
+    "gini_history_likes": 0.7294
+  },
+  "tail_vs_head_rating_quality": {
+    "head": {
+      "ratings": 67810.0,
+      "mean_rating": 3.9309,
+      "like_rate": 0.6622
+    },
+    "tail": {
+      "ratings": 36795.0,
+      "mean_rating": 3.4866,
+      "like_rate": 0.3477
+    }
+  },
+  "users": {
+    "ratings_per_user_median": 9.0,
+    "likes_per_user_median": 5.0,
+    "users_with_1_like": 847,
+    "users_with_lt3_likes_share": 0.1834,
+    "val_questions_by_history_likes": {
+      "3-4": 1459,
+      "5-6": 1222,
+      "7-9": 1009,
+      "10+": 845
+    }
+  },
+  "ratings": {
+    "rating_counts": {
+      "1.0": 380,
+      "1.5": 300,
+      "2.0": 1631,
+      "2.5": 3280,
+      "3.0": 15656,
+      "3.5": 26200,
+      "4.0": 36096,
+      "4.5": 13835,
+      "5.0": 7765
+    },
+    "ratings_by_year": {
+      "2012": 191,
+      "2013": 3640,
+      "2014": 8350,
+      "2015": 12322,
+      "2016": 15145,
+      "2017": 18614,
+      "2018": 21330,
+      "2019": 25551
+    },
+    "like_rate_by_year": {
+      "2012": 0.691,
+      "2013": 0.495,
+      "2014": 0.501,
+      "2015": 0.509,
+      "2016": 0.507,
+      "2017": 0.541,
+      "2018": 0.571,
+      "2019": 0.602
+    }
+  },
+  "attributes": {
+    "Type": {
+      "Red": 471,
+      "White": 207,
+      "Sparkling": 95,
+      "Rosé": 60,
+      "Dessert": 54,
+      "Dessert/Port": 24
+    },
+    "Style": {
+      "Varietal": 647,
+      "Assemblage": 264
+    },
+    "Country": {
+      "France": 179,
+      "Italy": 123,
+      "United States": 106,
+      "Portugal": 76,
+      "Chile": 66,
+      "Argentina": 49,
+      "Germany": 44,
+      "Australia": 42,
+      "Brazil": 41,
+      "Spain": 39,
+      "New Zealand": 32,
+      "South Africa": 26,
+      "Canada": 17,
+      "Austria": 14,
+      "Greece": 12,
+      "Hungary": 8,
+      "Uruguay": 7,
+      "Russia": 6,
+      "Ukraine": 5,
+      "Mexico": 5,
+      "Malta": 4,
+      "Lebanon": 3,
+      "United Kingdom": 1,
+      "Israel": 1,
+      "Turkey": 1,
+      "Slovenia": 1,
+      "Moldova": 1,
+      "Romania": 1,
+      "Switzerland": 1
+    },
+    "ABVLevel": {
+      "medium (12.5-14%)": 463,
+      "full (14-16%)": 225,
+      "medium-light (11-12.5%)": 129,
+      "light (<11%)": 51,
+      "fortified/spirit (>=16%)": 43
+    },
+    "n_distinct": {
+      "grapes": 170,
+      "foods_raw": 46,
+      "foods_normalized": 37,
+      "food_groups": 8,
+      "regions": 303,
+      "wineries": 725,
+      "countries": 29
+    }
+  },
+  "attribute_lift": {
+    "users": 6763,
+    "table": [
+      {
+        "attribute": "Winery",
+        "held_out_next_like": 0.041,
+        "random_unrated_wine": 0.0049,
+        "lift": 8.3939
+      },
+      {
+        "attribute": "Region",
+        "held_out_next_like": 0.2625,
+        "random_unrated_wine": 0.0584,
+        "lift": 4.4937
+      },
+      {
+        "attribute": "Country",
+        "held_out_next_like": 0.6414,
+        "random_unrated_wine": 0.3425,
+        "lift": 1.8731
+      },
+      {
+        "attribute": "Primary grape",
+        "held_out_next_like": 0.4239,
+        "random_unrated_wine": 0.2489,
+        "lift": 1.7035
+      },
+      {
+        "attribute": "Grape (any)",
+        "held_out_next_like": 0.5705,
+        "random_unrated_wine": 0.3515,
+        "lift": 1.6231
+      },
+      {
+        "attribute": "Type",
+        "held_out_next_like": 0.8527,
+        "random_unrated_wine": 0.6853,
+        "lift": 1.2442
+      },
+      {
+        "attribute": "ABV level",
+        "held_out_next_like": 0.8709,
+        "random_unrated_wine": 0.755,
+        "lift": 1.1535
+      },
+      {
+        "attribute": "Food group",
+        "held_out_next_like": 0.9871,
+        "random_unrated_wine": 0.9654,
+        "lift": 1.0225
+      },
+      {
+        "attribute": "Style / blend",
+        "held_out_next_like": 0.9482,
+        "random_unrated_wine": 0.937,
+        "lift": 1.012
+      }
+    ]
+  },
+  "tail_connectivity": {
+    "Winery": 0.0769,
+    "Region": 0.4574,
+    "Country": 0.8929,
+    "Type": 1.0,
+    "Primary grape": 0.728,
+    "Any grape": 0.7734,
+    "Type + Country": 0.6964,
+    "Type + primary grape": 0.6181
+  },
+  "user_consistency": {
+    "Type": {
+      "users": 7939,
+      "mean_share_of_top_value": 0.7363,
+      "users_with_single_value": 0.2248
+    },
+    "Country": {
+      "users": 7939,
+      "mean_share_of_top_value": 0.5062,
+      "users_with_single_value": 0.0523
+    }
+  },
+  "runtime_seconds": 5.86
+}

@@ -1,0 +1,30 @@
+{
+  "triples": 12053,
+  "entities": 2410,
+  "relations": {
+    "pairs_with": 4189,
+    "made_from": 1584,
+    "has_type": 1007,
+    "has_style": 1007,
+    "abv_level": 1007,
+    "made_by": 1007,
+    "from_region": 1007,
+    "located_in": 792,
+    "in_country": 324,
+    "blend_family": 92,
+    "in_food_group": 37
+  },
+  "entities_by_kind": {
+    "wine": 1007,
+    "winery": 792,
+    "region": 324,
+    "grape": 188,
+    "food": 37,
+    "country": 31,
+    "blend": 10,
+    "foodgroup": 8,
+    "type": 6,
+    "abv": 5,
+    "style": 2
+  }
+}

@@ -1,0 +1,10 @@
+attribute,held_out_next_like,random_unrated_wine,lift
+Winery,0.0410,0.0049,8.3939
+Region,0.2625,0.0584,4.4937
+Country,0.6414,0.3425,1.8731
+Primary grape,0.4239,0.2489,1.7035
+Grape (any),0.5705,0.3515,1.6231
+Type,0.8527,0.6853,1.2442
+ABV level,0.8709,0.7550,1.1535
+Food group,0.9871,0.9654,1.0225
+Style / blend,0.9482,0.9370,1.0120

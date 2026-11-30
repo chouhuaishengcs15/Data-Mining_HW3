@@ -1,0 +1,9 @@
+attribute,share_of_tail_wines
+Winery,0.0769
+Region,0.4574
+Type + primary grape,0.6181
+Type + Country,0.6964
+Primary grape,0.7280
+Any grape,0.7734
+Country,0.8929
+Type,1.0000

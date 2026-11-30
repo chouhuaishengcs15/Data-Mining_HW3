@@ -1,0 +1,76 @@
+{
+  "total_seconds": 0.47,
+  "steps": [
+    {
+      "step": "load P1 dataset (wines, history, catalog)",
+      "seconds": 0.131
+    },
+    {
+      "step": "normalize attributes",
+      "seconds": 0.017
+    },
+    {
+      "step": "build knowledge graph",
+      "seconds": 0.018
+    },
+    {
+      "step": "item features (processed)",
+      "seconds": 0.033
+    },
+    {
+      "step": "item features (raw)",
+      "seconds": 0.026
+    },
+    {
+      "step": "item stats from history",
+      "seconds": 0.004
+    },
+    {
+      "step": "wine knowledge cards",
+      "seconds": 0.051
+    }
+  ],
+  "money_usd": 0,
+  "llm_tokens": 0,
+  "gpu": "none",
+  "machine": "Windows 10, AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD, Python 3.13.12",
+  "card_length_words_mean_max": [
+    52.4,
+    77
+  ],
+  "outputs": {
+    "example_before_after.md": {
+      "bytes": 3883,
+      "sha256_16": "2d52ac21d84a67d2"
+    },
+    "item_features_processed.npz": {
+      "bytes": 101319,
+      "sha256_16": "779910fbee4ae883"
+    },
+    "item_features_raw.npz": {
+      "bytes": 46010,
+      "sha256_16": "b9f46051e876de79"
+    },
+    "item_stats.csv": {
+      "bytes": 23716,
+      "sha256_16": "b4cf2923c8e5b5b7"
+    },
+    "kg_stats.json": {
+      "bytes": 539,
+      "sha256_16": "2d0f383d065382a5"
+    },
+    "kg_triples.tsv": {
+      "bytes": 447092,
+      "sha256_16": "c5554912b96d7730"
+    },
+    "wine_cards.jsonl": {
+      "bytes": 376419,
+      "sha256_16": "10bfc3af492adf24"
+    },
+    "wines_normalized.csv": {
+      "bytes": 275536,
+      "sha256_16": "2462226f0846a03a"
+    }
+  },
+  "note": "Wall time on one CPU core; no LLM or paid API is used. Times vary by machine."
+}

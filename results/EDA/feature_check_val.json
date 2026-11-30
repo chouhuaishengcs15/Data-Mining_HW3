@@ -1,0 +1,44 @@
+{
+  "protocol": "validation only; tuned on odd question ids (A), reported on even (B)",
+  "n_tune_A": 2268,
+  "n_report_B": 2267,
+  "tuned_field_weights": {
+    "type": 2.0,
+    "style": 0.5,
+    "grape": 0.0,
+    "food": 2.0,
+    "foodgroup": 0.5,
+    "abv": 0.5,
+    "country": 4.0,
+    "region": 0.5,
+    "winery": 1.0
+  },
+  "beta_tuned_on_A": {
+    "raw": 1.0,
+    "processed (default weights)": 1.5,
+    "processed (weights tuned on A)": 1.5
+  },
+  "ndcg10_diff_bootstrap_95ci": {
+    "processed(tuned) - raw, content only": [
+      0.01030153834334479,
+      0.003552870381902579,
+      0.017096978567503265
+    ],
+    "processed(default) - raw, content only": [
+      0.008391502948882353,
+      0.0018172581926032404,
+      0.014436806834968488
+    ],
+    "processed(tuned)+pop - raw+pop": [
+      0.013768652732972893,
+      0.006683487275511646,
+      0.020526095254869123
+    ],
+    "processed(tuned)+pop - MostPop": [
+      0.03621775976755696,
+      0.027680249794417428,
+      0.04537389147579751
+    ]
+  },
+  "runtime_seconds": 19.9
+}
