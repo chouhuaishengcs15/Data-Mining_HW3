@@ -1,0 +1,94 @@
+{
+  "settings": {
+    "like_threshold": 4.0,
+    "min_history_likes": 3,
+    "val_start": "2020-01-01",
+    "test_start": "2021-01-01",
+    "test_end_exclusive": "2022-01-01",
+    "head_share": 0.2,
+    "dropped_wine_columns": [
+      "Body",
+      "Acidity",
+      "Vintages",
+      "Website",
+      "Code"
+    ]
+  },
+  "raw_rating_rows": 150000,
+  "removed_duplicate_user_wine_rows": 0,
+  "all": {
+    "ratings": 150000,
+    "likes": 87593,
+    "like_rate": 0.584,
+    "users": 10561,
+    "wines": 1007,
+    "sparsity": 0.9859,
+    "first": "2012-04-19 20:46:00",
+    "last": "2021-12-31 23:58:52"
+  },
+  "history": {
+    "ratings": 105143,
+    "likes": 57696,
+    "like_rate": 0.5487,
+    "users": 10024,
+    "wines": 990,
+    "sparsity": 0.9894,
+    "first": "2012-04-19 20:46:00",
+    "last": "2019-12-31 23:48:57"
+  },
+  "history_likes_per_user_quantiles": {
+    "0.1": 2,
+    "0.25": 3,
+    "0.5": 5,
+    "0.75": 8,
+    "0.9": 11
+  },
+  "catalog": {
+    "wines": 911,
+    "head_wines": 183,
+    "tail_wines": 728,
+    "head_min_history_likes": 81,
+    "top5pct_wines": 46,
+    "top5pct_share_of_history_likes": 0.3872,
+    "share_of_wines_with_under_10_likes": 0.3908,
+    "gini_history_likes": 0.7294
+  },
+  "val": {
+    "users_with_enough_history": 7939,
+    "users_with_a_liked_wine_in_window": 4539,
+    "questions": 4535,
+    "liked_ratings_in_window": 10149,
+    "liked_ratings_outside_catalog": 29,
+    "candidates_min_median_max": [
+      852,
+      901,
+      908
+    ],
+    "tail_answers": 1153,
+    "questions_by_history_likes": {
+      "3-4": 1459,
+      "5-6": 1222,
+      "7-9": 1009,
+      "10+": 845
+    }
+  },
+  "test": {
+    "users_with_enough_history": 7939,
+    "users_with_a_liked_wine_in_window": 4086,
+    "questions": 4079,
+    "liked_ratings_in_window": 9157,
+    "liked_ratings_outside_catalog": 42,
+    "candidates_min_median_max": [
+      846,
+      899,
+      908
+    ],
+    "tail_answers": 1078,
+    "questions_by_history_likes": {
+      "3-4": 1326,
+      "5-6": 1141,
+      "7-9": 852,
+      "10+": 760
+    }
+  }
+}

@@ -1,0 +1,1008 @@
+WineID,WineName,Type,Elaborate,Grapes,Harmonize,ABV,Country,RegionID,RegionName,WineryID,WineryName
+100001,Espumante Moscatel,Sparkling,Varietal/100%,"[""Muscat/Moscato""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",7.5,Brazil,1001,Serra Gaúcha,10001,Casa Perini
+100002,Ancellotta,Red,Varietal/100%,"[""Ancellotta""]","[""Beef"", ""Barbecue"", ""Codfish"", ""Pasta"", ""Pizza"", ""Cheese""]",12.0,Brazil,1001,Serra Gaúcha,10001,Casa Perini
+100003,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",12.0,Brazil,1001,Serra Gaúcha,10002,Castellamare
+100005,Maison de Ville Cabernet-Merlot,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",11.0,Brazil,1001,Serra Gaúcha,10000,Aurora
+100007,Do Lugar Moscatel Espumantes,Sparkling,Varietal/100%,"[""Muscat/Moscato Bianco""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",7.5,Brazil,1001,Serra Gaúcha,10012,Dal Pizzol
+100008,Paradoxo Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",13.5,Brazil,1001,Serra Gaúcha,10011,Salton
+100010,Defesa Tinto,Red,Assemblage/Blend,"[""Touriga Nacional"", ""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",14.0,Portugal,1038,Alentejano,12039,Esporão
+100012,Vinho Verde Branco,White,Assemblage/Portuguese White Blend,"[""Arinto de Bucelas"", ""Loureiro"", ""Trajadura""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack""]",9.0,Portugal,1034,Vinho Verde,12474,Calamares
+100013,Ruby Port,Dessert/Port,Assemblage/Port Blend,"[""Tinta Barroca"", ""Tinta Amarela"", ""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz"", ""Tinto Cão""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",19.5,Portugal,1031,Porto,10674,Porto Ferreira
+100014,Tawny Port,Dessert/Port,Assemblage/Port Blend,"[""Tinto Cão"", ""Tinta Barroca"", ""Tinta Amarela"", ""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",19.5,Portugal,1031,Porto,10674,Porto Ferreira
+100016,Acquasantiera Tinto Seco Fino,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Merlot"", ""Tannat""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Spicy Food"", ""Poultry""]",11.0,Brazil,1001,Serra Gaúcha,10010,Garibaldi
+100017,Colheita Tardia Malvasia-Moscato,Dessert,Assemblage/Blend,"[""Malvasia"", ""Muscat/Moscato Bianco""]","[""Sweet Dessert"", ""Appetizer"", ""Snack""]",12.5,Brazil,1001,Serra Gaúcha,10000,Aurora
+100018,Cave Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",13.0,Brazil,1001,Serra Gaúcha,10025,Luiz Argenta
+100019,Singular Nebbiolo,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Lamb"", ""Veal"", ""Maturated Cheese"", ""Hard Cheese"", ""Mushrooms""]",14.9,Brazil,1002,Vale dos Vinhedos,10020,Lidio Carraro
+100021,Merlot Reserva,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Veal""]",13.5,Brazil,1002,Vale dos Vinhedos,10426,Pizzato
+100022,Malbec Brut Rosé,Sparkling,Varietal/100%,"[""Malbec""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",11.5,Brazil,1001,Serra Gaúcha,10022,Don Guerino
+100025,Espumante Método Charmat Brut,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Riesling""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",12.0,Brazil,1001,Serra Gaúcha,10001,Casa Perini
+100046,Vista de Serra Syrah,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,Brazil,1027,Serra Negra,10559,Guaspari
+100049,Cuvée Giuseppe Merlot-Cabernet Sauvignon,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,Brazil,1002,Vale dos Vinhedos,10013,Miolo
+100052,Reserva Tannat,Red,Varietal/100%,"[""Tannat""]","[""Beef"", ""Lamb"", ""Pasta"", ""Soft Cheese""]",12.5,Brazil,1001,Serra Gaúcha,10000,Aurora
+100055,Millesimé Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",13.0,Brazil,1001,Serra Gaúcha,10000,Aurora
+100056,Brut Prosecco,Sparkling,Varietal/100%,"[""Glera/Prosecco""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",11.5,Brazil,1001,Serra Gaúcha,10011,Salton
+100060,Reserva Tannat,Red,Varietal/100%,"[""Tannat""]","[""Beef""]",14.0,Brazil,1004,Campanha Gaúcha,10013,Miolo
+100061,Moscatel,Sparkling,Varietal/100%,"[""Muscat/Moscato""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",8.0,Brazil,1001,Serra Gaúcha,10010,Garibaldi
+100062,Origem Merlot,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Veal"", ""Grilled"", ""Pizza"", ""Pasta""]",13.0,Brazil,1002,Vale dos Vinhedos,10014,Casa Valduga
+100063,Quinta do Seival Estate Castas Portuguesas,Red,Assemblage/Portuguese Red Blend,"[""Touriga Nacional"", ""Tinta Roriz""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",13.0,Brazil,1004,Campanha Gaúcha,10013,Miolo
+100064,Réserve Brut,Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",12.0,Brazil,1001,Serra Gaúcha,10051,CHANDON Brazil
+100067,Sur Lie Nature,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",12.0,Brazil,1001,Serra Gaúcha,10014,Casa Valduga
+100073,Moscatel,Sparkling,Varietal/100%,"[""Muscat/Moscato""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",7.5,Brazil,1001,Serra Gaúcha,10011,Salton
+100080,Agnus Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Veal"", ""Lamb"", ""Poultry"", ""Pasta""]",13.5,Brazil,1002,Vale dos Vinhedos,10020,Lidio Carraro
+100086,Selecão Chardonnay-Viognier,White,Assemblage/Blend,"[""Chardonnay"", ""Viognier""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.0,Brazil,1004,Campanha Gaúcha,10013,Miolo
+100088,Aquarela Moscatel Espumante,Sparkling,Assemblage/Blend,"[""Muscat/Moscato Giallo"", ""Muscat/Moscato Bianco"", ""Muscat of Hamburg""]","[""Snack"", ""Soufflé"", ""Rich Fish"", ""Shellfish""]",7.5,Brazil,1001,Serra Gaúcha,10001,Casa Perini
+100092,Nature,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",12.5,Brazil,1001,Serra Gaúcha,10412,Cave Geisse
+100097,Terranova Espumante Moscatel,Sparkling,Varietal/100%,"[""Muscat/Moscato""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",7.5,Brazil,1010,Vale do São Francisco,10013,Miolo
+100108,Colheita Tardia Malvasia Bianca,Dessert,Varietal/100%,"[""Malvasia""]","[""Sweet Dessert"", ""Appetizer"", ""Snack""]",12.5,Brazil,1001,Serra Gaúcha,10000,Aurora
+100114,Primeira Estrada Syrah,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,Brazil,1023,Minas Gerais,10569,Vinicola Estrada Real
+100120,Marcus James Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",11.5,Brazil,1001,Serra Gaúcha,10000,Aurora
+100125,Riche Demi-Sec,Sparkling,Assemblage/Blend,"[""Pinot Noir"", ""Riesling"", ""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",12.5,Brazil,1001,Serra Gaúcha,10051,CHANDON Brazil
+100129,Faces Pinot Noir Rosé,Rosé,Varietal/100%,"[""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Poultry""]",12.0,Brazil,1002,Vale dos Vinhedos,10020,Lidio Carraro
+100135,Cave Amadeu Rosé Brut,Sparkling,Varietal/100%,"[""Pinot Noir""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",12.0,Brazil,1001,Serra Gaúcha,10412,Cave Geisse
+100191,Reserva Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Rich Fish"", ""Seafood"", ""Risotto"", ""Poultry"", ""Vegetarian""]",13.0,Brazil,1001,Serra Gaúcha,10000,Aurora
+100207,Paralelo 31 Proprietor Reserva,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Merlot"", ""Petit Verdot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.0,Brazil,1004,Campanha Gaúcha,10029,Bueno
+100305,Brut,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",12.0,Brazil,1002,Vale dos Vinhedos,10426,Pizzato
+100523,Espumante Brut Rosé,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Pork"", ""Rich Fish"", ""Shellfish""]",12.0,Brazil,1001,Serra Gaúcha,10011,Salton
+100556,Marie Gabi Rosado,Rosé,Varietal/100%,"[""Cabernet Sauvignon""]","[""Salad"", ""Fruit"", ""Fish"", ""Poultry"", ""Cheese""]",12.0,Brazil,1000,Rio Grande do Sul,10152,Routhier & Darricarrère
+100565,Varietal Riesling Itálico,White,Varietal/100%,"[""Riesling Itálico""]","[""Rich Fish"", ""Seafood"", ""Pasta"", ""Poultry"", ""Vegetarian""]",12.5,Brazil,1001,Serra Gaúcha,10000,Aurora
+100841,Licoroso Tinto,Dessert,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Tannat""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Poultry""]",18.0,Brazil,1001,Serra Gaúcha,10000,Aurora
+101008,Campo Largo Branco Seco de Mesa,White,Varietal/100%,"[""Niagara Blanc""]","[""Pasta"", ""Chicken"", ""Cheese""]",10.0,Brazil,1001,Serra Gaúcha,10153,Zanlorenzi
+101052,Brut Classic,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.0,United States,1763,California,57156,CHANDON California
+101154,Veneza Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry"", ""Salad"", ""Ham""]",12.0,Brazil,1001,Serra Gaúcha,10329,Pietro Felice
+101213,Reservado Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry"", ""Salad"", ""Ham""]",11.5,Brazil,1001,Serra Gaúcha,10329,Pietro Felice
+101424,STORIA Grappa Merlot,Dessert,Varietal/100%,"[""Merlot""]","[""Beef"", ""Game Meat""]",39.0,Brazil,1002,Vale dos Vinhedos,10014,Casa Valduga
+101539,Vecchia Grappa Moscato,Dessert,Varietal/100%,"[""Muscat/Moscato""]","[""Sweet Dessert""]",38.5,Brazil,1001,Serra Gaúcha,10000,Aurora
+101563,Esporão Reserva Tinto,Red,Varietal/100%,"[""Alicante Bouschet""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",14.5,Portugal,1039,Alentejo,12039,Esporão
+101566,Monte Velho Tinto,Red,Assemblage/Blend,"[""Aragonez"", ""Trincadeira"", ""Syrah/Shiraz"", ""Touriga Nacional""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",13.5,Portugal,1038,Alentejano,12039,Esporão
+101567,Tinto,Red,Assemblage/Blend,"[""Castelão"", ""Tinta Miúda"", ""Camarate"", ""Touriga Nacional"", ""Alfrocheiro Preto""]","[""Beef"", ""Pasta"", ""Veal"", ""Poultry""]",13.0,Portugal,1035,Lisboa,11644,Quinta de Bons-Ventos
+101570,Tinto,Red,Assemblage/Portuguese Red Blend,"[""Tinta Roriz"", ""Tinta Barroca"", ""Touriga Franca"", ""Touriga Nacional""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",13.0,Portugal,1032,Douro,10892,Porca de Murca
+101576,Red Blend,Red,Assemblage/Blend,"[""Touriga Nacional"", ""Baga"", ""Alicante Bouschet"", ""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,Portugal,1073,Vinho de Portugal,13189,Silk & Spice
+101584,Flor de Crasto Tinto,Red,Assemblage/Portuguese Red Blend,"[""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.5,Portugal,1032,Douro,10997,Quinta do Crasto
+101586,The Original Rosé,Rosé,Assemblage/Blend,"[""Touriga Franca"", ""Tinta Barroca"", ""Baga"", ""Rufete""]","[""Beef"", ""Pork""]",11.0,Portugal,1032,Douro,11353,Mateus
+101592,Meandro Douro Tinto,Red,Assemblage/Portuguese Red Blend,"[""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz"", ""Tinta Barroca"", ""Alicante Bouschet""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.0,Portugal,1032,Douro,11074,Quinta do Vale Meão
+101595,Tinto (Touriga Nacional-Syrah-Aragonez),Red,Assemblage/Blend,"[""Syrah/Shiraz"", ""Touriga Nacional"", ""Aragonez""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",13.3,Portugal,1038,Alentejano,12069,Ciconia
+101610,Late Bottled Vintage Port,Dessert/Port,Varietal/100%,"[""Touriga Franca""]","[""Beef"", ""Sweet Dessert"", ""Soft Cheese""]",20.0,Portugal,1031,Porto,10665,W. & J. Graham's
+101617,Cedro do Noval,Red,Assemblage/Blend,"[""Syrah/Shiraz"", ""Touriga Nacional"", ""Touriga Franca"", ""Tinto Cão""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.0,Portugal,1052,Duriense,10734,Quinta do Noval
+101632,Vinho Verde Branco,White,Assemblage/Portuguese White Blend,"[""Arinto de Bucelas"", ""Loureiro"", ""Trajadura""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack""]",11.0,Portugal,1034,Vinho Verde,11568,Via Latina
+101635,Vinho Verde Loureiro-Alvarinho,White,Assemblage/Blend,"[""Loureiro"", ""Alvarinho""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack""]",11.0,Portugal,1040,Minho,11477,Aveleda
+101644,Meio Queijo Douro Tinto,Red,Varietal/100%,"[""Touriga Nacional""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",13.5,Portugal,1032,Douro,10726,Churchill's
+101651,Signature Tinto,Red,Assemblage/Blend,"[""Trincadeira"", ""Cabernet Sauvignon"", ""Aragonez""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",13.5,Portugal,1038,Alentejano,12090,Coutada Velha
+101660,10 Year Old Tawny Port,Dessert/Port,Assemblage/Port Blend,"[""Touriga Nacional"", ""Tinta Roriz"", ""Touriga Franca""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",20.0,Portugal,1031,Porto,10665,W. & J. Graham's
+101677,Reserva (Field Blend),Red,Assemblage/Portuguese Red Blend,"[""Sousão"", ""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz"", ""Tinta Barroca"", ""Tinta Amarela""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.5,Portugal,1032,Douro,11321,Quinta do Vallado
+101678,Touriga Nacional,Red,Varietal/100%,"[""Touriga Nacional""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.5,Portugal,1032,Douro,11321,Quinta do Vallado
+101693,Douro,Red,Assemblage/Portuguese Red Blend,"[""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz"", ""Tinta Barroca""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.5,Portugal,1032,Douro,11074,Quinta do Vale Meão
+101701,Tinto,Red,Assemblage/Blend,"[""Alicante Bouschet"", ""Touriga Nacional"", ""Aragonez"", ""Trincadeira""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",13.5,Portugal,1038,Alentejano,12097,Portas da Herdade
+101713,Alentejo Tinto,Red,Assemblage/Blend,"[""Alicante Bouschet"", ""Trincadeira"", ""Aragonez""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",14.5,Portugal,1039,Alentejo,12222,Monsaraz
+101783,Colheita Seleccionada Tinto,Red,Assemblage/Blend,"[""Tinta Roriz"", ""Baga"", ""Tibouren"", ""Touriga Nacional""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,Portugal,1046,Bairrada,12724,Marquês de Marialva
+101847,Dona Antonia Porto Reserva Tawny,Dessert/Port,Assemblage/Blend,"[""Touriga Nacional"", ""Touriga Franca"", ""Tinta Barroca"", ""Tinta Amarela""]","[""Appetizer"", ""Sweet Dessert"", ""Blue Cheese""]",20.0,Portugal,1031,Porto,10674,Porto Ferreira
+101874,Douro Tinto,Red,Assemblage/Portuguese Red Blend,"[""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",13.5,Portugal,1031,Porto,10699,Kopke
+101970,Vinho Verde Bruto Muralhas,Sparkling,Varietal/100%,"[""Alvarinho""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,Portugal,1034,Vinho Verde,11535,Adega de Monção
+102051,Vinho Verde Fonte,White,Assemblage/Portuguese White Blend,"[""Loureiro"", ""Trajadura"", ""Arinto"", ""Azal Branco""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack""]",9.8,Portugal,1034,Vinho Verde,11477,Aveleda
+102055,Fine Ruby Port,Dessert/Port,Assemblage/Blend,"[""Tinta Amarela"", ""Tinta Barroca"", ""Touriga Franca"", ""Tinta Roriz"", ""Tinto Cão""]","[""Sweet Dessert"", ""Cake"", ""Fruit"", ""Soft Cheese""]",19.5,Portugal,1031,Porto,10703,Sandeman
+102079,Maré Alta,White,Assemblage/Blend,"[""Loureiro"", ""Alvarinho"", ""Arinto""]","[""Fish"", ""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack""]",10.0,Portugal,1034,Vinho Verde,11486,Fonte Pequena
+102126,Tinto,Red,Assemblage/Portuguese Red Blend,"[""Touriga Nacional"", ""Tinta Roriz""]","[""Beef"", ""Pasta"", ""Veal"", ""Poultry""]",13.0,Portugal,1035,Lisboa,11764,Alfacinha
+102280,Vinho Verde Rosé,Rosé,Assemblage/Blend,"[""Borraçal"", ""Espadeiro"", ""Vinhão""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack""]",9.5,Portugal,1034,Vinho Verde,12473,Gazela
+102292,Rosé (Touriga Nacional-Syrah-Aragonez),Rosé,Assemblage/Blend,"[""Syrah/Shiraz"", ""Touriga Nacional"", ""Aragonez""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese""]",12.9,Portugal,1038,Alentejano,12069,Ciconia
+102304,Heritage Ruby Port,Dessert/Port,Assemblage/Port Blend,"[""Tinta Roriz"", ""Tinto Cão"", ""Touriga Nacional"", ""Touriga Franca""]","[""Chocolate"", ""Sweet Dessert"", ""Soft Cheese""]",19.0,Portugal,1031,Porto,10693,Warre's
+102341,Fine Ruby Port,Dessert/Port,Assemblage/Port Blend,"[""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz""]","[""Sweet Dessert"", ""Cake"", ""Fruit"", ""Soft Cheese""]",19.0,Portugal,1031,Porto,10736,Cockburn's
+102392,Terras do Demo Touriga Nacional,Sparkling,Varietal/100%,"[""Touriga Nacional""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",12.0,Portugal,1048,Beiras,12674,Távora
+102448,20 Year Old Tawny Port,Dessert/Port,Assemblage/Port Blend,"[""Tinto Cão"", ""Touriga Franca"", ""Touriga Nacional"", ""Tinta Roriz""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",20.0,Portugal,1031,Porto,10728,Fonseca
+102466,Telhas Tinto,Red,Assemblage/Blend,"[""Syrah/Shiraz"", ""Viognier""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",14.0,Portugal,1039,Alentejo,12277,Terra d'Alter
+102547,Espumante de Vinho Verde Meio Seco,Sparkling,Assemblage/Blend,"[""Loureiro"", ""Arinto de Bucelas""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",11.0,Portugal,1034,Vinho Verde,10737,Casal Garcia
+102645,Terras de Felgueiras Espumante de Vinho Verde Seco Branco,Sparkling,Assemblage/Blend,"[""Loureiro"", ""Arinto"", ""Trajadura"", ""Azal Branco""]","[""Appetizer"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",11.5,Portugal,1034,Vinho Verde,11521,Cooperativa Agricola de Felgueiras
+102902,Pátria Alentejo Selection Reserva,Red,Assemblage/Blend,"[""Alicante Bouschet"", ""Aragonez"", ""Trincadeira""]","[""Beef"", ""Lamb"", ""Veal"", ""Game Meat"", ""Maturated Cheese""]",14.5,Portugal,1039,Alentejo,12437,Carmim
+102950,Douro Peccatore,Red,Assemblage/Portuguese Red Blend,"[""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz"", ""Tinto Cão""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",13.0,Portugal,1032,Douro,11424,Quinta do Portal
+103003,Além do Rio Branco,White,Assemblage/Blend,"[""Malvasia"", ""Seara Nova"", ""Arinto"", ""Fernão Pires""]","[""Pasta"", ""Grilled"", ""Shellfish"", ""Lean Fish""]",9.5,Portugal,1035,Lisboa,11676,Azueira
+103070,Calda Bordaleza Tinto,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Merlot"", ""Petit Verdot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,Portugal,1046,Bairrada,12633,Campolargo
+103423,Medium Dry Sherry,Dessert,Varietal/>75%,"[""Palomino"", ""Pedro Ximenez""]","[""Maturated Cheese"", ""Hard Cheese"", ""Appetizer"", ""Snack"", ""Cured Meat""]",16.5,Spain,1984,Jerez-Xérès-Sherry,10703,Sandeman
+103433,Regional Tinto,Red,Assemblage/Blend,"[""Aragonez"", ""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,Portugal,1035,Lisboa,11681,Mundus
+103435,Lacrau Colheita Field Blend,Red,Assemblage/Portuguese Red Blend,"[""Touriga Franca"", ""Touriga Nacional"", ""Tinta Roriz"", ""Tinta Barroca""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",13.5,Portugal,1032,Douro,11004,Secret Spot Wines
+103471,Presidential Colheita Port,Dessert/Port,Assemblage/Blend,"[""Touriga Nacional"", ""Tinta Roriz""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",20.0,Portugal,1031,Porto,10724,C. da Silva
+103474,Grand'Arte Touriga Nacional,Red,Varietal/100%,"[""Touriga Nacional""]","[""Beef"", ""Pasta"", ""Veal"", ""Poultry""]",13.0,Portugal,1035,Lisboa,11756,DJF Vinhos
+103637,Casa Burmester Touriga Nacional,Red,Varietal/100%,"[""Touriga Nacional""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",13.5,Portugal,1031,Porto,10697,Burmester
+103667,Maria Izabel Rosé,Rosé,Assemblage/Blend,"[""Tinta Roriz"", ""Tinta Francisca"", ""Touriga Nacional""]","[""Beef"", ""Tomato Dishes"", ""Maturated Cheese"", ""Hard Cheese""]",13.0,Portugal,1032,Douro,10983,Quinta Maria Izabel
+103923,Alvarinho,White,Varietal/100%,"[""Alvarinho""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack""]",13.2,Portugal,1040,Minho,12510,Quinta d'Amares
+103989,Indie Xisto Tinto,Red,Varietal/100%,"[""Rufete""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",12.5,Portugal,1032,Douro,11093,Luis Seabra
+104000,Bairrada Reserva Da Familia,White,Assemblage/Blend,"[""Maria Gomes"", ""Chardonnay"", ""Loureiro"", ""Trajadura"", ""Alvarelhão"", ""Rabo de Ovelha"", ""Bical""]","[""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish"", ""Cured Meat""]",13.0,Portugal,1046,Bairrada,11477,Aveleda
+104005,Branco,White,Assemblage/Blend,"[""Verdelho"", ""Arinto de Bucelas""]","[""Pasta"", ""Pork"", ""Shellfish"", ""Lean Fish""]",14.0,Portugal,1039,Alentejo,12346,Quinta da Fonte Souto
+104026,20 Anos Tawny Porto,Dessert/Port,Assemblage/Port Blend,"[""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz"", ""Tinta Barroca""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",20.0,Portugal,1032,Douro,10813,Bulas
+104580,Aragonêz Rosé,Rosé,Varietal/100%,"[""Tinta Roriz""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",10.5,Portugal,1032,Douro,11353,Mateus
+104585,Branco,White,Assemblage/Blend,"[""Arinto de Bucelas"", ""Síria"", ""Viognier""]","[""Pasta"", ""Pork"", ""Shellfish"", ""Lean Fish""]",13.0,Portugal,1038,Alentejano,12415,Fado
+104616,Reserva da Família Alvarinho,White,Varietal/100%,"[""Alvarinho""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack""]",12.0,Portugal,1040,Minho,11477,Aveleda
+104706,Tiroliro Alvarinho,White,Varietal/100%,"[""Alvarinho""]","[""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish"", ""Cured Meat""]",12.0,Portugal,1040,Minho,11575,Casa de Vila Verde
+104797,Quinta Da Gricha Vintage Port,Dessert/Port,Assemblage/Port Blend,"[""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz"", ""Tinto Cão"", ""Tinta Barroca""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",19.5,Portugal,1031,Porto,10726,Churchill's
+104821,10 Anos Tawny Porto,Dessert/Port,Assemblage/Blend,"[""Touriga Nacional"", ""Touriga Franca""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",20.0,Portugal,1031,Porto,10813,Bulas
+104878,10 Year Old Tawny Porto,Dessert/Port,Assemblage/Blend,"[""Touriga Nacional"", ""Touriga Franca"", ""Tinta Barroca""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",20.0,Portugal,1031,Porto,11366,Quarles Harris
+104976,Late Bottled Vintage Porto,Dessert/Port,Assemblage/Port Blend,"[""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz""]","[""Beef"", ""Sweet Dessert"", ""Blue Cheese""]",20.0,Portugal,1032,Douro,10813,Bulas
+105004,20 Years Old Tawny Porto,Dessert/Port,Assemblage/Port Blend,"[""Tinta Barroca"", ""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz"", ""Tinto Cão""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",20.5,Portugal,1031,Porto,10684,Krohn
+105032,Diga? Branco,White,Varietal/100%,"[""Viognier""]","[""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish"", ""Cured Meat""]",13.5,Portugal,1046,Bairrada,12633,Campolargo
+105141,Don Fino Superior Fino Sherry,Dessert,Varietal/100%,"[""Palomino""]","[""Maturated Cheese"", ""Hard Cheese"", ""Appetizer"", ""Snack"", ""Cured Meat""]",15.0,Spain,3213,Fino Sherry,10703,Sandeman
+105364,Character Medium Dry Amontillado Sherry,Dessert,Varietal/100%,"[""Pedro Ximenez""]","[""Maturated Cheese"", ""Hard Cheese"", ""Appetizer"", ""Snack"", ""Cured Meat""]",17.5,Spain,3212,Amontillado Sherry,10703,Sandeman
+105488,Touriga Nacional,Red,Varietal/100%,"[""Touriga Nacional""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",13.5,Portugal,1032,Douro,10819,Quinta Dona Mafalda
+105585,Terras de Basto Tinto,Red,Assemblage/Blend,"[""Azal Tinto"", ""Vinhão"", ""Padeiro""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",10.5,Portugal,1034,Vinho Verde,11590,Quinta de Soutelos
+105599,Primata Touriga Nacional,Red,Assemblage/Portuguese Red Blend,"[""Tinta Amarela"", ""Touriga Franca"", ""Tinta Roriz"", ""Tinto Cão"", ""Touriga Nacional""]","[""Poultry"", ""Light Stews"", ""Salad"", ""Snack""]",11.2,Portugal,1032,Douro,10901,Niepoort
+105656,Private Alvarinho,White,Varietal/100%,"[""Alvarinho""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack""]",12.5,Portugal,1034,Vinho Verde,11462,Anselmo Mendes
+105727,Tinta Negra Rosé,Rosé,Varietal/100%,"[""Tinta Negra Mole""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",11.5,Portugal,1057,Madeirense,13006,Ilha
+105748,Porto Colheita,Dessert/Port,Assemblage/Port Blend,"[""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz""]","[""Sweet Dessert"", ""Cake"", ""Fruit"", ""Soft Cheese""]",20.0,Portugal,1031,Porto,11424,Quinta do Portal
+105763,Porto Colheita,Dessert/Port,Assemblage/Port Blend,"[""Touriga Nacional"", ""Touriga Franca"", ""Tinta Roriz"", ""Tinta Barroca"", ""Tinto Cão""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",19.5,Portugal,1031,Porto,10671,Quinta do Infantado
+105770,Colheita Porto,Dessert/Port,Assemblage/Blend,"[""Tinta Roriz"", ""Tinta Barroca"", ""Touriga Nacional""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",20.0,Portugal,1031,Porto,10710,Quinta das Carvalhas
+105787,Douro Tourgia Franca,Red,Varietal/100%,"[""Touriga Franca""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.0,Portugal,1032,Douro,11036,Passadouro
+105911,White Reserve Porto,Dessert/Port,Assemblage/Blend,"[""Rabigato"", ""Viosinho"", ""Malvasia Fina"", ""Côdega de Larinho""]","[""Aperitif"", ""Sweet Dessert"", ""Blue Cheese""]",19.5,Portugal,1032,Douro,10813,Bulas
+105969,Colheita Porto,Dessert/Port,Assemblage/Port Blend,"[""Tinta Roriz"", ""Tinto Cão"", ""Tinta Barroca"", ""Touriga Nacional"", ""Touriga Franca""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",20.0,Portugal,1031,Porto,11006,Quinta Vale D. Maria
+106004,Touriga Franca,Red,Varietal/100%,"[""Touriga Franca""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",13.0,Portugal,1032,Douro,10800,Calços do Tanha
+106091,Danaide Vinho Verde,Red,Assemblage/Blend,"[""Vinhão"", ""Pedral"", ""Alvarinho""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",10.5,Portugal,1034,Vinho Verde,11535,Adega de Monção
+106468,Vinho Verde Rosé,Rosé,Assemblage/Blend,"[""Castelão"", ""Syrah/Shiraz""]","[""Sweet Dessert"", ""Appetizer"", ""Snack"", ""Blue Cheese""]",10.0,Portugal,1034,Vinho Verde,11544,Broadbend
+106530,Nik Weis Selection Urban Riesling,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",9.5,Germany,1081,Mosel,14311,Weingut Nik Weis-St. Urbans-Hof
+106531,Riesling Trocken,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",12.0,Germany,1102,Pfalz,14904,Hans Baer
+106534,Riesling Trocken,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",12.0,Germany,1104,Rheingau,15054,Robert Weil
+106536,Gelblack Riesling Trocken,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",12.0,Germany,1104,Rheingau,15070,Schloss Johannisberg
+106537,Eins Zwei Dry Riesling,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",12.5,Germany,1104,Rheingau,15066,Leitz
+106540,Riesling,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",11.0,Germany,1081,Mosel,14000,Clean Slate
+106541,Riesling Trocken,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",12.0,Germany,1100,Nahe,14409,Dönnhoff
+106542,Rheinhessen Riesling Feinherb,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",11.5,Germany,1105,Rheinhessen,13771,Dr. Willkomm
+106544,Pinot Noir Rosé,Rosé,Varietal/100%,"[""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Poultry""]",12.5,Germany,1102,Pfalz,14917,Villa Wolf
+106552,Riesling Kabinett Blue Slate,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",8.0,Germany,1081,Mosel,13759,Dr. Loosen
+106553,Riesling Trocken,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",12.0,Germany,1105,Rheinhessen,15247,Wittmann
+106629,Spätburgunder,Red,Varietal/100%,"[""Spätburgunder""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.5,Germany,1084,Ahr,14116,Meyer-Näkel
+106635,Malterdinger Spätburgunder,Red,Varietal/100%,"[""Spätburgunder""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,Germany,1080,Baden,13213,Bernhard Huber
+106639,Pinot Noir Rosé,Rosé,Varietal/100%,"[""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Poultry""]",11.5,Germany,1100,Nahe,14417,Emma Reichart
+106668,Haus Klosterberg Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.5,Germany,1081,Mosel,13633,Markus Molitor
+106669,Blauer Spätburgunder Trocken,Red,Varietal/100%,"[""Spätburgunder""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,Germany,1102,Pfalz,14469,Knipser
+106681,Pinot Noir Rosè,Rosé,Varietal/100%,"[""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Poultry""]",12.0,Germany,1104,Rheingau,15066,Leitz
+106688,Spätburgunder Tradition,Red,Varietal/100%,"[""Spätburgunder""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,Germany,1102,Pfalz,14868,Philipp Kuhn
+106748,J² Gau-Odernheimer Spätburgunder,Red,Varietal/100%,"[""Spätburgunder""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,Germany,1105,Rheinhessen,15444,Becker Landgraf
+106752,Spätburgunder (Pinot Noir),Red,Varietal/100%,"[""Spätburgunder""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.5,Germany,1104,Rheingau,15158,Georg Breuer
+106803,Spätburgunder Trocken,Red,Varietal/100%,"[""Spätburgunder""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.0,Germany,1104,Rheingau,14997,Kloster Eberbach
+106831,Spätburgunder Trocken,Red,Varietal/100%,"[""Spätburgunder""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",14.0,Germany,1098,Mayschoss,14313,Winzergenossenschaft Mayschoss-Altenahr
+106867,Dornfelder Trocken,Red,Varietal/100%,"[""Dornfelder""]","[""Pasta"", ""Veal"", ""Pork"", ""Poultry""]",12.5,Germany,1102,Pfalz,15657,Lidl
+106889,Clarette Rosé Trocken,Rosé,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Lamb"", ""Pork"", ""Game Meat"", ""Spicy Food"", ""Poultry"", ""Soft Cheese""]",11.5,Germany,1102,Pfalz,14469,Knipser
+107023,Ürziger Würzgarten Riesling Kabinett,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",10.5,Germany,1081,Mosel,13633,Markus Molitor
+107030,Riesling Medium Sweet,Dessert,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",10.5,Germany,1081,Mosel,13537,Blüfeld
+107044,J² Gau-Odernheimer Riesling,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",12.5,Germany,1105,Rheinhessen,15444,Becker Landgraf
+107183,Brauneberger Juffer Riesling Auslese,Dessert,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",7.5,Germany,1086,Brauneberg,14160,Fritz Haag
+107214,Black Label Nik Weis Saar Riesling,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",11.5,Germany,1081,Mosel,14311,Weingut Nik Weis-St. Urbans-Hof
+107320,Rosé de Diel Trocken,Rosé,Varietal/100%,"[""Spätburgunder""]","[""Vegetarian""]",12.0,Germany,1100,Nahe,14401,Diel
+107674,Lorch Riesling,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",12.0,Germany,1104,Rheingau,15127,August Kesseler
+107691,Forster Ungeheuer Riesling Eiswein,Dessert,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",10.5,Germany,1102,Pfalz,14465,Dr. Von Bassermann-Jordan
+107846,Malterdinger Bienenberg Weissburgunder,White,Varietal/100%,"[""Weissburgunder""]","[""Rich Fish"", ""Shellfish"", ""Soft Cheese"", ""Cured Meat""]",13.0,Germany,1080,Baden,13213,Bernhard Huber
+108188,Pittermännchen Riesling GG,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",12.5,Germany,1100,Nahe,14401,Diel
+108242,Blue Burg Layer Schlosskapelle Kerner Spätlese,White,Varietal/100%,"[""Kerner""]","[""Pasta"", ""Shellfish"", ""Maturated Cheese"", ""Hard Cheese"", ""Lean Fish"", ""Cured Meat""]",9.5,Germany,1100,Nahe,15496,Pieroth
+108329,Saarburger Riesling Kabinett,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",8.0,Germany,1081,Mosel,13856,Forstmeister Geltz-Zilliken
+108360,Nieder-Hilbersheimer Riesling Eisenerz,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",12.5,Germany,1105,Rheinhessen,15384,Knewitz
+108681,Mulheimer Helenenkloster Riesling Eiswein,Dessert,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",9.0,Germany,1081,Mosel,14060,Weingut Max Ferd. Richter
+108705,Oberrotweiler Spätburgunder Spätlese Trocken,Red,Varietal/100%,"[""Spätburgunder""]","[""Vegetarian""]",14.0,Germany,1080,Baden,13506,Oberrotweil
+108966,Niersteiner Auflangen Riesling Spätlese,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",11.0,Germany,1105,Rheinhessen,15227,Fritz Windisch
+108974,Felix Lemberger Trocken,Red,Varietal/100%,"[""Lemberger""]","[""Beef"", ""Veal"", ""Lamb"", ""Barbecue""]",13.0,Germany,1111,Württemberg,15742,Wachtstetter
+108976,Bernkasteler Badstube Riesling Spätlese,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",8.5,Germany,1081,Mosel,13521,Selbach-Oster
+109250,Nackenheim Rothenberg,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",13.0,Germany,1105,Rheinhessen,15380,Weingut Gunderloch
+109349,Urgestein Riesling (Trocken),White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",12.0,Germany,1104,Rheingau,15060,Trenz
+109547,Graf Von Are Spätburgunder,Red,Varietal/100%,"[""Spätburgunder""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",11.5,Germany,1084,Ahr,14123,Brogsitter
+109705,Nashorn Trollinger-Lemberger Trocken,Red,Assemblage/Blend,"[""Lemberger"", ""Trollinger""]","[""Beef"", ""Pasta"", ""Veal"", ""Poultry""]",13.5,Germany,1111,Württemberg,15727,Aldinger
+109826,Trollinger-Lemberger Trocken,Red,Assemblage/Blend,"[""Lemberger"", ""Trollinger""]","[""Pizza"", ""Pasta"", ""Beef"", ""Poultry""]",13.0,Germany,1111,Württemberg,15768,Rolf Willy
+109847,Kinheimer Rosenberg Riesling-Kabinett Trocken,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",11.5,Germany,1081,Mosel,13896,Kees-Kieren
+109954,Merlot Reserve Trocken,Red,Varietal/100%,"[""Merlot""]","[""Pork"", ""Beef"", ""Game Meat"", ""Maturated Cheese""]",13.5,Germany,1111,Württemberg,15727,Aldinger
+110034,Hörsteiner Abtsberg Silvaner Trocken,White,Varietal/100%,"[""Silvaner/Sylvaner""]","[""Veal"", ""Pork"", ""Vegetarian"", ""Poultry"", ""Lean Fish""]",12.5,Germany,1091,Franken,14207,Staatlicher Hofkeller
+110109,Crescentia Assmannshäuser Höllenberg Blanc de Noirs Extra Brut,Sparkling,Varietal/100%,"[""Spätburgunder""]","[""Poultry"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.5,Germany,1104,Rheingau,14997,Kloster Eberbach
+110334,Bermatinger Leopoldsberg B Spätburgunder,Red,Varietal/100%,"[""Spätburgunder""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.8,Germany,1080,Baden,13214,Markgraf von Baden
+110680,Dorsheim Pittermannchen Riesling Spätlese,Dessert,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",8.0,Germany,1100,Nahe,14401,Diel
+111328,Lorenzhöfer Riesling Beerenauslese,Dessert,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",10.0,Germany,1081,Mosel,13866,Karlsmühle
+111395,Pauillac (Premier Grand Cru Classé),Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot"", ""Petit Verdot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1396,Pauillac,29244,Château Mouton Rothschild
+111398,Rouge,Red,Varietal/100%,"[""Grenache""]","[""Beef"", ""Lamb"", ""Game Meat""]",13.0,France,1421,Rhone Valley,30896,La Vieille Ferme
+111415,Pauillac (Premier Grand Cru Classé),Red,Assemblage/Bordeaux Red Blend,"[""Merlot"", ""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1396,Pauillac,29220,Château Lafite Rothschild
+111417,Pauillac (Grand Cru Classé),Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Merlot"", ""Cabernet Franc"", ""Petit Verdot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,France,1396,Pauillac,29231,Château Pichon Longueville Comtesse de Lalande
+111420,Beaujolais-Villages,Red,Varietal/100%,"[""Gamay Noir""]","[""Pasta"", ""Veal"", ""Pork"", ""Poultry""]",12.3,France,1138,Beaujolais-Villages,16604,Georges Duboeuf
+111421,Châteauneuf-du-Pape,Red,Varietal/100%,"[""Grenache""]","[""Lamb"", ""Pork"", ""Poultry""]",14.5,France,1216,Châteauneuf-du-Pape,22431,Domaine du Vieux Lazaret
+111422,Pauillac (Grand Cru Classé),Red,Assemblage/Bordeaux Red Blend,"[""Merlot"", ""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.8,France,1396,Pauillac,29248,Château Pichon Baron
+111429,Saint-Estèphe (Grand Cru Classé),Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.8,France,1433,Saint-Estèphe,30985,Château Montrose
+111431,Saint-Julien (Grand Cru Classé),Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Merlot"", ""Cabernet Franc"", ""Petit Verdot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,France,1437,Saint-Julien,31225,Château Léoville Poyferré
+111433,Saint-Julien (Grand Cru Classé),Red,Assemblage/Bordeaux Red Blend,"[""Merlot"", ""Cabernet Sauvignon"", ""Cabernet Franc""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,France,1437,Saint-Julien,31192,Château Gruaud Larose
+111434,Saint-Julien (Grand Cru Classé),Red,Varietal/100%,"[""Petit Verdot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1437,Saint-Julien,31213,Château Lagrange
+111445,Bourgogne Couvent des Jacobins,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.5,France,1153,Bourgogne,18600,Louis Jadot
+111448,Brut Vintage Champagne (Extra Cuvée de Réserve),Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1188,Champagne,21702,Pol Roger
+111454,Rosé,Rosé,Varietal/100%,"[""Grenache""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Poultry""]",13.0,France,1474,Vin de France,30896,La Vieille Ferme
+111455,Côtes-du-Rhône Blanc,White,Varietal/100%,"[""Viognier""]","[""Pork"", ""Rich Fish"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry"", ""Cured Meat""]",13.0,France,1276,Côtes-du-Rhône,24618,E. Guigal
+111457,Châteauneuf-du-Pape,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Lamb"", ""Pork"", ""Poultry""]",14.5,France,1216,Châteauneuf-du-Pape,22392,Château Mont-Redon
+111458,Saint-Estèphe (Grand Cru Classé),Red,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1433,Saint-Estèphe,30965,Château Calon-Ségur
+111461,Brut (R de Ruinart) Champagne,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.0,France,1188,Champagne,20584,Ruinart
+111466,Bourgogne Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese"", ""Cured Meat""]",12.5,France,1153,Bourgogne,18600,Louis Jadot
+111468,Blanc de Blancs Brut Champagne,Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1188,Champagne,20584,Ruinart
+111471,Riesling Alsace,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Rich Fish"", ""Spicy Food"", ""Vegetarian"", ""Cured Meat""]",12.5,France,1125,Alsace,16268,Trimbach
+111475,Saint-Émilion Grand Cru (Premier Grand Cru Classé),Red,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,France,1446,Saint-Émilion Grand Cru,31874,Château Figeac
+111478,Sauternes (Premier Grand Cru Classé),Dessert,Assemblage/Blend,"[""Sémillon"", ""Sauvignon Blanc""]","[""Fruit Dessert"", ""Blue Cheese""]",13.5,France,1455,Sauternes,32311,Château Suduiraut
+111479,Impérial Rosé Brut Champagne,Sparkling,Varietal/100%,"[""Pinot Noir""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.0,France,1188,Champagne,22143,Moët & Chandon
+111484,Royal Brut Champagne,Sparkling,Assemblage/Champagne Blend,"[""Chardonnay"", ""Pinot Noir"", ""Pinot Meunier""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1188,Champagne,21599,Pommery
+111495,Pauillac (Grand Cru Classé),Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.5,France,1396,Pauillac,29246,Château Duhart-Milon
+111503,Blanc,White,Varietal/100%,"[""Grenache Blanc""]","[""Pork"", ""Rich Fish"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry"", ""Cured Meat""]",13.0,France,1421,Rhone Valley,30896,La Vieille Ferme
+111516,Haut-Médoc (Grand Cru Classé),Red,Varietal/100%,"[""Petit Verdot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.8,France,1311,Haut-Médoc,25367,Château La Lagune
+111521,Grand Vintage Brut Champagne,Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1188,Champagne,22143,Moët & Chandon
+111524,Bordeaux Supérieur,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.5,France,1151,Bordeaux Supérieur,18424,Château de Seguin
+111538,Grand Terroir Tautavel Grenache-Syrah-Carignan,Red,Assemblage/Blend,"[""Grenache"", ""Syrah/Shiraz"", ""Carignan/Cariñena""]","[""Beef"", ""Pasta"", ""Veal""]",15.0,France,1328,Languedoc-Roussillon,22910,Gérard Bertrand
+111544,Dom Ruinart Blanc de Blancs Brut Champagne,Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1188,Champagne,20584,Ruinart
+111558,Cuvée Réservée Châteauneuf-du-Pape Rouge,Red,Varietal/100%,"[""Grenache""]","[""Lamb"", ""Pork"", ""Poultry""]",14.0,France,1216,Châteauneuf-du-Pape,22563,Pegau
+111587,Haut-Médoc (Grand Cru Classé),Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Merlot"", ""Petit Verdot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.8,France,1311,Haut-Médoc,25375,Château Belgrave
+111590,Pessac-Léognan,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Franc"", ""Merlot"", ""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1400,Pessac-Léognan,29751,Château Larrivet Haut-Brion
+111621,Pouilly-Fumé,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Vegetarian"", ""Goat Cheese""]",12.5,France,1408,Pouilly-Fumé,30167,de Ladoucette
+111624,Chablis,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1175,Chablis,20538,William Fèvre
+111641,Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Pasta"", ""Veal""]",12.5,France,1328,Languedoc-Roussillon,26912,Domaine de la Motte
+111645,Haut-Médoc,Red,Assemblage/Bordeaux Red Blend,"[""Merlot"", ""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.5,France,1311,Haut-Médoc,25320,Château Coufran
+111648,Sancerre Les Baronnes Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Vegetarian"", ""Goat Cheese""]",12.9,France,1448,Sancerre,31938,Henri Bourgeois
+111657,Esprit Méditerranée Rosé,Rosé,Assemblage/Blend,"[""Grenache"", ""Cinsault""]","[""Pork"", ""Shellfish"", ""Vegetarian"", ""Poultry""]",12.5,France,1389,Méditerranée,24312,Château de Berne
+111667,Saint-Émilion Grand Cru (Premier Grand Cru Classé),Red,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,France,1446,Saint-Émilion Grand Cru,31568,Château Canon-La-Gaffelière
+111679,Côtes De Gascogne Classic,White,Assemblage/Blend,"[""Ugni Blanc"", ""Gros Manseng"", ""Sauvignon Blanc"", ""Colombard""]","[""Rich Fish"", ""Shellfish"", ""Vegetarian""]",10.5,France,1265,Côtes de Gascogne,24972,Domaine du Tariquet
+111687,Emilien,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,France,1262,Côtes de Bordeaux,24789,Château le Puy
+111692,Beaujolais,Red,Varietal/100%,"[""Gamay Noir""]","[""Pasta"", ""Veal"", ""Pork"", ""Poultry""]",12.5,France,1136,Beaujolais,18600,Louis Jadot
+111713,Corton-Charlemagne Grand Cru,White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese"", ""Cured Meat""]",13.0,France,1233,Corton-Charlemagne Grand Cru,22805,Bonneau du Martray
+111715,Bourgogne Pinot Noir (Vieilles Vignes),Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.5,France,1153,Bourgogne,18588,Albert Bichot
+111729,Saint-Estèphe,Red,Varietal/100%,"[""Petit Verdot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1433,Saint-Estèphe,31031,Château Le Crock
+111740,Petit Chablis,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.0,France,1401,Petit Chablis,20538,William Fèvre
+111755,Cahors Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",13.5,France,1169,Cahors,19987,Clos La Coutale
+111763,Bourgogne Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese"", ""Cured Meat""]",13.0,France,1153,Bourgogne,22801,Louis Latour
+111765,Bordeaux Rouge,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Merlot""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.0,France,1149,Bordeaux,17848,Michel Lynch
+111773,Lacoste Borie Pauillac,Red,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1396,Pauillac,29282,Château Grand-Puy-Lacoste
+111792,Sancerre Rouge Les Baronnes,Red,Varietal/100%,"[""Pinot Noir""]","[""Fish"", ""Poultry"", ""Soft Cheese""]",13.0,France,1448,Sancerre,31938,Henri Bourgeois
+111803,Pouilly-Fuissé,White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Vegetarian"", ""Cured Meat""]",13.0,France,1407,Pouilly-Fuissé,22801,Louis Latour
+111829,Bordeaux,Red,Assemblage/Bordeaux Red Blend,"[""Merlot"", ""Cabernet Sauvignon"", ""Malbec""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,France,1149,Bordeaux,17657,Tour de Mandelotte
+111834,Chablis 'Champs Royaux',White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.8,France,1175,Chablis,20538,William Fèvre
+111845,Côtes de Bourg,Red,Assemblage/Blend,"[""Merlot"", ""Cabernet Franc"", ""Malbec""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",14.2,France,1263,Côtes de Bourg,24012,Roc de Cambes
+111872,Bourgogne Pinot Noir (La Vignée),Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.5,France,1153,Bourgogne,19049,Bouchard Père & Fils
+111907,Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",13.5,Argentina,2066,San Juan,33661,Tussock Jumper
+111927,Rare Vintage Brut Champagne,Sparkling,Assemblage/Champagne Blend,"[""Chardonnay"", ""Pinot Noir"", ""Pinot Meunier""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.0,France,1188,Champagne,21922,Veuve Clicquot
+111932,Margaux (Grand Cru Classé),Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,France,1342,Margaux,27980,Château Marquis d'Alesme
+111951,Bordeaux,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",14.5,France,1149,Bordeaux,17137,Les Portes de Bordeaux
+111961,Saint-Émilion Grand Cru,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.8,France,1446,Saint-Émilion Grand Cru,31586,Château de Fonbel
+111967,Saint-Émilion Grand Cru (Grand Cru Classé),Red,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1446,Saint-Émilion Grand Cru,31810,Château Barde-Haut
+111973,Bourgogne Cuvée Latour,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,France,1153,Bourgogne,22801,Louis Latour
+111987,Margaux du Château Margaux,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,France,1342,Margaux,27963,Château Margaux
+112001,Grande Réserve Sancerre Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Vegetarian"", ""Goat Cheese""]",13.2,France,1448,Sancerre,31938,Henri Bourgeois
+112010,Bordeaux Supérieur,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.8,France,1151,Bordeaux Supérieur,18543,Château de Ribebon
+112028,Brut Nature Silver Champagne Grand Cru 'Bouzy',Sparkling,Varietal/100%,"[""Pinot Noir""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.0,France,1193,Champagne Grand Cru 'Bouzy',22184,Andre Clouet
+112039,Saint-Émilion Grand Cru,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.3,France,1446,Saint-Émilion Grand Cru,31560,Château Peymouton
+112084,Oenothèque Brut Champagne,Sparkling,Assemblage/Blend,"[""Pinot Noir"", ""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1188,Champagne,21604,Dom Pérignon
+112089,Graves,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,France,1306,Graves,25094,Clos Floridène
+112094,Margaux (Grand Cru Classé),Red,Varietal/100%,"[""Petit Verdot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,France,1342,Margaux,28015,Château Boyd-Cantenac
+112125,Moulis-en-Médoc,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.5,France,1368,Moulis-en-Médoc,28392,Château Bel-Air Lagrave
+112149,Bordeaux Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Pork"", ""Vegetarian"", ""Poultry"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.5,France,1149,Bordeaux,17848,Michel Lynch
+112171,Sancerre Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Vegetarian"", ""Goat Cheese""]",12.5,France,1448,Sancerre,31989,Comte Lafond
+112185,Rosé,Rosé,Varietal/100%,"[""Grenache""]","[""Pasta"", ""Vegetarian"", ""Appetizer"", ""Snack"", ""Lean Fish""]",13.5,France,1474,Vin de France,33853,Hampton Water
+112201,Sauvignon de Seguin Bordeaux,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Pork"", ""Vegetarian"", ""Poultry"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.0,France,1149,Bordeaux,18424,Château de Seguin
+112229,Saint-Émilion Grand Cru (Grand Cru Classé),Red,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,France,1446,Saint-Émilion Grand Cru,31836,Château Laroze
+112237,Saint-Émilion Grand Cru (Grand Cru Classé),Red,Assemblage/Blend,"[""Merlot"", ""Petit Verdot"", ""Cabernet Franc""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,France,1446,Saint-Émilion Grand Cru,31678,Château Yon-Figeac
+112243,Saint-Émilion Grand Cru,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1446,Saint-Émilion Grand Cru,31887,Château Grand Barrail Lamarzelle Figeac
+112247,Fronsac,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",15.0,France,1292,Fronsac,24844,Château Dalem
+112251,Parfums de Vigne Bourgogne Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese"", ""Cured Meat""]",12.8,France,1153,Bourgogne,18647,Francois Martenot
+112255,Bourgogne Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese"", ""Cured Meat""]",13.0,France,1153,Bourgogne,23279,Francois Carillon
+112341,L'Abeille de Fieuzal Pessac-Léognan,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1400,Pessac-Léognan,29871,Château de Fieuzal
+112353,Saint-Émilion Grand Cru,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1446,Saint-Émilion Grand Cru,31729,Château Grand-Pey-Lescours
+112381,Margaux,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.5,France,1342,Margaux,27969,Château Monbrison
+112454,Pomerol,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1404,Pomerol,29914,Château La Croix de Gay
+112483,Bordeaux,Red,Assemblage/Blend,"[""Merlot"", ""Petit Verdot"", ""Cabernet Sauvignon"", ""Cabernet Franc""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,France,1149,Bordeaux,18235,Château Pericou
+112511,Pomerol,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,France,1404,Pomerol,29934,Château Certan de May
+112526,Saint-Émilion Grand Cru,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Franc"", ""Merlot"", ""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,France,1446,Saint-Émilion Grand Cru,31574,Château Haut-Segottes
+112578,Gevrey-Chambertin,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,France,1298,Gevrey-Chambertin,24990,Claude Dugat
+112582,Nocturne Champagne (Sec),Sparkling,Assemblage/Champagne Blend,"[""Chardonnay"", ""Pinot Noir"", ""Pinot Meunier""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1188,Champagne,21280,Taittinger
+112592,Saint-Émilion Grand Cru,Red,Assemblage/Blend,"[""Merlot"", ""Petit Verdot"", ""Cabernet Sauvignon"", ""Cabernet Franc"", ""Malbec""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.8,France,1446,Saint-Émilion Grand Cru,31537,Château Carteau
+112596,Saint-Émilion Grand Cru,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1446,Saint-Émilion Grand Cru,31633,Château Lapelletrie
+112616,Les Cédres Châteauneuf-du-Pape,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Lamb"", ""Pork"", ""Poultry""]",14.5,France,1216,Châteauneuf-du-Pape,25054,Paul Jaboulet Aîné
+112641,Crémant de Bourgogne Brut,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Gamay Noir""]","[""Shellfish"", ""Poultry"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.5,France,1250,Crémant de Bourgogne,18647,Francois Martenot
+112664,Meursault Blanc,White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese"", ""Cured Meat""]",12.9,France,1349,Meursault,23420,Domaine Coche-Dury
+112689,Pessac-Léognan,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.0,France,1400,Pessac-Léognan,29764,Château Baret
+112695,Saint-Émilion Grand Cru (Grand Cru Classé),Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,France,1446,Saint-Émilion Grand Cru,31737,Château Villemaurine
+112711,Sancerre La Bourgeoise Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Vegetarian"", ""Goat Cheese""]",13.5,France,1448,Sancerre,31938,Henri Bourgeois
+112716,Les Menuts Saint-Émilion Grand Cru,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Franc"", ""Merlot"", ""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.5,France,1446,Saint-Émilion Grand Cru,31572,Château La Grace Dieu-Les Menuts
+112727,Vacqueyras,Red,Assemblage/Blend,"[""Syrah/Shiraz"", ""Grenache""]","[""Beef"", ""Lamb"", ""Game Meat""]",14.0,France,1468,Vacqueyras,24507,Château des Tours
+112732,Bourgogne Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.5,France,1153,Bourgogne,17017,La Cave d'Augustin Florent
+112756,Chardonnay Bourgogne Les Ursulines,White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese"", ""Cured Meat""]",12.5,France,1153,Bourgogne,18693,Jean-Claude Boisset
+112777,Chablis Cellier de La Sablière,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1175,Chablis,18600,Louis Jadot
+112790,Châteauneuf-du-Pape,Red,Assemblage/Rhône Red Blend,"[""Carignan/Cariñena"", ""Syrah/Shiraz"", ""Grenache"", ""Mourvedre""]","[""Lamb"", ""Pork"", ""Poultry""]",14.0,France,1216,Châteauneuf-du-Pape,22565,Les Courlandes
+112809,Réserve Spéciale Pauillac,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.5,France,1396,Pauillac,17717,Barons de Rothschild (Lafite)
+112830,Rosé,Rosé,Assemblage/Blend,"[""Grenache"", ""Cinsault""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",12.0,France,1474,Vin de France,33752,Prophecy
+112834,Dom Ruinart Rosé Brut Champagne,Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1188,Champagne,20584,Ruinart
+112861,Menetou-Salon Morogues Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Vegetarian"", ""Goat Cheese""]",13.3,France,1467,Upper Loire,33395,Henry Pellé
+112862,Corbières,Red,Assemblage/Rhône Red Blend,"[""Syrah/Shiraz"", ""Grenache"", ""Mourvedre"", ""Carignan/Cariñena""]","[""Beef"", ""Pasta"", ""Veal""]",14.0,France,1228,Corbières,22706,Château d’Aussières
+112872,Crémant de Bourgogne Brut,Sparkling,Assemblage/Blend,"[""Gamay Noir"", ""Chardonnay"", ""Pinot Noir"", ""Aligoté""]","[""Shellfish"", ""Poultry"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.0,France,1250,Crémant de Bourgogne,19257,Léonce Bocquet
+112875,Vieille Vigne Gevrey-Chambertin,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,France,1298,Gevrey-Chambertin,24980,Domaine Fourrier
+112879,Chablis,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1175,Chablis,20328,Domaine Nathalie et Gilles Fevre
+112923,La Reine Des Bois Châteauneuf-du-Pape,Red,Assemblage/Rhône Red Blend,"[""Syrah/Shiraz"", ""Grenache"", ""Mourvedre""]","[""Lamb"", ""Pork"", ""Poultry""]",14.5,France,1216,Châteauneuf-du-Pape,22379,Domaine de la Mordorée
+112948,Francs-Côtes de Bordeaux,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",14.5,France,1291,Francs-Côtes de Bordeaux,27041,Château Marsau
+112950,Meursault Clos de la Barre,White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese"", ""Cured Meat""]",13.0,France,1349,Meursault,28145,Domaine des Comtes Lafon
+112963,Sauvignon Blanc Bordeaux,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Pork"", ""Vegetarian"", ""Poultry"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.0,France,1149,Bordeaux,17832,Dourthe N°1
+112987,Gevrey-Chambertin,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,France,1298,Gevrey-Chambertin,24986,Lou Dumont
+113011,Bourgogne Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese"", ""Cured Meat""]",13.0,France,1153,Bourgogne,17017,La Cave d'Augustin Florent
+113050,Mercurey Premier Cru 'Clos Tonnerre',Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.5,France,1347,Mercurey,28120,Michel Juillot
+113095,Morgon,Red,Varietal/100%,"[""Gamay Noir""]","[""Pasta"", ""Veal"", ""Pork"", ""Poultry""]",12.5,France,1366,Morgon,28343,G. Descombes
+113101,Viognier Secret de Famille,White,Assemblage/Blend,"[""Grenache Blanc"", ""Bourboulenc"", ""Viognier"", ""Marsanne""]","[""Pork"", ""Rich Fish"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry"", ""Cured Meat""]",12.5,France,1421,Rhone Valley,25054,Paul Jaboulet Aîné
+113116,Caroline Graves,White,Assemblage/Blend,"[""Sauvignon Blanc"", ""Sémillon"", ""Sauvignon Gris""]","[""Pork"", ""Vegetarian"", ""Poultry"", ""Appetizer"", ""Snack"", ""Lean Fish""]",13.5,France,1306,Graves,25088,Château de Chantegrive
+113142,Bourgogne Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.0,France,1153,Bourgogne,19082,David Duband
+113154,Bourgogne Gamay,Red,Varietal/100%,"[""Gamay Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,France,1153,Bourgogne,22801,Louis Latour
+113191,Caillou Blanc,White,Assemblage/Blend,"[""Sauvignon Blanc"", ""Sémillon"", ""Muscadelle""]","[""Pork"", ""Vegetarian"", ""Poultry"", ""Appetizer"", ""Snack"", ""Lean Fish""]",13.7,France,1149,Bordeaux,18208,Château Talbot
+113193,Listrac-Médoc,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,France,1334,Listrac-Médoc,27222,Château Ducluzeau
+113211,Beaujolais Gamay,Red,Varietal/100%,"[""Gamay Noir""]","[""Pasta"", ""Veal"", ""Pork"", ""Poultry""]",13.0,France,1136,Beaujolais,16691,Barton & Guestier
+113226,Les Monts Damnés Sancerre,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Vegetarian"", ""Goat Cheese""]",12.0,France,1448,Sancerre,33467,Pascal Cotat
+113240,Chambolle-Musigny,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.5,France,1184,Chambolle-Musigny,23755,Domaine Comte Georges de Vogüé
+113265,Saint-Émilion Grand Cru,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.0,France,1446,Saint-Émilion Grand Cru,31861,Château La Chapelle Aux Moines
+113284,La Reserve d'Angludet,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1342,Margaux,28035,Château Angludet
+113288,Brut Champagne,Sparkling,Assemblage/Champagne Blend,"[""Chardonnay"", ""Pinot Noir"", ""Pinot Meunier""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1188,Champagne,20622,Thienot
+113321,V.O. Version Originale Blanc de Blancs Extra Brut Champagne Grand Cru,Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.0,France,1188,Champagne,21583,Jacques Selosse
+113332,Royal Brut Champagne Grand Cru,Sparkling,Assemblage/Blend,"[""Pinot Noir"", ""Carignan/Cariñena"", ""Syrah/Shiraz"", ""Chardonnay"", ""Merlot""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1188,Champagne,21599,Pommery
+113344,Pure Extra Brut Champagne,Sparkling,Assemblage/Champagne Blend,"[""Pinot Meunier"", ""Chardonnay"", ""Pinot Noir""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1188,Champagne,21702,Pol Roger
+113421,Chablis,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1175,Chablis,20440,Domaine Laurent Tribut
+113452,Les Boucauds Sancerre Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Vegetarian"", ""Goat Cheese""]",13.0,France,1448,Sancerre,31935,Claude Riffault
+113462,Bourgogne Aligoté,White,Varietal/100%,"[""Aligoté""]","[""Pasta"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese"", ""Cured Meat""]",13.0,France,1154,Bourgogne Aligoté,17017,La Cave d'Augustin Florent
+113489,Blanc de Blancs Brut Champagne Grand Cru 'Chouilly',Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.0,France,1188,Champagne,20785,Lenoble
+113600,Blanc de Blancs Brut Champagne,Sparkling,Varietal/100%,"[""Pinot Noir""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.0,France,1188,Champagne,20570,Drappier
+113638,Grande Réserve Côtes de Provence Rosé,Rosé,Assemblage/Blend,"[""Grenache"", ""Syrah/Shiraz""]","[""Pork"", ""Shellfish"", ""Vegetarian"", ""Poultry""]",12.5,France,1266,Côtes de Provence,30341,Château Reillanne
+113690,Crémant d'Alsace Cuvée Julien Brut,Sparkling,Assemblage/Blend,"[""Pinot Auxerrois"", ""Pinot Blanc""]","[""Shellfish"", ""Poultry"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.5,France,1248,Crémant d'Alsace,16415,Dopff au Moulin
+113695,Sauternes (Grand Cru Classé),Dessert,Assemblage/Blend,"[""Sauvignon Blanc"", ""Sémillon"", ""Muscadelle""]","[""Fruit Dessert"", ""Blue Cheese""]",14.0,France,1455,Sauternes,32291,Château Lamothe Guignard
+113730,Pommard Premier Cru 'Grand Clos des Épenots',Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,France,1405,Pommard,23305,Domaine de Courcel
+113754,Tempranillo,Red,Varietal/100%,"[""Tempranillo""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",13.5,Spain,1967,Castilla,33661,Tussock Jumper
+113811,Crémant de Loire Brut,Sparkling,Assemblage/Blend,"[""Cabernet Franc"", ""Chardonnay"", ""Chenin Blanc""]","[""Shellfish"", ""Poultry"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.0,France,1252,Crémant de Loire,27648,Lacheteau
+113913,Blanc de Blancs Extra Brut Champagne Grand Cru 'Le Mesnil-sur-Oger',Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.0,France,1196,Champagne Grand Cru 'Le Mesnil-sur-Oger',22200,Pierre Peters
+113916,Crémant de Loire Brut,Sparkling,Assemblage/Blend,"[""Cabernet Franc"", ""Chardonnay"", ""Chenin Blanc""]","[""Shellfish"", ""Poultry"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.5,France,1252,Crémant de Loire,27762,De Chanceny
+114025,Rosé,Rosé,Assemblage/Blend,"[""Grenache"", ""Cinsault""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",12.5,France,1474,Vin de France,33903,La Belle Angèle
+114265,Côtes de Provence Rosé,Rosé,Assemblage/Provence Rosé Blend,"[""Syrah/Shiraz"", ""Cabernet Sauvignon"", ""Grenache"", ""Sémillon"", ""Mourvedre"", ""Cinsault"", ""Ugni Blanc"", ""Rolle/Rollo""]","[""Pork"", ""Shellfish"", ""Vegetarian"", ""Poultry""]",13.5,France,1266,Côtes de Provence,30248,Château La Tour de l'Évêque
+114325,Côtes de Provence Rosé,Rosé,Varietal/100%,"[""Cinsault""]","[""Pork"", ""Shellfish"", ""Vegetarian"", ""Poultry""]",13.0,France,1266,Côtes de Provence,24227,VieVité
+114606,Blanc de Blancs Millésime Prestige Brut Champagne Grand Cru,Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1188,Champagne,21290,Duval-Leroy
+114717,Coteaux d'Aix-en-Provence Rosé,Rosé,Assemblage/Provence Rosé Blend,"[""Syrah/Shiraz"", ""Cinsault"", ""Grenache""]","[""Seafood"", ""Shellfish"", ""Vegetarian"", ""Poultry"", ""Tomato Dishes""]",13.0,France,1411,Provence,30338,Moonlight & Roses
+114932,Organic Monastrell,Red,Varietal/100%,"[""Monastrell""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",13.5,Spain,1985,Jumilla,33661,Tussock Jumper
+114973,Sancerre Les Baronnes Rosé,Rosé,Varietal/100%,"[""Pinot Noir""]","[""Aperitif"", ""Snack"", ""Salad"", ""Vegetarian""]",13.5,France,1448,Sancerre,31938,Henri Bourgeois
+115171,Pessac-Léognan,Red,Assemblage/Bordeaux Red Blend,"[""Merlot"", ""Cabernet Sauvignon"", ""Petit Verdot""]","[""Beef"", ""Veal"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,France,1400,Pessac-Léognan,29759,Château Pontet-Caillou
+115267,Brut (Blanc de Blancs),Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",10.5,France,1474,Vin de France,33802,Pol Clément
+115365,Les Folies de la Marquetterie Champagne,Sparkling,Assemblage/Champagne Blend,"[""Chardonnay"", ""Pinot Noir"", ""Pinot Meunier""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1188,Champagne,21280,Taittinger
+115628,Grande Reserve Brut Champagne Premier Cru,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Meunier"", ""Pinot Nero""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1188,Champagne,20761,J.M. Gobillard & Fils
+115984,Comtesse Marie de France Brut Millésime Champagne Grand Cru 'Bouzy',Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1193,Champagne Grand Cru 'Bouzy',22124,Paul Bara
+116149,Grande Réserve Brut Champagne,Sparkling,Assemblage/Champagne Blend,"[""Pinot Noir"", ""Pinot Meunier"", ""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",11.0,France,1188,Champagne,21760,Vranken
+116213,Grande Cuvée Brut Rosé,Sparkling,Assemblage/Blend,"[""Gamay Noir"", ""Ugni Blanc"", ""Chardonnay""]","[""Beef"", ""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",11.5,France,1474,Vin de France,33881,Le Grand Courtâge
+116266,Blason de France Champagne,Sparkling,Assemblage/Champagne Blend,"[""Chardonnay"", ""Pinot Noir"", ""Pinot Meunier""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.0,France,1188,Champagne,21563,Perrier-Jouët
+116418,Château Chemin Royal Moulis-en-Médoc,Red,Assemblage/Bordeaux Red Blend,"[""Merlot"", ""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.8,France,1368,Moulis-en-Médoc,27242,Château Fonréaud
+116893,Grande Cuvée Blanc de Blancs Brut,Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",11.5,France,1474,Vin de France,33881,Le Grand Courtâge
+116995,Cuvée des Grands Vintages Brut Champagne Grand Cru 'Ambonnay',Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.0,France,1190,Champagne Grand Cru 'Ambonnay',22169,Eric Rodez
+117009,Santenay Rouge,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,France,1449,Santenay,22801,Louis Latour
+118457,Fleurie La Madone,Red,Varietal/100%,"[""Gamay Noir""]","[""Pasta"", ""Beef"", ""Veal"", ""Lamb"", ""Maturated Cheese""]",13.0,France,1289,Fleurie,18588,Albert Bichot
+118927,Nuits-St-Georges Les Plateaux,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,France,1392,Nuits-Saint-Georges,25086,Mongeard-Mugneret
+119803,Cinsault-Grenache Rosé,Rosé,Assemblage/Blend,"[""Grenache"", ""Cinsault""]","[""Appetizer"", ""Snack"", ""Pasta"", ""Vegetarian"", ""Chicken""]",12.0,France,1474,Vin de France,33734,La Francette
+120737,Les Dessous des Dentelles,Red,Assemblage/Rhône Red Blend,"[""Grenache"", ""Mourvedre"", ""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat""]",14.3,France,1302,Gigondas,32987,Château La Croix des Pins
+122630,Sine Nomine,Red,Assemblage/Blend,"[""Carignan/Cariñena"", ""Cabernet Sauvignon"", ""Grenache"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",15.0,Spain,2006,Priorat,18214,Gérard Depardieu
+125387,Libre Edición Especial,Red,Varietal/100%,"[""Grenache""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,Spain,2037,Vino de España,16283,Jean Biecher
+125678,Les Fuées Chambolle-Musigny 1er Cru,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,France,1184,Chambolle-Musigny,19028,Domaine Faiveley
+126285,Lou Mansengou,Dessert,Varietal/100%,"[""Petit Manseng""]","[""Rich Fish"", ""Fruit Dessert"", ""Vegetarian"", ""Poultry"", ""Soft Cheese""]",12.0,France,1322,Jurançon,32413,Domaine Larroudé
+126510,Cabardès Rosé,Rosé,Assemblage/Provence Rosé Blend,"[""Cabernet Franc"", ""Grenache"", ""Cinsault"", ""Syrah/Shiraz""]","[""Appetizer"", ""Snack"", ""Pasta"", ""Chicken"", ""Vegetarian""]",13.0,France,1165,Cabardès,19874,Château Jouclary
+127658,Marc d'Alsace Riesling,Dessert,Varietal/100%,"[""Riesling""]","[""Pork"", ""Rich Fish"", ""Spicy Food"", ""Vegetarian"", ""Cured Meat""]",48.0,France,1125,Alsace,15877,Gerard Schueller
+128544,Chablis 1er Cru 'Montmains',White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",12.5,France,1178,Chablis 1er Cru 'Montmains',20243,J. Moreau & Fils
+131656,Bobal Tierra de Castilla,Red,Varietal/100%,"[""Bobal""]","[""Beef"", ""Pasta"", ""Veal"", ""Poultry""]",13.5,Spain,1967,Castilla,28203,Ivan Barbic MW
+131787,Alegria de Hérencia del Padrí Priorat,Red,Assemblage/Priorat Red Blend,"[""Cabernet Sauvignon"", ""Grenache"", ""Merlot"", ""Carignan/Cariñena"", ""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",15.0,Spain,2006,Priorat,17091,Bernard Magrez
+132977,Bandol Cuvée Spéciale La Louffe,Red,Assemblage/Blend,"[""Mourvedre"", ""Grenache"", ""Cinsault""]","[""Beef"", ""Veal"", ""Lamb"", ""Maturated Cheese"", ""Hard Cheese""]",14.0,France,1133,Bandol,16512,Domaine Tempier
+133447,Meursault 1er Cru 'La Pièce Sous Le Bois',White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Chicken"", ""Rich Fish"", ""Shellfish"", ""Soft Cheese""]",13.5,France,1351,Meursault 1er Cru 'La pièce sous le Bois',23149,Demessey
+135859,Barbaresco,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.0,Italy,1510,Barbaresco,41113,Produttori del Barbaresco
+135860,Brunello di Montalcino,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,Italy,1531,Brunello di Montalcino,49416,Tenuta Il Poggione
+135861,Pinot Grigio Valdadige,White,Varietal/100%,"[""Pinot Grigio""]","[""Shellfish"", ""Vegetarian"", ""Mushrooms"", ""Appetizer""]",12.5,Italy,1708,Valdadige,51695,Santa Margherita
+135867,Le Difese,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Sangiovese""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry"", ""Cured Meat""]",13.0,Italy,1699,Toscana,49339,Tenuta San Guido
+135871,Barolo Marcenasco,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.0,Italy,1519,Barolo,41219,Renato Ratti
+135885,Barolo (Tradizione),Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.0,Italy,1519,Barolo,41309,Marchesi di Barolo
+135893,12 e Mezzo Primitivo del Salento,Red,Varietal/100%,"[""Primitivo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",12.5,Italy,1678,Salento,46304,Varvaglione
+135922,Rosso,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry"", ""Cured Meat""]",12.5,Italy,1699,Toscana,48714,Monte Antico
+135962,Tupungato Passo Doble Malbec-Corvina,Red,Assemblage/Blend,"[""Malbec"", ""Corvina""]","[""Beef"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.5,Argentina,2070,Tupungato,40510,Masi
+135982,Brunello di Montalcino,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,Italy,1531,Brunello di Montalcino,49126,Camigliano
+136054,Perlé,Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.5,Italy,1703,Trento,50269,Ferrari
+136136,Kurni Marche,Red,Varietal/100%,"[""Montepulciano""]","[""Beef"", ""Pasta"", ""Veal"", ""Poultry""]",15.0,Italy,1627,Marche,44842,Oasi degli Angeli
+136180,Prosecco,Sparkling,Varietal/100%,"[""Glera/Prosecco""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack"", ""Cured Meat""]",11.0,Italy,1659,Prosecco,41958,Ruffino
+136233,Toscana,Red,Assemblage/Blend,"[""Merlot"", ""Sangiovese""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry"", ""Cured Meat""]",12.5,Italy,1699,Toscana,48671,Villa Puccini
+136246,Pinot Grigio Alto Adige,White,Varietal/100%,"[""Pinot Grigio""]","[""Shellfish"", ""Vegetarian"", ""Mushrooms"", ""Appetizer""]",12.5,Italy,1690,Südtirol-Alto Adige,51695,Santa Margherita
+136522,Barbera d'Alba Superiore,Red,Varietal/100%,"[""Barbera""]","[""Pasta"", ""Veal"", ""Pork"", ""Game Meat"", ""Poultry""]",13.0,Italy,1511,Barbera d'Alba,41239,Palladino
+136646,Valpolicella Classico Superiore,Red,Assemblage/Valpolicella Red Blend,"[""Corvina"", ""Rondinella"", ""Corvinone""]","[""Beef"", ""Pasta"", ""Veal"", ""Poultry""]",14.0,Italy,1714,Valpolicella Classico,51124,Domini Veneti
+136668,Rosso di Valtellina,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.2,Italy,1718,Valtellina,44488,ARPEPE
+136825,Gaia & Rey Langhe,White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Shellfish"", ""Maturated Cheese"", ""Hard Cheese"", ""Lean Fish"", ""Cured Meat""]",14.0,Italy,1618,Langhe,44164,Gaja
+136932,Chianti Riserva,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Sangiovese"", ""Canaiolo Nero""]","[""Beef"", ""Veal"", ""Poultry""]",12.5,Italy,1542,Chianti,46857,Grifone
+136982,Prosecco,Sparkling,Varietal/100%,"[""Glera/Prosecco""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack"", ""Cured Meat""]",11.5,Italy,1659,Prosecco,41029,Gancia
+137010,Brunello di Montalcino,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.1,Italy,1531,Brunello di Montalcino,41519,La Lecciaia
+137015,Valpolicella Ripasso Superiore,Red,Assemblage/Valpolicella Red Blend,"[""Molinara"", ""Corvina"", ""Rondinella""]","[""Beef"", ""Veal"", ""Game Meat""]",13.5,Italy,1715,Valpolicella Ripasso,50583,Montigoli
+137060,Susumaniello,Red,Varietal/100%,"[""Susumaniello""]","[""Beef"", ""Pasta"", ""Lamb""]",13.5,Italy,1678,Salento,46600,Li Veli
+137062,Gavi,White,Varietal/100%,"[""Cortese""]","[""Pasta"", ""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish"", ""Cured Meat""]",12.0,Italy,1602,Gavi,43989,La Battistina
+137103,Pinot Grigio,White,Varietal/100%,"[""Pinot Grigio""]","[""Shellfish"", ""Vegetarian"", ""Mushrooms"", ""Appetizer""]",13.0,Italy,1598,Friuli-Venezia Giulia,43568,Attems
+137143,Brunello di Montalcino,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,Italy,1531,Brunello di Montalcino,48876,Verbena
+137224,Brunello di Montalcino,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.2,Italy,1531,Brunello di Montalcino,49970,Salvioni
+137457,Serra Dei Turchi Barolo,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat"", ""Maturated Cheese""]",14.5,Italy,1519,Barolo,45249,San Silvestro
+137763,Barbera,Red,Varietal/100%,"[""Barbera""]","[""Pasta"", ""Veal"", ""Pork"", ""Game Meat"", ""Poultry""]",13.0,Italy,1655,Piemonte,45249,San Silvestro
+137893,Graticciaia,Red,Varietal/100%,"[""Negroamaro""]","[""Beef"", ""Pasta"", ""Lamb""]",14.5,Italy,1662,Puglia,47012,Vallone
+137905,Chianti Colli Senesi,Red,Assemblage/Blend,"[""Sangiovese"", ""Canaiolo Nero""]","[""Beef"", ""Veal"", ""Poultry""]",12.5,Italy,1545,Chianti Colli Senesi,41998,Geografico
+137907,Valdobbiadene Prosecco Superiore Extra Dry,Sparkling,Varietal/100%,"[""Glera/Prosecco""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack"", ""Cured Meat""]",11.0,Italy,1568,Conegliano-Valdobbiadene Prosecco,46415,Cantina Produttori di Valdobbiadene-Ca'Val
+137981,Lambrusco dell'Emilia Rosso,Sparkling,Varietal/100%,"[""Lambrusco""]","[""Pork"", ""Rich Fish"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry"", ""Cured Meat""]",8.0,Italy,1582,Emilia-Romagna,42862,Fratelli Cella
+138040,Chianti,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Veal"", ""Poultry""]",12.0,Italy,1542,Chianti,49756,Villa di Campobello
+138069,Amarone della Valpolicella,Red,Assemblage/Valpolicella Red Blend,"[""Corvina"", ""Rondinella"", ""Croatina"", ""Corvinone""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Blue Cheese""]",16.5,Italy,1505,Amarone della Valpolicella,50902,Roccolo Grassi
+138071,Toscana Casamatta Bianco,White,Varietal/100%,"[""Vermentino""]","[""Pasta"", ""Vegetarian"", ""Appetizer"", ""Snack"", ""Lean Fish"", ""Cured Meat""]",12.0,Italy,1699,Toscana,49726,Bibi Graetz
+138096,Domiziano Negroamaro del Salento,Red,Varietal/100%,"[""Negroamaro""]","[""Beef"", ""Pasta"", ""Lamb""]",12.5,Italy,1662,Puglia,41441,Cantine due Palme
+138128,Angelin Langhe Nebbiolo,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,Italy,1618,Langhe,45316,Angelo Negro
+138299,Rosato,Rosé,Assemblage/Blend,"[""Barbera"", ""Dolcetto""]","[""Fish"", ""Tomato Dishes"", ""Poultry"", ""Mushrooms"", ""Blue Cheese""]",12.0,Italy,1655,Piemonte,46088,Enzo Bartoli
+138409,Arborina Barolo,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.5,Italy,1655,Piemonte,41273,Elio Altare
+138475,Duemani Cabernet Franc,Red,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry"", ""Cured Meat""]",14.5,Italy,1574,Costa Toscana,42716,Duemani
+138479,Winemaker's Collection Montepulciano d'Abruzzo,Red,Varietal/100%,"[""Montepulciano""]","[""Beef"", ""Pasta"", ""Veal"", ""Pork""]",13.0,Italy,1639,Montepulciano d'Abruzzo,50915,Zonin
+138538,Piodilei Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Shellfish"", ""Maturated Cheese"", ""Hard Cheese"", ""Lean Fish"", ""Cured Meat""]",14.0,Italy,1618,Langhe,46084,Pio Cesare
+138622,Ricarico Prestige Cuvée,Red,Assemblage/Blend,"[""Primitivo"", ""Negroamaro""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat"", ""Grilled"", ""Maturated Cheese""]",14.5,Italy,1662,Puglia,45429,Giordano
+138625,Nicolon Barbera d'Alba,Red,Varietal/100%,"[""Barbera""]","[""Pasta"", ""Veal"", ""Pork"", ""Game Meat"", ""Poultry""]",14.5,Italy,1511,Barbera d'Alba,45316,Angelo Negro
+138765,Langhe Nebbiolo,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,Italy,1618,Langhe,45965,Cascina Ballarin
+138829,Vin Santo del Chianti Classico,Dessert,Assemblage/Blend,"[""Sangiovese"", ""Malvasia"", ""Trebbiano""]","[""Beef"", ""Lamb"", ""Veal"", ""Pork"", ""Game Meat"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",15.0,Italy,3005,Vin Santo del Chianti Classico,49419,Fèlsina
+139162,Organico Sangiovese,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Pasta"", ""Veal"", ""Poultry""]",13.0,Italy,1676,Rubicone,43045,Tavernello
+139210,Al Poggio Chardonnay di Toscana,White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Vegetarian"", ""Appetizer"", ""Snack"", ""Lean Fish"", ""Cured Meat""]",13.0,Italy,1699,Toscana,42434,Castello di Ama
+139340,Moncalvina Moscato d'Asti 'Canelli',Sparkling,Varietal/100%,"[""Muscat/Moscato Bianco""]","[""Fruit Dessert"", ""Appetizer""]",5.0,Italy,1641,Moscato d'Asti,45257,Coppo
+139384,Barolo Arborina,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.2,Italy,1519,Barolo,45771,Mauro Veglio
+139388,Gabbiano Pinot Grigio,White,Varietal/>75%,"[""Pinot Grigio"", ""Chardonnay""]","[""Appetizer"", ""Shellfish"", ""Pasta"", ""Vegetarian"", ""Mushrooms""]",12.0,Italy,1736,Delle Venezie,51161,Cavaliere d'Oro
+139618,Chianti Colli Senesi,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Veal"", ""Poultry""]",12.0,Italy,1545,Chianti Colli Senesi,49723,Medici Riccardi
+139693,Zinfandel,Red,Varietal/100%,"[""Zinfandel""]","[""Beef"", ""Veal"", ""Lamb"", ""Pasta""]",14.0,Italy,1662,Puglia,46686,Masseria Trajone
+139770,Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.0,Italy,1736,Delle Venezie,52509,Cassal del Ronco
+139913,Valpolicella Ripasso,Red,Assemblage/Valpolicella Red Blend,"[""Rondinella"", ""Corvinone"", ""Corvina""]","[""Beef"", ""Veal"", ""Game Meat""]",13.5,Italy,1715,Valpolicella Ripasso,52355,Albino Armani
+140010,Rosso di Montalcino,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry"", ""Cured Meat""]",14.0,Italy,1674,Rosso di Montalcino,49970,Salvioni
+140114,La Primavera in Rosa Rosé Italia,Rosé,Assemblage/Blend,"[""Negroamaro"", ""Merlot"", ""Refosco""]","[""Aperitif"", ""Beef"", ""Pasta"", ""Seafood"", ""Shellfish"", ""Salad""]",13.0,Italy,1734,Vino d'Italia,46629,Grande Alberone
+140140,Barolo,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.0,Italy,1519,Barolo,46057,Covalli
+140147,Orvieto Classico,White,Assemblage/Blend,"[""Trebbiano"", ""Verdelho"", ""Malvasia"", ""Grechetto""]","[""Pasta"", ""Vegetarian"", ""Appetizer"", ""Snack"", ""Lean Fish"", ""Cured Meat""]",12.5,Italy,1651,Orvieto,49058,Bonacchi
+140262,Müller Thurgau Alto Adige,White,Varietal/100%,"[""Müller-Thurgau""]","[""Appetizer"", ""Snack"", ""Risotto"", ""Seafood"", ""Vegetarian""]",13.0,Italy,1690,Südtirol-Alto Adige,47681,Kettmeir
+140273,Vigneto Bellavista Chianti Classico,Red,Assemblage/Blend,"[""Sangiovese"", ""Malvasia Nera""]","[""Beef"", ""Veal"", ""Poultry""]",13.0,Italy,1699,Toscana,42434,Castello di Ama
+140410,Collection Merlot,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",12.5,Italy,1701,Trentino,50058,Cavit
+140422,Greco di Tufo,White,Varietal/100%,"[""Greco""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack""]",13.0,Italy,1606,Greco di Tufo,41756,Villa Raiano
+140694,Lodai Maremma Toscana,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry"", ""Cured Meat""]",13.5,Italy,1628,Maremma Toscana,49325,Fertuna
+140773,Moscato d'Asti,Sparkling,Varietal/100%,"[""Muscat/Moscato""]","[""Fruit Dessert"", ""Appetizer""]",5.5,Italy,1641,Moscato d'Asti,45426,Manfredi
+140817,Barbera d'Asti,Red,Varietal/100%,"[""Barbera""]","[""Pasta"", ""Veal"", ""Pork"", ""Game Meat"", ""Poultry""]",12.5,Italy,1512,Barbera d'Asti,45304,Il Pozzo
+140819,Cannubi San Lorenzo-Ravera Barolo,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.5,Italy,1519,Barolo,41244,Giuseppe Rinaldi
+140831,Barbera d’Alba Pilade,Red,Varietal/100%,"[""Barbera""]","[""Pasta"", ""Veal"", ""Pork"", ""Game Meat"", ""Poultry""]",14.0,Italy,1511,Barbera d'Alba,45965,Cascina Ballarin
+140962,Riserva Prêt-A-Porter,Red,Assemblage/Valpolicella Red Blend,"[""Corvina"", ""Corvinone"", ""Rondinella"", ""Molinara""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Blue Cheese""]",15.5,Italy,1505,Amarone della Valpolicella,40883,Bottega
+141176,Etna Santo Spirito Bianco,White,Varietal/100%,"[""Carricante""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack""]",13.2,Italy,1584,Etna,43209,Tenuta delle Terre Nere
+141193,Brachetto d'Acqui,Sparkling,Varietal/100%,"[""Brachetto""]","[""Appetizer"", ""Snack"", ""Fruit"", ""Cake"", ""Cream""]",6.0,Italy,1528,Brachetto d'Acqui,40964,Il Falchetto
+141236,Messiio Maremma Toscana,Red,Assemblage/Tuscan Red Blend,"[""Sangiovese"", ""Cabernet Sauvignon"", ""Syrah/Shiraz"", ""Merlot""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry"", ""Cured Meat""]",13.5,Italy,1628,Maremma Toscana,49325,Fertuna
+141426,Lagrein,Red,Varietal/100%,"[""Lagrein""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",13.0,Italy,1690,Südtirol-Alto Adige,50113,Kössler
+141462,Toscana Gratius,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry"", ""Cured Meat""]",13.5,Italy,1699,Toscana,42108,Il Molino di Grace
+141586,Nobbio Barbera d'Asti,Red,Varietal/100%,"[""Barbera""]","[""Pasta"", ""Veal"", ""Pork"", ""Game Meat"", ""Poultry""]",15.0,Italy,1512,Barbera d'Asti,46132,Roberto Ferraris
+141799,Barolo Vigneto Cannubi,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.0,Italy,1519,Barolo,41308,Comm. G.B. Burlotto
+141805,Perlé Nero,Sparkling,Varietal/100%,"[""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Poultry""]",12.5,Italy,1703,Trento,50269,Ferrari
+141829,Langhe Rosato,Rosé,Assemblage/Blend,"[""Nebbiolo"", ""Barbera""]","[""Beef"", ""Lamb"", ""Veal"", ""Pork"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry"", ""Mushrooms"", ""Soft Cheese""]",12.5,Italy,1618,Langhe,46097,Trediberri
+141869,101 Moscato d'Asti,Sparkling,Varietal/100%,"[""Muscat/Moscato Bianco""]","[""Fruit Dessert"", ""Appetizer""]",5.5,Italy,1641,Moscato d'Asti,45778,Ca’ del Baio
+141879,Barbera D'Alba,Red,Varietal/100%,"[""Barbera""]","[""Pasta"", ""Veal"", ""Pork"", ""Game Meat"", ""Poultry""]",14.0,Italy,1511,Barbera d'Alba,45334,Oddero
+141987,Toscana Il Volano,Red,Assemblage/Blend,"[""Merlot"", ""Sangiovese""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry"", ""Cured Meat""]",13.5,Italy,1699,Toscana,42108,Il Molino di Grace
+142170,Torgaio Toscana,Red,Assemblage/Blend,"[""Sangiovese"", ""Merlot"", ""Alicante Bouschet"", ""Petit Verdot""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry"", ""Cured Meat""]",13.0,Italy,1699,Toscana,41958,Ruffino
+142211,Primitivo Di Manduria,Red,Varietal/100%,"[""Primitivo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",14.0,Italy,1658,Primitivo di Manduria,46987,La Pruina
+142639,Dolcetto d'Alba,Red,Varietal/100%,"[""Dolcetto""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",13.5,Italy,1579,Dolcetto d'Alba,41207,Bartolo Mascarello
+142692,Cerequio Barolo,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",13.7,Italy,1519,Barolo,45607,Boroli
+142747,Gavi di Gavi,White,Varietal/100%,"[""Cortese""]","[""Pasta"", ""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish"", ""Cured Meat""]",12.5,Italy,1602,Gavi,46033,Bricco dei Guazzi
+142875,Vin Santo del Chianti Classico S. Niccolò,Dessert,Assemblage/Blend,"[""Chardonnay"", ""Trebbiano"", ""Malvasia Nera""]","[""Beef"", ""Lamb"", ""Pork"", ""Rich Fish"", ""Spicy Food"", ""Vegetarian"", ""Poultry""]",16.0,Italy,3005,Vin Santo del Chianti Classico,42444,Castellare
+142957,D'Annona Barbera d'Asti Superiore,Red,Varietal/100%,"[""Barbera""]","[""Pasta"", ""Veal"", ""Pork"", ""Game Meat"", ""Poultry""]",13.0,Italy,1512,Barbera d'Asti,46249,Il Cascinone
+142975,Chianti,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Veal"", ""Poultry""]",12.0,Italy,1542,Chianti,41950,Rubinello
+143050,Gran Maestro Amarone della Valpolicella,Red,Assemblage/Valpolicella Red Blend,"[""Corvina"", ""Rondinella"", ""Molinara""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Blue Cheese""]",15.0,Italy,1505,Amarone della Valpolicella,46654,Maestro Italiano
+143080,Amarone della Valpolicella Classico,Red,Assemblage/Valpolicella Red Blend,"[""Corvina"", ""Rondinella"", ""Molinara"", ""Corvinone""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Blue Cheese""]",15.8,Italy,1506,Amarone della Valpolicella Classico,51970,Cottini
+143130,Costa Russi Grappa di Nebbiolo,Dessert,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",45.0,Italy,3214,Grappa di Barbaresco,44164,Gaja
+143158,Dolcetto D'Alba,Red,Varietal/100%,"[""Dolcetto""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",13.5,Italy,1579,Dolcetto d'Alba,44147,Pertinace
+143169,Chianti Classico,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Veal"", ""Poultry""]",12.5,Italy,1543,Chianti Classico,49058,Bonacchi
+143191,Vitali Trebbiano d'Abruzzo,White,Varietal/100%,"[""Trebbiano d'Abruzzo""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack""]",12.7,Italy,1501,Abruzzo,40751,Venea
+143222,Dulcis Moscato d'Asti,Dessert,Varietal/100%,"[""Muscat/Moscato""]","[""Fruit Dessert"", ""Appetizer"", ""Cake""]",5.5,Italy,1641,Moscato d'Asti,45249,San Silvestro
+143287,Orvieto,White,Varietal/100%,"[""Trebbiano""]","[""Pasta"", ""Vegetarian"", ""Appetizer"", ""Snack"", ""Lean Fish"", ""Cured Meat""]",12.5,Italy,1651,Orvieto,41959,Sensi
+143348,Malvasia Nera,Red,Varietal/100%,"[""Malvasia Nera""]","[""Beef"", ""Pasta"", ""Lamb""]",12.0,Italy,1678,Salento,46647,Suolo Rosso
+143618,Chianti Classico Riserva,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Veal"", ""Poultry""]",13.0,Italy,1543,Chianti Classico,42399,Antico Italiano
+143800,Narin Barbaresco,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.5,Italy,1510,Barbaresco,45329,Carlo Giacosa
+143806,Solatio Moscato d'Asti,White,Varietal/100%,"[""Muscat/Moscato""]","[""Appetizer"", ""Fruit Dessert"", ""Soft Cheese""]",5.0,Italy,1508,Asti,41092,Roberto Sarotto
+143949,Gran Reserva,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Pasta"", ""Veal"", ""Poultry""]",13.0,Spain,2033,Valdepeñas,42342,Cultura Vini
+143965,Barolo Bussia,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.0,Italy,1519,Barolo,46193,Tenuta Rocca
+144009,Sarrocco Dolcetto d'Alba,Red,Varietal/100%,"[""Dolcetto""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",12.5,Italy,1579,Dolcetto d'Alba,41133,Giacosa Fratelli
+144081,Barbera d'Alba,Red,Varietal/100%,"[""Barbera""]","[""Pasta"", ""Veal"", ""Pork"", ""Game Meat"", ""Poultry""]",15.0,Italy,1511,Barbera d'Alba,45828,Filippo Gallino
+144083,Traminer,White,Varietal/100%,"[""Traminer""]","[""Pasta"", ""Shellfish"", ""Maturated Cheese"", ""Hard Cheese"", ""Lean Fish"", ""Cured Meat""]",12.5,Italy,1598,Friuli-Venezia Giulia,43523,Borgo Magredo
+144337,Tre Soli Tre Grappa Invecchiata,Dessert,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",43.0,Italy,1655,Piemonte,45593,Berta
+144468,San Bastian Barbera d'Asti,Red,Varietal/100%,"[""Barbera""]","[""Pasta"", ""Veal"", ""Pork"", ""Game Meat"", ""Poultry""]",14.0,Italy,1512,Barbera d'Asti,41002,Poderi Rosso Giovanni
+144632,Recioto della Valpolicella Classico,Dessert,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Poultry""]",12.5,Italy,3173,Recioto della Valpolicella Classico,50478,Cantina Valpolicella Negrar
+144668,Bricco Francesco Rocche dell'Annunziata Barolo,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.2,Italy,1519,Barolo,41299,Rocche Costamagna
+144734,Naunda Barbera d'Alba Superiore,Red,Varietal/100%,"[""Barbera""]","[""Pasta"", ""Veal"", ""Pork"", ""Game Meat"", ""Poultry""]",14.5,Italy,1511,Barbera d'Alba,45289,Bric Cenciurio
+144931,Langhe Rosso Ultimi Grappoli,Red,Assemblage/Blend,"[""Nebbiolo"", ""Barbera""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",16.0,Italy,1618,Langhe,45965,Cascina Ballarin
+145359,Tre Torri Carignano del Sulcis,Rosé,Varietal/100%,"[""Carignan/Cariñena""]","[""Beef"", ""Spicy Food""]",13.0,Italy,1536,Carignano del Sulcis,47497,Santadi
+146235,Cortese Piemonte,White,Varietal/100%,"[""Cortese""]","[""Pasta"", ""Shellfish"", ""Maturated Cheese"", ""Hard Cheese"", ""Lean Fish"", ""Cured Meat""]",11.5,Italy,1655,Piemonte,46248,Castelvero
+146904,Pinot Grigio,White,Varietal/100%,"[""Pinot Grigio""]","[""Shellfish"", ""Vegetarian"", ""Mushrooms"", ""Appetizer""]",12.0,Italy,1598,Friuli-Venezia Giulia,43518,Flaibani
+146941,Friulano,White,Varietal/100%,"[""Friulano/Sauvignonasse""]","[""Pasta"", ""Shellfish"", ""Maturated Cheese"", ""Hard Cheese"", ""Lean Fish"", ""Cured Meat""]",13.0,Italy,1598,Friuli-Venezia Giulia,43482,Cantarutti
+147123,Belcaro Vin Santo del Chianti Classico,Dessert,Assemblage/Blend,"[""Trebbiano"", ""Malvasia""]","[""Beef"", ""Lamb"", ""Pork"", ""Spicy Food""]",15.5,Italy,3005,Vin Santo del Chianti Classico,42419,San Felice
+147453,Bardolino Classico,Red,Assemblage/Valpolicella Red Blend,"[""Corvina"", ""Rondinella"", ""Molinara""]","[""Pasta"", ""Poultry"", ""Soft Cheese""]",12.5,Italy,1518,Bardolino Classico,51195,Carlo Zenegaglia
+147976,Pinot Grigio,White,Varietal/100%,"[""Pinot Grigio""]","[""Shellfish"", ""Vegetarian"", ""Mushrooms"", ""Appetizer""]",12.0,Italy,1721,Veneto,51167,Grandi Mori
+148270,Blu Prosecco Extra Dry,Sparkling,Varietal/100%,"[""Glera/Prosecco""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack"", ""Cured Meat""]",12.5,Italy,1659,Prosecco,52329,Riondo
+148530,Fiano di Avellino,White,Varietal/100%,"[""Fiano""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack""]",13.0,Italy,1589,Fiano di Avellino,41676,D'Antiche Terre
+148642,Malvasia,White,Varietal/100%,"[""Malvasia""]","[""Pasta"", ""Shellfish"", ""Maturated Cheese"", ""Hard Cheese"", ""Lean Fish"", ""Cured Meat""]",14.0,Italy,1567,Collio,43516,Venica & Venica
+149121,Müller Thurgau Valle d'Aosta,White,Varietal/100%,"[""Müller-Thurgau""]","[""Shellfish"", ""Spicy Food"", ""Vegetarian"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.5,Italy,1710,Valle d'Aosta,50447,Anselmet
+149375,Langhe Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pasta"", ""Shellfish"", ""Maturated Cheese"", ""Hard Cheese"", ""Lean Fish"", ""Cured Meat""]",12.5,Italy,1618,Langhe,46279,Marco Capra
+149407,Langhe Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Appetizer"", ""Pizza"", ""Lean Fish"", ""Maturated Cheese"", ""Cured Meat""]",13.0,Italy,1618,Langhe,44116,Mustela
+149550,Barolo Riserva,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat"", ""Hard Cheese""]",14.5,Italy,1519,Barolo,44266,Cascina Ghercina
+149765,Barolo,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.0,Italy,1519,Barolo,45715,Francesco Scanavino
+150384,Cerequio Barolo,Red,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.0,Italy,1519,Barolo,45273,Saglietti Flavio
+150820,Fiano del Salento,White,Varietal/100%,"[""Fiano""]","[""Seafood"", ""Vegetarian"", ""Appetizer"", ""Snack""]",12.5,Italy,1678,Salento,47347,Mottura
+151255,Talento Trento Brut,Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.6,Italy,1703,Trento,50272,Rotari
+151328,Fragolino,Sparkling,Varietal/100%,"[""Fragolino""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",8.0,Italy,1582,Emilia-Romagna,42830,Bautista Martí
+151878,Grappa Riserva Botti da Sherry,Dessert,Varietal/100%,"[""Nebbiolo""]","[""Beef"", ""Lamb"", ""Veal"", ""Maturated Cheese"", ""Hard Cheese"", ""Mushrooms""]",44.0,Italy,1655,Piemonte,46037,Sibona
+152976,Rive di Refrontolo Valdobbiadene Prosecco Superiore Brut Nature,Sparkling,Varietal/100%,"[""Glera/Prosecco""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack"", ""Cured Meat""]",11.5,Italy,3721,Conegliano-Valdobbiadene Prosecco Superiore Rive,52075,De Stefani
+153536,Grappa di Amarone della Valpolicella,Dessert,Assemblage/Blend,"[""Corvina"", ""Rondinella"", ""Molinara""]","[""Chocolate"", ""Sweet Dessert""]",43.0,Italy,1713,Valpolicella,44939,Tommasi
+153611,Manzoni Moscato Spumante,Sparkling,Assemblage/Blend,"[""Raboso Piave"", ""Muscat of Hamburg""]","[""Appetizer"", ""Snack"", ""Lean Fish"", ""Fruit""]",11.5,Italy,1721,Veneto,51547,Bonotto delle Tezze
+153810,Grappa Cru Monovitigno Picolit,Dessert,Varietal/100%,"[""Picolit""]","[""Ham"", ""Maturated Cheese"", ""Hard Cheese"", ""Cured Meat""]",50.0,Italy,1598,Friuli-Venezia Giulia,43381,Grappa Nonino
+154979,Fior di Vigna Dolce Rosso,Dessert,Varietal/100%,"[""Brachetto""]","[""Chocolate"", ""Sweet Dessert"", ""Fruit""]",4.0,Italy,1618,Langhe,44162,Vallebelbo
+155174,The Merchant's Rosé,Rosé,Varietal/100%,"[""Garnacha""]","[""Beef"", ""Lamb"", ""Pork"", ""Maturated Cheese"", ""Hard Cheese""]",11.5,Spain,1966,Cariñena,67224,Berry Bros & Rudd
+155183,Kit's Coty Bacchus,White,Varietal/100%,"[""Bacchus""]","[""Shellfish"", ""Spicy Food"", ""Poultry"", ""Lean Fish"", ""Soft Cheese""]",13.0,United Kingdom,2304,Kent,67209,Chapel Down
+155249,Garnacha Rosé,Rosé,Varietal/100%,"[""Garnacha""]","[""Beef"", ""Lamb"", ""Pork"", ""Maturated Cheese"", ""Hard Cheese""]",13.0,Spain,1963,Campo de Borja,67178,Tesco
+155266,Tempranillo-Garnacha Rosé,Rosé,Assemblage/Blend,"[""Tempranillo"", ""Garnacha""]","[""Beef"", ""Lamb"", ""Pork"", ""Game Meat"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese""]",11.5,Spain,2037,Vino de España,67178,Tesco
+155308,Rioja Gran Reserva 904,Red,Varietal/100%,"[""Tempranillo""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",13.2,Spain,2014,Rioja,37809,La Rioja Alta
+155334,Camins del Priorat,Red,Varietal/100%,"[""Garnacha""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,Spain,2006,Priorat,36760,Álvaro Palacios
+155339,Gran Coronas Reserva Cabernet Sauvignon,Red,Assemblage/Blend,"[""Tempranillo"", ""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",14.0,Spain,2005,Penedès,34043,Familia Torres
+155350,Crianza,Red,Assemblage/Blend,"[""Tempranillo"", ""Garnacha""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",14.0,Spain,2014,Rioja,37183,Luis Cañas
+155353,Pétalos,Red,Varietal/100%,"[""Mencia""]","[""Veal"", ""Game Meat"", ""Poultry""]",14.0,Spain,1959,Bierzo,34648,Descendientes de J. Palacios
+155368,Cosecha,Red,Varietal/100%,"[""Tinto Fino""]","[""Beef"", ""Lamb"", ""Game Meat""]",15.0,Spain,2010,Ribera del Duero,36936,Hacienda Monasterio
+155375,Cava Gran Reserva Brut Nature Reserva de la Familia,Sparkling,Assemblage/Blend,"[""Macabeo"", ""Xarel-lo"", ""Parellada""]","[""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish"", ""Cured Meat""]",12.0,Spain,2005,Penedès,36672,Juvé & Camps
+155438,Priorat,Red,Assemblage/Blend,"[""Garnacha"", ""Cabernet Sauvignon"", ""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,Spain,2006,Priorat,36797,Clos Mogador
+155443,Cava Clasico Brut,Sparkling,Assemblage/Blend,"[""Macabeo"", ""Xarel-lo"", ""Parellada""]","[""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish"", ""Cured Meat""]",11.5,Spain,1969,Cava,35634,Codorníu
+155565,Cava Brut,Sparkling,Varietal/100%,"[""Chardonnay""]","[""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish"", ""Cured Meat""]",11.5,Spain,1969,Cava,34224,Jaume Serra
+155618,Muga Rosado,Rosé,Varietal/100%,"[""Tempranillo""]","[""Beef"", ""Lamb"", ""Pork"", ""Game Meat"", ""Spicy Food""]",13.5,Spain,2014,Rioja,37496,Muga
+155623,Tempranillo,Red,Varietal/100%,"[""Tempranillo""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",12.5,Spain,2033,Valdepeñas,34856,Señorio de Los Llanos
+155628,Don PX Gran Reserva,Dessert,Varietal/100%,"[""Pedro Ximenez""]","[""Sweet Dessert"", ""Blue Cheese""]",17.0,Spain,1994,Montilla-Moriles,36405,Toro Albalá
+155647,Rioja Rosado,Rosé,Assemblage/Blend,"[""Tempranillo"", ""Garnacha Tinta""]","[""Beef"", ""Lamb"", ""Pork"", ""Game Meat"", ""Spicy Food""]",13.5,Spain,2014,Rioja,37886,Marqués de Cáceres
+155674,Rioja Reserva,Red,Varietal/100%,"[""Tempranillo""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",12.5,Spain,2014,Rioja,37391,Castillo Clavijo
+155807,Rioja Rosado,Rosé,Varietal/100%,"[""Garnacha""]","[""Beef"", ""Lamb"", ""Pork"", ""Maturated Cheese"", ""Hard Cheese""]",13.0,Spain,2014,Rioja,37188,Ramón Bilbao
+156277,Rioja Tempranillo,Red,Varietal/100%,"[""Tempranillo""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",13.5,Spain,2014,Rioja,37886,Marqués de Cáceres
+156732,Rioja Gran Reserva,Red,Varietal/100%,"[""Tempranillo""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",12.8,Spain,2014,Rioja,37391,Castillo Clavijo
+157189,Crianza,Red,Varietal/100%,"[""Tempranillo""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",13.5,Spain,2014,Rioja,37479,Heredad de Baroja
+157220,Carrasviñas Rueda Verdejo,White,Varietal/100%,"[""Verdejo""]","[""Pork"", ""Shellfish"", ""Vegetarian"", ""Cured Meat""]",13.0,Spain,2017,Rueda,38071,Bodegas Félix Lorenzo Cachazo
+157307,Chianti,Red,Varietal/100%,"[""Sangiovese""]","[""Beef"", ""Veal"", ""Poultry""]",12.5,Italy,1542,Chianti,34176,Freixenet
+157620,Christina Ribera del Duero,Red,Varietal/100%,"[""Tinto Fino""]","[""Beef"", ""Lamb"", ""Game Meat""]",14.5,Spain,2010,Ribera del Duero,37025,Astrales
+157643,Tempranillo Rosé,Rosé,Varietal/100%,"[""Tempranillo""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",14.0,Spain,2014,Rioja,37874,Campo Viejo
+157974,Rioja Old Vines Tempranillo,Red,Varietal/100%,"[""Tempranillo""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",12.5,Spain,2014,Rioja,37273,Carlos Serres
+158087,Rosado,Rosé,Varietal/100%,"[""Tempranillo""]","[""Beef"", ""Lamb"", ""Pork"", ""Game Meat"", ""Spicy Food""]",11.5,Spain,1967,Castilla,34856,Señorio de Los Llanos
+158353,Rioja Reserva,Red,Varietal/100%,"[""Tempranillo""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",14.0,Spain,2014,Rioja,37481,Marqués de Reinosa
+158374,Reserva,Red,Assemblage/Blend,"[""Graciano"", ""Tempranillo""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",13.5,Spain,2014,Rioja,37853,Siglo
+158901,Blanco,White,Assemblage/Blend,"[""Riesling"", ""Airen""]","[""Pork"", ""Rich Fish"", ""Spicy Food"", ""Sweet Dessert"", ""Vegetarian"", ""Poultry""]",11.0,Spain,2033,Valdepeñas,34856,Señorio de Los Llanos
+159125,Tempranillo Reserva,Red,Varietal/100%,"[""Tempranillo""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",14.0,Spain,2014,Rioja,37241,Lar de Paula
+159275,Pedro Ximénez Murillo Selección del Centenario,Dessert,Varietal/100%,"[""Pedro Ximenez""]","[""Sweet Dessert"", ""Blue Cheese""]",17.0,Spain,1984,Jerez-Xérès-Sherry,36069,Lustau
+159758,A Galet Rosado,Rosé,Varietal/100%,"[""Garnacha""]","[""Beef"", ""Lamb"", ""Pork"", ""Maturated Cheese"", ""Hard Cheese""]",12.5,Spain,2014,Rioja,37754,D. Mateos
+159763,W Traminer,White,Varietal/100%,"[""Traminer""]","[""Pasta"", ""Shellfish"", ""Maturated Cheese"", ""Hard Cheese"", ""Lean Fish"", ""Cured Meat""]",13.0,Ukraine,2630,Zakarpattia (Закарпатська),36116,Stakhovsky Wines
+160065,Reserva Tinto,Red,Assemblage/Blend,"[""Tinta Barroca"", ""Touriga Nacional"", ""Tinto Cão"", ""Sousão""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,Portugal,1032,Douro,38588,Anciano
+160271,Rare Cream Sherry Superior (Solera Reserva),Dessert/Port,Varietal/>75%,"[""Palomino"", ""Pedro Ximenez""]","[""Appetizer"", ""Snack"", ""Fruit Dessert"", ""Maturated Cheese"", ""Hard Cheese""]",20.0,Spain,3707,Cream Sherry,36069,Lustau
+160277,Fino Eléctrico 3 Fases,Dessert,Varietal/100%,"[""Pedro Ximenez""]","[""Sweet Dessert"", ""Lean Fish"", ""Cold Cuts"", ""Blue Cheese""]",15.0,Spain,1994,Montilla-Moriles,36405,Toro Albalá
+160710,Cabernet Sauvignon Rosado,Rosé,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Poultry""]",12.5,Spain,1999,Navarra,36521,Bodegas Príncipe de Viana
+161471,Oloroso V.O.R.S,Dessert/Port,Varietal/100%,"[""Palomino""]","[""Maturated Cheese"", ""Hard Cheese"", ""Appetizer"", ""Snack"", ""Cured Meat""]",21.0,Spain,1984,Jerez-Xérès-Sherry,36049,Bodegas Urium
+162391,La Tinaja de Aranzazu,White,Varietal/100%,"[""Albariño""]","[""Appetizer"", ""Snack"", ""Vegetarian"", ""Pasta"", ""Shellfish"", ""Lean Fish""]",13.0,Spain,2018,Rías Baixas,35956,Nanclares y Prieto
+162417,Unplugged Rkatsiteli Orange,White,Varietal/100%,"[""Rkatsiteli""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Vegetarian"", ""Poultry"", ""Lean Fish""]",13.5,Ukraine,2567,Crimeia (Крим),52562,Esse
+162455,Muscat White South Coast (Мускат Белый Южнобережный),Dessert,Varietal/100%,"[""Muscat Blanc""]","[""Spicy Food"", ""Sweet Dessert""]",16.0,Ukraine,2567,Crimeia (Крим),52590,Massandra (Массандра)
+162456,Grande Reserve Cabernet-Merlot,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Spicy Food"", ""Poultry""]",14.0,Ukraine,2568,Odessa (Одеса),52598,Shabo
+162457,Reserve Saperavi,Red,Varietal/100%,"[""Saperavi""]","[""Dessert"", ""Fruit""]",13.0,Ukraine,2568,Odessa (Одеса),52598,Shabo
+162467,Uppa Red Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Poultry""]",14.0,Ukraine,2567,Crimeia (Крим),52576,Uppa-Pavel Shvets
+162497,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,Chile,2282,Puente Alto,40375,Don Melchor
+162502,Montes Alpha Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,Chile,2268,Colchagua Valley,39051,Montes
+162505,Reservado Carmenère,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry"", ""Maturated Cheese""]",12.5,Chile,2285,Santiago,39456,Concha y Toro
+162506,Carmenère,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",14.0,Chile,2267,Central Valley (CL),39248,Marques de Casa Concha
+162507,Coyam,Red,Assemblage/Blend,"[""Syrah/Shiraz"", ""Petit Verdot"", ""Carmenère"", ""Garnacha"", ""Cabernet Sauvignon"", ""Carignan/Cariñena"", ""Malbec"", ""Tempranillo"", ""Mourvedre""]","[""Beef"", ""Lamb"", ""Pork"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese""]",14.0,Chile,2268,Colchagua Valley,40381,Emiliana
+162514,Adobe Carmenère (Reserva),Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",13.7,Chile,2268,Colchagua Valley,40381,Emiliana
+162519,Reserva Cabernet Sauvignon (Classic),Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,Chile,2268,Colchagua Valley,39051,Montes
+162525,Carmenère,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",14.5,Chile,2268,Colchagua Valley,39051,Montes
+162530,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,Chile,2268,Colchagua Valley,39874,Los Vascos
+162611,Clasico Carmenère,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",13.0,Chile,2276,Maipo Valley,40100,Ventisquero
+162684,Carmenère,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",14.0,Chile,2268,Colchagua Valley,39780,Doña Dominga
+162721,Espiritu de Apalta,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Pasta"", ""Veal"", ""Poultry""]",13.5,Chile,2268,Colchagua Valley,39723,Neyen
+162738,Merlot (U),Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Veal""]",12.5,Chile,2283,Rapel Valley,39380,Undurraga
+162743,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.8,Chile,2278,Maule Valley,40307,TerraNoble
+162748,Carmenère,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",12.9,Chile,2267,Central Valley (CL),39236,Urmeneta
+162756,Hemisferio Reserva Carmenère,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",13.0,Chile,2267,Central Valley (CL),39549,Miguel Torres Chile
+162764,Carmenère,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",13.0,Chile,2267,Central Valley (CL),40307,TerraNoble
+162824,Etnia Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.0,Chile,2267,Central Valley (CL),39673,Mancura
+162841,Orzada Carignan,Red,Varietal/100%,"[""Carignan/Cariñena""]","[""Beef"", ""Spicy Food""]",15.0,Chile,2267,Central Valley (CL),39507,Odfjell
+162894,Carmenérè,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",13.0,Chile,2267,Central Valley (CL),10215,Club des Sommeliers (Associados)
+162912,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.0,Chile,2268,Colchagua Valley,39874,Los Vascos
+162948,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,Chile,2267,Central Valley (CL),39585,Antares
+163025,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.4,Chile,2267,Central Valley (CL),39596,Mas Andes
+163039,Carmenère,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",13.5,Chile,2267,Central Valley (CL),39527,Anderra
+163101,Las Mulas Reserva Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.0,Chile,2267,Central Valley (CL),39549,Miguel Torres Chile
+163162,Reserva Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.5,Chile,2268,Colchagua Valley,39808,Alto Madero
+163177,Wetland Reserva Carmenère,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",13.0,Chile,2267,Central Valley (CL),39467,Yali
+163305,Semi Sweet Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.0,Chile,2267,Central Valley (CL),39445,Espíritu de Chile
+163306,Tradition Réserve Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,Chile,2265,Cachapoal Valley,39008,Château Los Boldos
+163315,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.0,Chile,2267,Central Valley (CL),39236,Urmeneta
+163332,Reserva de Pueblo,Red,Varietal/100%,"[""País/Mission""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",12.0,Chile,2267,Central Valley (CL),39549,Miguel Torres Chile
+163343,Santa Digna Estelado Sparkling Rosé,Sparkling,Varietal/100%,"[""País/Mission""]","[""Beef"", ""Spicy Food""]",12.0,Chile,2267,Central Valley (CL),39549,Miguel Torres Chile
+163359,Carmenere,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",13.0,Chile,2267,Central Valley (CL),39488,Promesa
+163365,Dias de Verano Reserva Muscat,White,Varietal/100%,"[""Muscat Blanc""]","[""Spicy Food"", ""Sweet Dessert""]",12.0,Chile,2267,Central Valley (CL),39549,Miguel Torres Chile
+163383,Carmenere,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",12.5,Chile,2267,Central Valley (CL),39445,Espíritu de Chile
+163388,Nimbus Estate Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.5,Chile,2266,Casablanca Valley,39050,Casablanca
+163465,Tradition Réserve Carmenère,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",13.5,Chile,2265,Cachapoal Valley,39008,Château Los Boldos
+163490,La Joya Reserve Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,Chile,2268,Colchagua Valley,39771,Bisquertt Family Vineyards
+163493,Carmenère Gran Reserva,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",14.5,Chile,2270,Elqui Valley,39997,Falernia
+163544,Merlot,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Veal""]",13.0,Chile,2267,Central Valley (CL),39236,Urmeneta
+163557,Origen Gran Reserva Carmenère,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",14.2,Chile,2276,Maipo Valley,40218,Viña Chocalán
+163633,Shiraz,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",12.5,Chile,2267,Central Valley (CL),39585,Antares
+163659,Rosé,Rosé,Assemblage/Blend,"[""Syrah/Shiraz"", ""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",13.5,Chile,2268,Colchagua Valley,39874,Los Vascos
+163663,Syrah,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,Chile,2268,Colchagua Valley,39783,Alto Los Romeros
+163695,Cordillera Reserva Especial Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",14.0,Chile,2267,Central Valley (CL),39549,Miguel Torres Chile
+163835,Estate Reserva Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.5,Chile,2276,Maipo Valley,40010,De Martino
+163839,Gran Reserva Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.2,Chile,2267,Central Valley (CL),39047,Santa Ema
+163842,Merlot,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Veal""]",13.5,Chile,2283,Rapel Valley,40381,Emiliana
+163876,El Espiritu de Cachapoal Brut,Sparkling,Varietal/100%,"[""Chardonnay""]","[""Grilled"", ""Salad"", ""Chicken"", ""Seafood"", ""Shellfish""]",13.0,Chile,2265,Cachapoal Valley,39008,Château Los Boldos
+163877,Carmenère,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",13.0,Chile,2278,Maule Valley,40332,Altanero
+163888,Hemisferio Reserva Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.5,Chile,2267,Central Valley (CL),39549,Miguel Torres Chile
+163965,Reserva Merlot,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Veal""]",12.5,Chile,2268,Colchagua Valley,39808,Alto Madero
+164005,La Joya Reserve Carmenère,Red,Varietal/100%,"[""Carmenère""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",14.0,Chile,2268,Colchagua Valley,39771,Bisquertt Family Vineyards
+164220,Late Harvest Moscatel,Dessert,Varietal/100%,"[""Muscat/Muscatel""]","[""Pork"", ""Vegetarian"", ""Poultry"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.0,Chile,2273,Limarí Valley,39015,Vistamar
+164250,Guardian Reserva Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.5,Chile,2266,Casablanca Valley,39673,Mancura
+164257,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.0,Chile,2267,Central Valley (CL),39621,Pacifico Sur
+164279,Montes Alpha Special Cuvée Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.5,Chile,2272,Leyda Valley,39051,Montes
+164440,Cinsault Rosé,Rosé,Varietal/100%,"[""Cinsault""]","[""Shellfish"", ""Spicy Food"", ""Appetizer"", ""Snack"", ""Fruit Dessert""]",12.0,Chile,2267,Central Valley (CL),39248,Marques de Casa Concha
+164489,Gran Reserva Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.5,Chile,2269,Curico Valley,39445,Espíritu de Chile
+164598,Etnia Rosé,Rosé,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",13.0,Chile,2267,Central Valley (CL),39673,Mancura
+164604,Cellar Selection Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.5,Chile,2283,Rapel Valley,39599,Santa Carolina
+164927,Rayuela Reserva Malbec Rosé,Rosé,Varietal/100%,"[""Malbec""]","[""Beef"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",12.0,Chile,2268,Colchagua Valley,39744,Viu Manent
+164945,Late Harvest Sauvignon Blanc,Dessert,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.5,Chile,2266,Casablanca Valley,40381,Emiliana
+164987,Merlot Rosé,Rosé,Varietal/100%,"[""Merlot""]","[""Beef"", ""Game Meat""]",12.0,Chile,2267,Central Valley (CL),39494,Sunrise
+165143,Cabernet Franc,Red,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Pork"", ""Game Meat"", ""Spicy Food"", ""Maturated Cheese""]",14.3,Chile,2278,Maule Valley,40284,Erasmo
+165555,Cabernet Sauvignon Rosé,Rosé,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Poultry""]",13.0,Chile,2268,Colchagua Valley,39754,Casa Silva
+165674,Estelado Brut Rosé,Sparkling,Varietal/100%,"[""País/Mission""]","[""Cake"", ""Shellfish"", ""Fish""]",12.0,Chile,2267,Central Valley (CL),39549,Miguel Torres Chile
+166040,Fina Reserva Syrah-Cabernet Sauvignon Rosé,Rosé,Assemblage/Blend,"[""Syrah/Shiraz"", ""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",12.0,Chile,2268,Colchagua Valley,39760,Estampa
+166134,Cabernet Sauvignon Rosé,Rosé,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Poultry""]",12.0,Chile,2283,Rapel Valley,39599,Santa Carolina
+167079,Reserva Cabernet Franc,Red,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Pork"", ""Game Meat"", ""Poultry"", ""Soft Cheese""]",14.0,Uruguay,2576,Maldonado,70347,Bodega Garzón
+167114,Tannat,Red,Varietal/100%,"[""Tannat""]","[""Beef"", ""Lamb"", ""Game Meat""]",12.2,Uruguay,2570,Canelones,70298,Salida
+167124,Puerto Carmelo Tannat,Red,Varietal/100%,"[""Tannat""]","[""Beef"", ""Lamb"", ""Game Meat""]",12.5,Uruguay,2571,Carmelo,70326,Narbona
+167154,Reserve Tannat,Red,Varietal/100%,"[""Tannat""]","[""Beef"", ""Lamb"", ""Game Meat""]",14.5,Uruguay,2570,Canelones,70288,De Lucca
+167186,Tannat,Red,Varietal/100%,"[""Tannat""]","[""Beef"", ""Lamb"", ""Game Meat""]",12.5,Uruguay,2574,Juanico,70337,Bodegones del Sur
+167190,Reserve Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",12.5,Uruguay,2574,Juanico,70338,Don Pascual
+167263,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",13.0,Uruguay,2581,San José,10215,Club des Sommeliers (Associados)
+167265,Purus Tannat Roble,Red,Varietal/100%,"[""Tannat""]","[""Beef"", ""Lamb"", ""Game Meat""]",12.3,Uruguay,2570,Canelones,70269,Dominio Cassis
+167418,Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",13.5,Argentina,2058,Mendoza,60469,Catena Zapata
+167419,Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",13.5,Argentina,2058,Mendoza,60888,Alamos
+167425,Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",13.9,Argentina,2058,Mendoza,60994,La Linda
+167429,Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",14.5,Argentina,2058,Mendoza,61307,El Enemigo
+167431,Trumpeter Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",13.7,Argentina,2058,Mendoza,60581,Rutini
+167433,De Sangre Lujan de Cuyo Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",14.0,Argentina,2056,Lujan de Cuyo,60479,Luigi Bosca
+167439,High Altitude Vineyards Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",13.5,Argentina,2058,Mendoza,60974,Terrazas de los Andes
+167440,Oak Cask Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",14.0,Argentina,2058,Mendoza,60494,Trapiche
+167443,Cabernet Franc,Red,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Pork"", ""Game Meat"", ""Poultry"", ""Soft Cheese""]",13.9,Argentina,2058,Mendoza,61307,El Enemigo
+167445,Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",14.5,Argentina,2058,Mendoza,60505,Achaval-Ferrer
+167446,Golden Reserve Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",14.5,Argentina,2056,Lujan de Cuyo,60999,Trivento
+167449,Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",13.5,Argentina,2058,Mendoza,60581,Rutini
+167450,Benjamin Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",12.5,Argentina,2058,Mendoza,60459,Nieto Senetiner
+167458,Cocodrilo Red Blend,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Malbec"", ""Petit Verdot"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,Argentina,2058,Mendoza,60548,Viña Cobos
+167460,Reserva Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",14.1,Argentina,2058,Mendoza,60974,Terrazas de los Andes
+167462,Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",14.0,Argentina,2058,Mendoza,61307,El Enemigo
+167463,Altos del Plata Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",14.0,Argentina,2058,Mendoza,60974,Terrazas de los Andes
+167464,Los Cardos Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry"", ""French Fries""]",14.5,Argentina,2058,Mendoza,60992,Doña Paula
+167470,Malbec (Clásico),Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",13.7,Argentina,2058,Mendoza,60909,Altos Las Hormigas
+167475,Don David Reserve Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",14.0,Argentina,2047,Cafayate Valley,60392,El Esteco
+167487,UNO Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",13.9,Argentina,2058,Mendoza,60569,Antigal
+167530,Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.5,Argentina,2058,Mendoza,60888,Alamos
+167592,Alma Mora Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",13.5,Argentina,2066,San Juan,61627,Bodega Finca Las Moras
+167614,Red Blend,Red,Assemblage/Blend,"[""Malbec"", ""Tempranillo"", ""Bonarda""]","[""Beef"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",13.5,Argentina,2058,Mendoza,60888,Alamos
+167634,Rosé of Malbec,Rosé,Varietal/100%,"[""Malbec""]","[""Beef"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",13.8,Argentina,2058,Mendoza,60706,Crios
+167767,Finca Los Nobles Field Blend Malbec-Verdot,Red,Assemblage/Blend,"[""Malbec"", ""Petit Verdot""]","[""Beef"", ""Pasta"", ""Lamb"", ""Poultry""]",14.5,Argentina,2056,Lujan de Cuyo,60479,Luigi Bosca
+167810,Reserva Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",14.0,Argentina,2058,Mendoza,60878,Finca Flichman
+167869,Rosé de Malbec,Rosé,Varietal/100%,"[""Malbec""]","[""Beef"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",13.8,Argentina,2058,Mendoza,60994,La Linda
+168002,Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",13.5,Argentina,2058,Mendoza,61700,Estancia Mendoza
+168128,Brut Rosé,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Malbec"", ""Pinot Noir"", ""Sémillon""]","[""Beef"", ""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Shellfish"", ""Spicy Food"", ""Sweet Dessert"", ""Maturated Cheese"", ""Hard Cheese"", ""Vegetarian"", ""Poultry""]",12.0,Argentina,2058,Mendoza,61293,CHANDON Argentina
+168170,Malbec Rosé,Rosé,Varietal/100%,"[""Malbec""]","[""Beef"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",13.5,Argentina,2058,Mendoza,60888,Alamos
+168182,Gran Malbec,Red,Varietal/100%,"[""Malbec""]","[""Beef"", ""Lamb"", ""Poultry""]",15.0,Argentina,2056,Lujan de Cuyo,61449,De Angeles Viña 1924
+168186,Las Moras Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.3,Argentina,2066,San Juan,61627,Bodega Finca Las Moras
+168273,A Rosé Is A Rosé Is A Rosé,Rosé,Assemblage/Blend,"[""Pinot Gris"", ""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Shellfish"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",12.2,Argentina,2056,Lujan de Cuyo,60479,Luigi Bosca
+168279,Extra Brut,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir"", ""Sémillon""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Shellfish"", ""Sweet Dessert"", ""Vegetarian"", ""Poultry""]",12.2,Argentina,2058,Mendoza,61293,CHANDON Argentina
+168284,Cuvée Réserve Brut,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.3,Argentina,2067,San Rafael,61669,Mumm
+168457,Extra Brut Cuvée Spéciale Baron B,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Pork"", ""Fish"", ""Poultry"", ""Vegetarian""]",12.5,Argentina,2058,Mendoza,61293,CHANDON Argentina
+168694,Deseado,Sparkling,Varietal/100%,"[""Torrontés""]","[""Pork"", ""Rich Fish"", ""Spicy Food"", ""Cured Meat""]",9.8,Argentina,2060,Patagonia,61553,Schroeder
+168827,Extra Brut Pinot Noir-Chardonnay,Sparkling,Assemblage/Blend,"[""Pinot Noir"", ""Chardonnay""]","[""Beef"", ""Lamb"", ""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.5,Argentina,2060,Patagonia,61557,Bodega del Fin del Mundo
+168898,Brut Rosé,Sparkling,Varietal/100%,"[""Bonarda""]","[""Pork"", ""Spicy Food"", ""Poultry"", ""Soft Cheese""]",9.5,Argentina,2058,Mendoza,60925,Nocturno
+168970,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.5,Argentina,2070,Tupungato,61695,Altosur
+169260,Malbec Rosé,Rosé,Varietal/100%,"[""Malbec""]","[""Beef"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",12.5,Argentina,2070,Tupungato,61695,Altosur
+169311,Cuvée Nature,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.5,Argentina,2071,Uco Valley,60522,Cruzat
+169314,Don Nicanor Chardonnay-Viognier,White,Assemblage/Blend,"[""Chardonnay"", ""Viognier""]","[""Pork"", ""Game Meat"", ""Rich Fish"", ""Shellfish"", ""Spicy Food"", ""Vegetarian"", ""Poultry"", ""Soft Cheese""]",14.1,Argentina,2058,Mendoza,60459,Nieto Senetiner
+169379,Misterio Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.0,Argentina,2058,Mendoza,60878,Finca Flichman
+169417,Chenin-Chardonnay Roca,White,Assemblage/Blend,"[""Chardonnay"", ""Chenin Blanc""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Vegetarian"", ""Poultry"", ""Lean Fish"", ""Fruit Dessert""]",11.9,Argentina,2067,San Rafael,61663,Alfredo Roca
+169463,Reserva Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.5,Argentina,2058,Mendoza,60517,Fabre Montmayou
+170599,Late Harvest Viognier,Dessert,Varietal/100%,"[""Viognier""]","[""Pork"", ""Rich Fish"", ""Spicy Food"", ""Poultry""]",11.5,Argentina,2066,San Juan,61627,Bodega Finca Las Moras
+170982,The Chocolate Block,Red,Assemblage/Blend,"[""Syrah/Shiraz"", ""Grenache"", ""Cabernet Sauvignon"", ""Cinsault"", ""Viognier""]","[""Pork"", ""Game Meat"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Soft Cheese""]",14.9,South Africa,2602,Franschhoek,70653,Boekenhoutskloof
+170983,Rubicon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.4,South Africa,2619,Stellenbosch,71057,Meerlust
+170984,Kadette Cape Blend,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot"", ""Petit Verdot"", ""Pinotage""]","[""Beef"", ""Game Meat"", ""Poultry""]",14.0,South Africa,2619,Stellenbosch,70911,Kanonkop
+171001,Life from Stone Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.5,South Africa,2616,Robertson,70862,Springfield Estate
+171003,Shiraz-Merlot Special Reserve,Red,Assemblage/Blend,"[""Syrah/Shiraz"", ""Merlot""]","[""Beef"", ""Game Meat""]",15.0,South Africa,2627,Western Cape,71200,Silverboom
+171062,21 Gables Chenin Blanc,White,Varietal/100%,"[""Chenin Blanc""]","[""Shellfish"", ""Spicy Food"", ""Lean Fish"", ""Soft Cheese""]",14.6,South Africa,2619,Stellenbosch,70457,Spier
+171246,Sauvignon Blanc Reserve Collection Elgin,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.9,South Africa,2600,Elgin,70638,Tokara
+171256,Proprietor's Blend,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Syrah/Shiraz"", ""Merlot"", ""Petit Verdot"", ""Cabernet Franc"", ""Malbec""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Poultry""]",14.5,South Africa,2619,Stellenbosch,70966,Ernie Els
+171266,Frans Malan Cape Blend,Red,Assemblage/Blend,"[""Pinotage"", ""Cabernet Sauvignon"", ""Merlot""]","[""Beef"", ""Game Meat"", ""Poultry""]",14.5,South Africa,2619,Stellenbosch,71130,Simonsig
+171317,Cabernet Franc Rosé,Rosé,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Pork"", ""Game Meat"", ""Poultry"", ""Soft Cheese""]",13.0,South Africa,2619,Stellenbosch,70545,Delaire Graff
+171369,Danger Point Colombard-Chardonnay,White,Assemblage/Blend,"[""Chardonnay"", ""Colombard""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.9,South Africa,2627,Western Cape,71739,Cape Heritage
+171399,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.5,South Africa,2616,Robertson,70422,Van Loveren
+171438,Unwooded Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.5,South Africa,2602,Franschhoek,70677,Haute Cabrière
+171488,Pinotage Rosé Special Reserve,Rosé,Varietal/100%,"[""Pinotage""]","[""Game Meat"", ""Poultry""]",14.0,South Africa,2627,Western Cape,71200,Silverboom
+171552,Neil's Pick Colombar,White,Varietal/100%,"[""Colombard""]","[""Poultry"", ""Duck"", ""Light Stews""]",12.0,South Africa,2616,Robertson,70422,Van Loveren
+171639,First Sighting Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.0,South Africa,2589,Cape Agulhas,70445,Strandveld Vineyards
+171675,Chenin Blanc,White,Varietal/100%,"[""Chenin Blanc""]","[""Shellfish"", ""Spicy Food"", ""Lean Fish"", ""Soft Cheese""]",12.5,South Africa,2613,Paarl,70824,Klein Kloof
+171934,Pierre Jourdan Brut,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.0,South Africa,2602,Franschhoek,70677,Haute Cabrière
+172038,Gewürztraminer,White,Varietal/100%,"[""Gewürztraminer""]","[""Rich Fish"", ""Spicy Food"", ""Sweet Dessert"", ""Poultry"", ""Soft Cheese""]",11.8,South Africa,2619,Stellenbosch,71130,Simonsig
+172065,Noble Late Harvest,Dessert,Assemblage/Blend,"[""Sauvignon Blanc"", ""Muscat of Alexandria"", ""Cabernet Sauvignon"", ""Chardonnay"", ""Merlot""]","[""Beef"", ""Lamb"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Shellfish"", ""Spicy Food"", ""Vegetarian"", ""Poultry""]",10.0,South Africa,2619,Stellenbosch,71345,Fleur du Cap
+172117,Cabernet Sauvignon-Shiraz,Red,Assemblage/Blend,"[""Syrah/Shiraz"", ""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",13.0,South Africa,2627,Western Cape,71503,Lions Gate
+172209,Bush Vine Pinotage,Red,Varietal/100%,"[""Pinotage""]","[""Beef"", ""Game Meat"", ""Poultry""]",14.6,South Africa,2620,Swartland,71229,Swartland Winery
+172220,Cabernet Sauvignon-Merlot,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,South Africa,2619,Stellenbosch,71204,Stellenbosch Drive
+172833,Special Late Harvest Gewürztraminer,Dessert,Varietal/100%,"[""Gewürztraminer""]","[""Rich Fish"", ""Spicy Food"", ""Sweet Dessert"", ""Poultry"", ""Soft Cheese""]",12.0,South Africa,2616,Robertson,70422,Van Loveren
+172861,Blush Syrah-Viognier,Rosé,Assemblage/Blend,"[""Syrah/Shiraz"", ""Viognier""]","[""Beef"", ""Lamb"", ""Pork"", ""Game Meat"", ""Shellfish"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry"", ""Soft Cheese""]",13.0,South Africa,3659,Slanghoek,70428,Opstal
+173112,Rosé,Rosé,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Spicy Food"", ""Poultry""]",11.0,South Africa,2589,Cape Agulhas,70532,Black Oystercatcher
+173232,Winemaker's Collection Blanc de Noir,Rosé,Varietal/100%,"[""Pinotage""]","[""Game Meat"", ""Poultry""]",12.5,South Africa,2620,Swartland,71229,Swartland Winery
+173289,Pinotage Rosé,Rosé,Varietal/100%,"[""Pinotage""]","[""Game Meat"", ""Poultry""]",12.5,South Africa,2627,Western Cape,71587,Table Mountain
+173331,Unwooded Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Poultry"", ""Vegetarian"", ""Soft Cheese""]",13.3,South Africa,2627,Western Cape,70437,Boplaas
+173413,Pinotage Rosé,Rosé,Varietal/100%,"[""Pinotage""]","[""Game Meat"", ""Poultry""]",15.0,South Africa,2619,Stellenbosch,71081,Koopmanskloof
+173765,Viognier Noble Late Harvest,Dessert,Varietal/100%,"[""Viognier""]","[""Pork"", ""Rich Fish"", ""Spicy Food"", ""Poultry""]",10.2,South Africa,2586,Breede River Valley,70411,Kranskop
+174121,White Muscadel Jerepigo,Dessert,Varietal/100%,"[""Muscadelle""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese""]",17.0,South Africa,2588,Calitzdorp,70436,De Krans
+174177,Koonunga Hill Shiraz-Cabernet,Red,Assemblage/Blend,"[""Syrah/Shiraz"", ""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",14.0,Australia,2156,South Australia,63066,Penfolds
+174184,Grange,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,Australia,2156,South Australia,63066,Penfolds
+174248,Art Series Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.5,Australia,2132,Margaret River,63870,Leeuwin Estate
+174274,Cabernet Sauvignon-Shiraz,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Poultry""]",13.5,Australia,2156,South Australia,64418,Oxford Landing
+174323,Mill Cellars Shiraz,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.0,Australia,2158,South Eastern Australia,63875,Hardys
+174330,Red Blend (Shiraz-Cabernet Sauvignon),Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Poultry""]",15.0,Australia,2158,South Eastern Australia,64906,Insurrection
+174333,The Factor,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,Australia,2097,Barossa Valley,63125,Torbreck
+174372,Jammy Red Roo,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",12.0,Australia,2158,South Eastern Australia,64809,Yellow Tail
+174403,Polish Hill Riesling,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Poultry"", ""Appetizer"", ""Snack"", ""Cured Meat""]",12.5,Australia,2105,Clare Valley,63257,Grosset
+174466,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",10.5,Australia,2156,South Australia,64418,Oxford Landing
+174509,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",14.0,Australia,2107,Coonawarra,63332,Bowen Estate
+174544,Abednego Shiraz-Grenache-Mourvedre,Red,Assemblage/Rhône Red Blend,"[""Syrah/Shiraz"", ""Grenache"", ""Mourvedre""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.5,Australia,2097,Barossa Valley,62927,Grant Burge
+174545,E & E Black Pepper Shiraz,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.7,Australia,2097,Barossa Valley,63074,Barossa Valley Estate
+174568,Wallcliffe Sauvignon Blanc-Sémillon,White,Assemblage/Blend,"[""Sauvignon Blanc"", ""Sémillon""]","[""Rich Fish"", ""Shellfish"", ""Sweet Dessert"", ""Vegetarian"", ""Poultry""]",12.5,Australia,2132,Margaret River,63746,Cape Mentelle
+174586,Sauvignon Blanc-Sémillon,White,Assemblage/Blend,"[""Sauvignon Blanc"", ""Sémillon""]","[""Rich Fish"", ""Shellfish"", ""Sweet Dessert"", ""Poultry""]",13.5,Australia,2132,Margaret River,63746,Cape Mentelle
+174651,Hand Picked Shiraz-Viognier,Red,Assemblage/Blend,"[""Syrah/Shiraz"", ""Viognier""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,Australia,2156,South Australia,63051,Yalumba
+174682,Wilyabrup Valley Cabernet Sauvignon-Merlot,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Malbec"", ""Merlot""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,Australia,2132,Margaret River,63742,Woodlands
+174689,Applejack Vineyard Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,Australia,2174,Yarra Valley,65129,Giant Steps
+174800,Single Vineyard Shiraz,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.2,Australia,2122,Heathcote,63524,Heathcote Estate
+174867,Shiraz,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",15.0,Australia,2107,Coonawarra,63332,Bowen Estate
+174901,Rocky Gully Riesling,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Poultry"", ""Appetizer"", ""Snack"", ""Cured Meat""]",13.0,Australia,2112,Frankland River,63429,Frankland Estate
+174906,Reserve Shiraz,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,Australia,2158,South Eastern Australia,64731,Lindeman's
+175454,The Visionary Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Veal"", ""Lamb"", ""Poultry""]",14.5,Australia,2105,Clare Valley,63253,Taylors/Wakefield
+175514,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",14.5,Australia,2133,McLaren Vale,64021,Shirvington
+175540,Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",14.0,Australia,2132,Margaret River,63784,Peccavi
+175542,Ferrous Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.5,Australia,2134,Mornington Peninsula,64038,Kooyong
+175550,Estate Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",13.9,Australia,2159,South West Australia,65010,Forest Hill
+175682,Riesling,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Poultry"", ""Appetizer"", ""Snack"", ""Cured Meat""]",12.5,Australia,2105,Clare Valley,63273,Pauletts
+175684,Verdelho,White,Varietal/100%,"[""Verdelho""]","[""Pasta"", ""Pork"", ""Shellfish"", ""Lean Fish""]",13.0,Australia,2126,Hunter Valley,63645,Tulloch
+175701,Dry Red No. 3,Red,Assemblage/Blend,"[""Tinta Roriz"", ""Tinto Cão"", ""Tinta Amarela"", ""Alvarelhão"", ""Sousão"", ""Touriga Nacional""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",13.0,Australia,2174,Yarra Valley,65231,Yarra Yering
+175704,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.5,Australia,2145,Pemberton,64285,Pete’s Pure
+175754,Rocky Gully Cabernets,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Pasta"", ""Lamb"", ""Game Meat""]",14.5,Australia,2112,Frankland River,63429,Frankland Estate
+175814,Bin 343 Cabernet Sauvignon-Shiraz,Red,Assemblage/Blend,"[""Syrah/Shiraz"", ""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",13.0,Australia,2156,South Australia,63875,Hardys
+175840,Australia Felix Sagrantino,Red,Varietal/100%,"[""Sagrantino""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry"", ""Cured Meat""]",14.0,Australia,2713,Swan Hill,63045,Andrew Peace
+175908,Haven Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.5,Australia,2134,Mornington Peninsula,64038,Kooyong
+176059,Shiraz Rosé,Rosé,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese""]",13.5,Australia,2158,South Eastern Australia,64782,Diamond Hill
+176060,Australia Felix Chardonnay-Viognier,White,Assemblage/Blend,"[""Chardonnay"", ""Viognier""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.5,Australia,2713,Swan Hill,63045,Andrew Peace
+176112,Harvest Diary Reserve Sémillon-Chardonnay,White,Assemblage/Blend,"[""Chardonnay"", ""Sémillon""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Sweet Dessert"", ""Vegetarian"", ""Poultry""]",12.5,Australia,2140,New South Wales,63495,De Bortoli
+176135,Burnside Vineyard Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.5,Australia,2132,Margaret River,63852,McHenry Hohnen
+176205,Pinot Grigio,White,Varietal/100%,"[""Pinot Grigio""]","[""Pork"", ""Spicy Food"", ""Mushrooms"", ""Cured Meat""]",12.0,Australia,2158,South Eastern Australia,64873,The Little Penguin
+176251,Cane Cut,White,Varietal/100%,"[""Sémillon""]","[""Rich Fish"", ""Shellfish"", ""Sweet Dessert"", ""Poultry""]",11.0,Australia,2132,Margaret River,63774,Vasse Felix
+176262,Lenswood Vineyard Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.5,Australia,2094,Adelaide Hills,62868,Shaw + Smith
+176380,Faultline Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.0,Australia,2134,Mornington Peninsula,64038,Kooyong
+176430,Marsanne-Roussanne,White,Assemblage/Blend,"[""Roussanne"", ""Marsanne""]","[""Pork"", ""Shellfish""]",13.2,Australia,2174,Yarra Valley,64347,Yeringberg
+176591,Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.5,Australia,2132,Margaret River,63839,Thompson Estate
+177418,The Riddle Shiraz Rosé,Rosé,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese""]",11.0,Australia,2156,South Australia,63875,Hardys
+178374,Shiraz Rosé,Rosé,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese""]",12.0,Australia,2133,McLaren Vale,63968,Paxton
+178378,Blackwood Park Botrytis Riesling,Dessert,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Poultry"", ""Appetizer"", ""Snack"", ""Cured Meat""]",10.5,Australia,2104,Central Victoria,63225,Mitchelton
+179012,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.8,United States,1848,Napa Valley,56763,Caymus
+179016,ARTEMIS Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.5,United States,1848,Napa Valley,56932,Stag's Leap Wine Cellars
+179021,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,United States,1763,California,53846,Robert Mondavi Private Selection
+179024,Cabernet Sauvignon Aged in Bourbon Barrels,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,United States,1763,California,53846,Robert Mondavi Private Selection
+179027,Sonoma Coast Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",14.0,United States,1898,Sonoma Coast,58234,La Crema
+179034,Old Vine Zinfandel,Red,Varietal/100%,"[""Zinfandel""]","[""Beef"", ""Lamb"", ""Poultry""]",14.5,United States,1823,Lodi,53069,Gnarly Head
+179039,Riesling,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",12.5,United States,1778,Columbia Valley,54987,Chateau Ste. Michelle
+179040,Knights Valley Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,United States,1814,Knights Valley,53362,Beringer
+179043,Special Selection Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.5,United States,1848,Napa Valley,56763,Caymus
+179044,Vintner's Reserve Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.5,United States,1763,California,53078,Kendall-Jackson
+179047,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",15.0,United States,1868,Paso Robles,54694,Austin Hope
+179050,Red,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Merlot"", ""Zinfandel""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",13.5,United States,1763,California,54292,Ménage à Trois
+179053,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,United States,1778,Columbia Valley,54987,Chateau Ste. Michelle
+179054,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.8,United States,1751,Alexander Valley,59190,Jordan
+179058,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.5,United States,1848,Napa Valley,56253,Black Stallion
+179059,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.2,United States,1848,Napa Valley,56881,Faust
+179060,Midnight Dark Red Blend,Red,Assemblage/Blend,"[""Merlot"", ""Cabernet Sauvignon"", ""Petit Verdot"", ""Petite Sirah""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",13.7,United States,1763,California,54292,Ménage à Trois
+179061,Insignia,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,United States,1848,Napa Valley,56897,Joseph Phelps
+179063,Essential Red,Red,Varietal/100%,"[""Petite Sirah""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",13.5,United States,1763,California,53854,Bogle
+179069,Napa Valley Merlot,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Veal""]",14.5,United States,1848,Napa Valley,55897,Duckhorn
+179080,Napa Valley Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.5,United States,1848,Napa Valley,52667,Louis M. Martini
+179084,Pinot Noir Santa Barbara County,Red,Varietal/>75%,"[""Pinot Noir"", ""Mondeuse Noire""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.5,United States,1885,Santa Barbara County,58468,Au Bon Climat
+179131,Dominus (Christian Moueix),Red,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,United States,1934,Yountville,57083,Dominus
+179266,Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.9,United States,1763,California,33752,Prophecy
+179386,Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Chicken""]",13.5,United States,1925,Willamette Valley,60094,King Estate
+179397,White Zinfandel,Rosé,Varietal/100%,"[""Zinfandel""]","[""Shellfish"", ""Spicy Food"", ""Appetizer"", ""Snack"", ""Fruit Dessert""]",10.0,United States,1763,California,54220,Beringer Main & Vine
+179508,White Zinfandel,Rosé,Varietal/100%,"[""Zinfandel""]","[""Shellfish"", ""Spicy Food"", ""Appetizer"", ""Snack"", ""Fruit Dessert""]",9.5,United States,1763,California,53073,Beringer
+179545,Rutherford Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",13.5,United States,1880,Rutherford,57082,Beaulieu Vineyard (BV)
+179634,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.7,United States,1859,Oakville,57708,Paradigm
+179667,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.2,United States,1855,North Coast,56963,Josh Cellars
+179690,Brut,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.4,United States,1754,Anderson Valley,52761,Roederer Estate
+179705,Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",14.0,United States,1793,Eola-Amity Hills,55402,RoseRock
+179805,Estate Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",15.3,United States,1910,Stags Leap District,57304,Odette
+179855,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",13.5,United States,1848,Napa Valley,54370,Eisele Vineyard
+179958,Estate Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.5,United States,1925,Willamette Valley,57871,Illahe
+180028,Prosecco,Sparkling,Varietal/100%,"[""Glera/Prosecco""]","[""Shellfish"", ""Vegetarian"", ""Appetizer"", ""Snack"", ""Cured Meat""]",11.0,Italy,1659,Prosecco,53935,Cupcake
+180037,Red Blend,Red,Assemblage/Blend,"[""Malbec"", ""Tempranillo"", ""Merlot"", ""Barbera"", ""Syrah/Shiraz"", ""Lagrein"", ""Pinot Noir""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",14.6,United States,1763,California,53683,Whiplash
+180083,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.5,United States,1848,Napa Valley,59493,Philip Togni
+180089,Estate Grown Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.9,United States,1826,Los Carneros,55882,Cuvaison
+180152,Rosé,Rosé,Varietal/100%,"[""Pinot Noir""]","[""Shellfish"", ""Spicy Food"", ""Appetizer"", ""Snack"", ""Fruit Dessert""]",13.9,United States,1842,Monterey County,58341,Meiomi
+180233,California Champagne Brut,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish""]",9.5,United States,1763,California,53205,Wycliff
+180260,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",15.2,United States,1848,Napa Valley,60279,Priest Ranch
+180268,Old Vine Zinfandel,Red,Varietal/100%,"[""Zinfandel""]","[""Beef"", ""Veal"", ""Lamb"", ""Poultry""]",13.6,United States,1823,Lodi,55730,Maggio Family Vineyards
+180275,Heritage Reserve Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.5,United States,1763,California,52867,DeLoach
+180300,Old Vine Zinfandel,Red,Varietal/>75%,"[""Zinfandel"", ""Petite Sirah"", ""Mourvedre"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese""]",15.5,United States,1848,Napa Valley,56878,Big Smooth
+180330,IX Estate Red,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot"", ""Petit Verdot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",15.1,United States,1848,Napa Valley,57081,Colgin
+180360,Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.5,United States,1763,California,54287,Geyser Peak
+180405,Hot to Trot White Blend,White,Assemblage/Blend,"[""Chardonnay"", ""Pinot Gris"", ""Roussanne""]","[""Pork"", ""Rich Fish"", ""Spicy Food"", ""Sweet Dessert"", ""Vegetarian"", ""Poultry""]",13.0,United States,1924,Washington,55204,14 Hands
+180681,L'Ermitage Brut,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish"", ""Aperitif""]",12.0,United States,1754,Anderson Valley,52761,Roederer Estate
+180707,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.2,United States,1758,Arroyo Seco,52817,Muirwood
+180712,Dry Creek Valley Zinfandel,Dessert,Varietal/100%,"[""Zinfandel""]","[""Beef"", ""Lamb"", ""Poultry""]",14.2,United States,1787,Dry Creek Valley,55314,Dashe
+180750,Brut Vintage,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.5,United States,1925,Willamette Valley,60009,Argyle
+180799,Nighthawk Black Red Blend,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Pinot Noir""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",13.5,United States,1763,California,53101,Bota Box
+180923,Quartet Brut,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.0,United States,1754,Anderson Valley,52761,Roederer Estate
+181062,Tawny Porto 10 Year Old,Dessert/Port,Assemblage/Port Blend,"[""Tinta Roriz"", ""Tinta Barroca"", ""Touriga Nacional"", ""Touriga Franca""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",20.0,Portugal,1032,Douro,53499,Kirkland Signature
+181199,Lauréne Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",14.0,United States,1788,Dundee Hills,55339,Domaine Drouhin
+181203,Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",14.5,United States,1879,Russian River Valley,54014,Juggernaut
+181280,Red Blend,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot"", ""Petit Verdot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.8,United States,1848,Napa Valley,56918,Ovid
+181447,Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.5,United States,1763,California,53449,Meridian
+181492,L'Esprit Des Pavots,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot"", ""Petit Verdot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",15.0,United States,1814,Knights Valley,55669,Peter Michael
+181495,Pinot Grigio,White,Varietal/100%,"[""Pinot Grigio""]","[""Pork"", ""Spicy Food"", ""Mushrooms"", ""Cured Meat""]",12.9,United States,1763,California,53904,The Naked Grape
+181762,Estate Red Blend,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.7,United States,1802,Happy Canyon of Santa Barbara,53729,Star Lane Vineyard
+182081,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.5,United States,1848,Napa Valley,57089,Far Niente
+182169,Fortis Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.6,United States,1848,Napa Valley,56259,Pine Ridge
+182277,Reserve Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.9,United States,1763,California,53707,Pra Vinera
+182294,Rubicon,Red,Varietal/>75%,"[""Cabernet Sauvignon"", ""Merlot"", ""Cabernet Franc"", ""Petit Verdot""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",14.1,United States,1880,Rutherford,58324,Niebaum Coppola
+182386,Private Collection Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.5,United States,1768,Central Coast,52867,DeLoach
+182711,Solari,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.3,United States,1848,Napa Valley,54372,Larkmead
+182743,Darwin Red,Red,Assemblage/Blend,"[""Syrah/Shiraz"", ""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",12.5,United States,1848,Napa Valley,55586,Hall
+182850,Cuvée A Amrita,White,Assemblage/Blend,"[""Pinot Blanc"", ""Viognier"", ""Riesling"", ""Gewürztraminer"", ""Pinot Gris""]","[""Rich Fish"", ""Shellfish"", ""Spicy Food"", ""Sweet Dessert"", ""Vegetarian"", ""Poultry"", ""Soft Cheese""]",13.1,United States,1925,Willamette Valley,60098,Anne Amie Vineyards
+183184,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.5,United States,1848,Napa Valley,56820,Jericho Canyon Vineyard
+183229,Reserve Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,United States,1751,Alexander Valley,54287,Geyser Peak
+183289,Whole Cluster Rosé of Pinot Noir,Rosé,Varietal/100%,"[""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Poultry""]",13.5,United States,1925,Willamette Valley,60005,Willamette Valley Vineyards
+183379,Tychson Hill Vineyard Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.9,United States,1848,Napa Valley,57081,Colgin
+183463,Dry Rosé,Rosé,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Chardonnay""]","[""Shellfish"", ""Spicy Food"", ""Appetizer"", ""Snack"", ""Fruit Dessert""]",11.5,United States,1763,California,53101,Bota Box
+183479,Estate Cuvée Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.6,United States,1925,Willamette Valley,60156,Wapato Ridge Vineyard
+183620,Cuvée A Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.8,United States,1925,Willamette Valley,60098,Anne Amie Vineyards
+183771,Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,United States,1826,Los Carneros,56621,Madonna Estate
+183952,Cabernet Franc,Red,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Pork"", ""Game Meat"", ""Poultry""]",14.3,United States,1848,Napa Valley,56941,McKenzie-Mueller
+184116,AME Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.8,United States,1848,Napa Valley,57167,Neyers
+184122,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Poultry""]",13.4,United States,1777,Columbia Gorge Washington,54959,Cathedral Ridge
+184423,Anderson Valley Rosé of Pinot Noir,Rosé,Varietal/100%,"[""Pinot Noir""]","[""Shellfish"", ""Spicy Food"", ""Appetizer"", ""Snack"", ""Fruit Dessert""]",13.2,United States,1754,Anderson Valley,59508,Long Meadow Ranch
+184452,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",15.4,United States,1848,Napa Valley,59545,Roberts + Rogers
+184497,Moscato,White,Varietal/100%,"[""Muscat/Moscato""]","[""Sweet Dessert""]",10.0,United States,1753,Amador County,52752,Terra d'Oro
+184532,Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.8,United States,1763,California,54212,Burlwood Cellars
+184540,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",12.0,United States,1848,Napa Valley,57214,Shibumi Knoll Vineyards
+184541,State Lane Vineyard Merlot,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Veal""]",12.0,United States,1848,Napa Valley,56590,Goosecross
+184600,Rapscallion Zinfandel,Red,Varietal/100%,"[""Zinfandel""]","[""Beef"", ""Lamb"", ""Poultry""]",15.5,United States,1868,Paso Robles,58440,League of Rogues
+184631,Aquarius Ranch Vineyard Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",14.5,United States,1879,Russian River Valley,59024,McIlroy Cellars
+184678,Blanc de Blancs,Sparkling,Varietal/100%,"[""Chardonnay""]","[""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.9,United States,1899,Sonoma County,58863,Piper Sonoma
+184745,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.3,United States,1848,Napa Valley,57150,D.R. Stephens
+184814,Four Sons Fraternity,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Pinotage"", ""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Veal"", ""Poultry""]",14.5,United States,1848,Napa Valley,56915,Baldacci
+184822,Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.8,United States,1925,Willamette Valley,60165,Silvan Ridge Winery
+184870,Dry Riesling,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Rich Fish"", ""Spicy Food"", ""Sweet Dessert"", ""Vegetarian"", ""Poultry""]",12.0,United States,1794,Finger Lakes,55411,Weis Vineyards
+185009,Emmaline Ann Vineyard Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.5,United States,1898,Sonoma Coast,58741,Cobb
+185198,Dry Riesling,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Rich Fish"", ""Spicy Food"", ""Sweet Dessert"", ""Vegetarian"", ""Poultry""]",11.0,United States,1927,Wisconsin,60225,Wollersheim Winery
+185244,Merlot,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Veal""]",12.5,United States,1763,California,54314,Parkers Estate
+185248,Estate Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.5,United States,1793,Eola-Amity Hills,55403,Lingua Franca
+185481,Coyote Canyon Reserve Syrah,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",15.5,United States,1805,Horse Heaven Hills,55009,Columbia Crest
+185744,White Riesling,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Rich Fish"", ""Spicy Food"", ""Sweet Dessert"", ""Vegetarian"", ""Poultry""]",10.0,United States,1927,Wisconsin,60225,Wollersheim Winery
+185866,Rosé of Pinot Noir,Rosé,Varietal/100%,"[""Pinot Noir""]","[""Salad"", ""Rich Fish"", ""Shellfish"", ""Poultry"", ""Goat Cheese""]",13.4,United States,1925,Willamette Valley,60098,Anne Amie Vineyards
+185917,Vintage Reserve Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.0,United States,1763,California,53422,Fog & Light
+186079,Nana's Rosé,Rosé,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Spicy Food"", ""Poultry""]",12.1,United States,1921,Virginia,59803,Paradise Springs
+186159,Port,Dessert/Port,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese""]",18.2,United States,1901,Sonoma Valley,59105,Loxton
+186843,Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Chicken""]",14.1,United States,1823,Lodi,53785,Van Ruiten
+187359,Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese""]",14.7,United States,1846,Mount Veeder,56298,Yates Family Vineyard
+187681,Barrel Select Fumé Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.0,United States,1852,New Mexico,52807,Aridus
+187963,Papa Paulo Private Reserve Port,Dessert,Varietal/100%,"[""Lenoir""]","[""Sweet Dessert"", ""Cake"", ""Fruit"", ""Soft Cheese""]",18.5,United States,1914,Texas,59638,Messina Hof
+188120,Triple Cream Sherry,Dessert,Varietal/100%,"[""País/Mission""]","[""Maturated Cheese"", ""Hard Cheese"", ""Appetizer"", ""Snack"", ""Cured Meat""]",18.0,United States,1782,Cucamonga Valley,59402,Rancho de Philo
+188472,Pedroni Vineyard Cabernet Franc,Red,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Veal"", ""Game Meat"", ""Chicken"", ""Maturated Cheese""]",14.6,United States,1899,Sonoma County,58826,Amphora
+189080,Diamante Spumante,Sparkling,Varietal/100%,"[""Muscat/Moscato""]","[""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish""]",11.5,United States,1912,Temecula Valley,59394,South Coast Winery
+189939,Fortunate Sun Late Harvest Chenin Blanc,Dessert,Varietal/100%,"[""Chenin Blanc""]","[""Shellfish"", ""Lean Fish"", ""Fruit Dessert""]",9.5,United States,1875,Red Mountain,59895,Kiona Vineyards
+190485,Late Harvest Sauvignon Blanc,Dessert,Varietal/100%,"[""Sauvignon Blanc""]","[""Rich Fish"", ""Shellfish"", ""Vegetarian""]",12.9,United States,1826,Los Carneros,57593,Fore Family Vineyards
+190621,Premiere Napa Valley Cabernet Sauvignon,Red,Varietal/>75%,"[""Cabernet Sauvignon"", ""Malbec"", ""Petit Verdot""]","[""Beef"", ""Veal"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese""]",14.8,United States,1846,Mount Veeder,56229,The Hess Collection
+191270,Rosé of Pinot Noir,Rosé,Varietal/100%,"[""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Poultry""]",12.1,United States,1925,Willamette Valley,60181,Iris Vineyards
+192337,Semi-Dry Riesling,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",9.3,Canada,2204,Niagara Peninsula,65869,Vineland Estates Winery
+192341,Odyssey Meritage,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat""]",13.5,Canada,2208,Okanagan Valley,65704,Gray Monk
+192356,Chardonnay Unfiltered,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.3,Canada,2209,Ontario,66150,Norman Hardie
+192359,Riesling-Gewürztraminer,White,Assemblage/Blend,"[""Gewürztraminer"", ""Riesling""]","[""Pork"", ""Rich Fish"", ""Spicy Food"", ""Sweet Dessert"", ""Vegetarian"", ""Poultry"", ""Soft Cheese""]",11.5,Canada,2204,Niagara Peninsula,65824,Open
+192385,Growers Blend Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.0,Canada,2204,Niagara Peninsula,65800,Tawse
+192413,Meritage,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat""]",13.0,Canada,2204,Niagara Peninsula,65800,Tawse
+192489,Quarry Road Vineyard Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.5,Canada,3086,Vinemount Ridge,65800,Tawse
+192497,Small Lot Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.0,Canada,3081,Beamsville Bench,65856,Thirty Bench
+192503,Reserve Syrah,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,Canada,2204,Niagara Peninsula,65809,Kacaba
+192515,Private Reserve Riesling,White,Varietal/100%,"[""Riesling""]","[""Cold Cuts"", ""Veal"", ""Goat Cheese""]",11.0,Canada,2204,Niagara Peninsula,65795,Peller Estates
+192560,Vidal Special Select Late Harvest,Dessert,Varietal/100%,"[""Vidal Blanc""]","[""Sweet Dessert"", ""Soft Cheese""]",11.0,Canada,2204,Niagara Peninsula,65895,Konzelmann
+192584,Reserve Cabernet Franc,Red,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Pork"", ""Game Meat"", ""Poultry""]",14.5,Canada,2204,Niagara Peninsula,65809,Kacaba
+192597,Select Lot Collection Merlot,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Lamb"", ""Veal""]",14.0,Canada,2208,Okanagan Valley,66048,Mission Hill Family Estate
+192645,Riesling Icewine,Dessert,Varietal/100%,"[""Riesling""]","[""Sweet Dessert"", ""Soft Cheese""]",9.5,Canada,2208,Okanagan Valley,66001,Sandhill
+192666,Riesling Icewine,White,Varietal/100%,"[""Riesling""]","[""Sweet Dessert"", ""Soft Cheese""]",10.0,Canada,2204,Niagara Peninsula,65800,Tawse
+192711,Indian Summer Select Late Harvest Riesling,Dessert,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",12.5,Canada,2204,Niagara Peninsula,65816,Cave Spring
+192749,Vidal Icewine,Dessert,Varietal/100%,"[""Vidal Blanc""]","[""Sweet Dessert"", ""Soft Cheese""]",13.0,Canada,2203,Niagara Lakeshore,65807,Palatine Hills Estate
+192782,Triomphe Cabernet Franc Rosé,Rosé,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Pork"", ""Game Meat"", ""Poultry"", ""Soft Cheese""]",12.0,Canada,2204,Niagara Peninsula,66110,Southbrook
+193031,Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",14.1,Canada,2208,Okanagan Valley,66033,Saxon Estate Winery
+193172,Chenin Blanc Cosecha Tardía,Dessert,Varietal/100%,"[""Chenin Blanc""]","[""Shellfish"", ""Lean Fish"", ""Fruit Dessert""]",10.0,Mexico,2466,Valle de Guadalupe,68802,Monte Xanic
+193203,Don Luis Viognier,White,Varietal/100%,"[""Viognier""]","[""Pork"", ""Game Meat"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Soft Cheese""]",13.0,Mexico,2466,Valle de Guadalupe,68800,L. A. Cetto
+193214,Calixa Syrah,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,Mexico,2466,Valle de Guadalupe,68802,Monte Xanic
+193263,Jaak,Rosé,Assemblage/Blend,"[""Zinfandel"", ""Carignan/Cariñena"", ""Garnacha""]","[""Beef"", ""Lamb"", ""Pork"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Goat Cheese""]",13.0,Mexico,2466,Valle de Guadalupe,68844,Las Nubes
+193347,Cabernet Sauvignon Rosé,Rosé,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Poultry""]",13.0,Mexico,2466,Valle de Guadalupe,68800,L. A. Cetto
+193349,Crianza Tinto,Red,Assemblage/Blend,"[""Syrah/Shiraz"", ""Merlot"", ""Tempranillo""]","[""Beef"", ""Lamb"", ""Pork"", ""Game Meat"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese""]",12.5,Mexico,2465,Querétaro,68771,Donato
+193352,Atempo Rosé,Rosé,Assemblage/Blend,"[""Merlot"", ""Tempranillo""]","[""Beef"", ""Lamb"", ""Pork"", ""Game Meat"", ""Spicy Food""]",12.5,Mexico,2465,Querétaro,68766,De Cote
+193371,Sang Bleu Rosado,Rosé,Varietal/100%,"[""Grenache Gris""]","[""Pasta"", ""Vegetarian"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.5,Mexico,2463,Ensenada,68755,Mariatinto
+193478,Rouge (Gaston Hochar),Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Poultry""]",14.0,Lebanon,2434,Bekaa Valley,68431,Château Musar
+193482,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.1,New Zealand,2485,Marlborough,69490,Brancott Estate
+193483,Private Bin Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.5,New Zealand,2485,Marlborough,68930,Villa Maria
+193484,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.0,New Zealand,2485,Marlborough,68922,Matua
+193485,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.5,New Zealand,2485,Marlborough,69573,Hans Greyl
+193486,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.0,New Zealand,2485,Marlborough,69201,Whitehaven
+193487,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.0,New Zealand,2485,Marlborough,69393,Mud House
+193488,Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",12.5,New Zealand,2485,Marlborough,68922,Matua
+193489,Regional Collection Marlborough Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.5,New Zealand,2485,Marlborough,69559,Nobilo
+193494,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",13.5,New Zealand,2485,Marlborough,69276,Starborough
+193499,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.5,New Zealand,2485,Marlborough,69227,Taka
+193530,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.0,New Zealand,2485,Marlborough,33752,Prophecy
+193552,Burgenland Red,Red,Assemblage/Blend,"[""Blaufränkisch"", ""Zweigelt"", ""St. Laurent""]","[""Lamb"", ""Pork"", ""Rich Fish"", ""Maturated Cheese"", ""Hard Cheese"", ""Mushrooms"", ""Blue Cheese""]",12.5,Austria,2074,Burgenland,61894,Meinklang
+193580,Domaene Gobelsburg Grüner Veltliner,White,Varietal/100%,"[""Grüner Veltliner""]","[""Pork"", ""Vegetarian"", ""Poultry"", ""Lean Fish"", ""Cured Meat""]",12.5,Austria,2077,Kamptal,62086,Schloss Gobelsburg
+193598,Assyrtiko,White,Assemblage/Blend,"[""Assyrtiko"", ""Aidani"", ""Athiri"", ""Gaidouria"", ""Katsano""]","[""Shellfish"", ""Lean Fish""]",13.2,Greece,2371,Santorini,67748,Argyros
+193699,Classic Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Poultry""]",13.2,Israel,2416,Galilee,68277,Barkan
+193719,Retsina of Attica,White,Varietal/100%,"[""Savatiano""]","[""Spicy Food"", ""Sweet Dessert""]",12.0,Greece,2366,Peloponnesos,67733,Kourtaki
+193731,Paranga White,White,Assemblage/Blend,"[""Malagouzia"", ""Roditis""]","[""Pasta"", ""Maturated Cheese"", ""Hard Cheese"", ""Vegetarian"", ""Poultry"", ""Lean Fish""]",12.5,Greece,2355,Macedonia,67484,Kir Yianni
+193764,Reserve Cabernet Sauvignon,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Poultry""]",13.0,Russia,2536,Taman Peninsula (Таманский полуостров),60335,Golubitskoe Estate-Villa Romanov
+193765,Molodoe (Молодое),Red,Varietal/100%,"[""Saperavi""]","[""Fruit Dessert"", ""Blue Cheese""]",12.0,Russia,2536,Taman Peninsula (Таманский полуостров),60334,Château Tamagne
+193775,Chateau Porto Carras,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Merlot"", ""Limnio""]","[""Beef"", ""Lamb"", ""Pork"", ""Game Meat"", ""Spicy Food"", ""Poultry"", ""Soft Cheese""]",14.0,Greece,2374,Slopes of Meliton,67525,Porto Carras
+193783,Reserve Cabernet,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Poultry""]",13.0,Russia,2536,Taman Peninsula (Таманский полуостров),60334,Château Tamagne
+193835,Santorini Assyrtiko,White,Varietal/100%,"[""Assyrtiko""]","[""Shellfish"", ""Lean Fish""]",13.5,Greece,2371,Santorini,67750,Hatzidakis
+193855,Vicar's Choice Sauvignon Blanc Bubbles,Sparkling,Varietal/100%,"[""Sauvignon Blanc""]","[""Rich Fish"", ""Shellfish"", ""Vegetarian""]",12.5,New Zealand,2485,Marlborough,69388,Saint Clair Family Estate
+193856,Красностоп Золотовский (Krasnostop Zolotovskiy),Red,Varietal/100%,"[""Krasnostop Zolotovsky""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.0,Russia,2527,Don Valley (Долина Дона),60291,Винодельня Ведерниковъ (Vedernikov Winery)
+193910,Lightly Sparkling-Sauvignon Blanc,Sparkling,Varietal/100%,"[""Sauvignon Blanc""]","[""Rich Fish"", ""Shellfish"", ""Vegetarian""]",12.5,New Zealand,2485,Marlborough,68930,Villa Maria
+193914,Sparkling Cuvée Brut,Sparkling,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.5,New Zealand,2485,Marlborough,69290,Oyster Bay
+193941,Shiraz,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.0,Russia,2525,Anapa (Анапа),60285,Gaï-Kodzor
+194093,Federspiel Grüner Veltliner,White,Varietal/100%,"[""Grüner Veltliner""]","[""Pork"", ""Vegetarian"", ""Poultry"", ""Lean Fish"", ""Cured Meat""]",12.0,Austria,2089,Wachau,62600,Domäne Wachau
+194113,Rouge,Red,Assemblage/Blend,"[""Syrah/Shiraz"", ""Cabernet Sauvignon"", ""Merlot""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",14.0,Lebanon,2434,Bekaa Valley,68445,Clos St. Thomas
+194117,Kotsifali,Red,Varietal/100%,"[""Kotsifali""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese""]",13.0,Greece,2332,Crete,67565,Lyrarakis
+194299,Egri Bikavér Bulls Blood,Red,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb""]",12.0,Hungary,2400,Eger,68030,Egervin
+194341,Cuvée De Printemps,Red,Assemblage/Blend,"[""Tempranillo"", ""Gamay Noir""]","[""Beef"", ""Lamb"", ""Pork"", ""Game Meat"", ""Spicy Food""]",12.0,Lebanon,2434,Bekaa Valley,68446,Château Ksara
+194479,Santorini,White,Varietal/100%,"[""Assyrtiko""]","[""Shellfish"", ""Lean Fish""]",13.0,Greece,2371,Santorini,67766,Gavalas
+194594,Tokaji Aszú 3 Puttonyos,Dessert,Varietal/100%,"[""Furmint""]","[""Sweet Dessert"", ""Blue Cheese""]",13.5,Hungary,2413,Tokaj,68180,Vinum Regum Rex Vinorum
+194674,Aszú 6 Puttonyos,Dessert,Varietal/100%,"[""Furmint""]","[""Sweet Dessert"", ""Blue Cheese""]",10.0,Hungary,2413,Tokaj,68119,Megyer
+194769,Tokaji Aszú 3 Puttonyos,Dessert,Varietal/100%,"[""Furmint""]","[""Sweet Dessert"", ""Blue Cheese""]",10.0,Hungary,2413,Tokaj,68165,Château Pajzos
+194776,Santorini,White,Assemblage/Blend,"[""Assyrtiko"", ""Aidani"", ""Athiri"", ""Gaidouria"", ""Katsano""]","[""Shellfish"", ""Lean Fish""]",13.2,Greece,2371,Santorini,67772,Venetsanos
+194820,Vin de Crete Red,Red,Assemblage/Blend,"[""Mandilaria"", ""Kotsifali""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese""]",12.5,Greece,2332,Crete,67733,Kourtaki
+194848,Kokoro,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Cabernet Franc"", ""Malbec"", ""Merlot"", ""Petit Verdot"", ""Carmenère""]","[""Beef"", ""Pasta"", ""Veal"", ""Poultry""]",13.8,New Zealand,2492,Waiheke Island,69677,Te Motu
+194946,Tiwha Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.1,New Zealand,2478,Central Otago,69044,Coal Pit
+195049,Gravel Pit Merlot-Malbec,Red,Assemblage/Blend,"[""Malbec"", ""Merlot""]","[""Beef"", ""Pasta"", ""Veal"", ""Poultry""]",13.9,New Zealand,2483,Hawke's Bay,69170,Wild Rock
+195069,Elspeth Syrah,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.0,New Zealand,2480,Gimblett Gravels,69151,Mills Reef
+195170,Bendigo Vineyard Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",14.0,New Zealand,2478,Central Otago,69017,Valli
+195262,Les Bretèches Rosé,Rosé,Varietal/100%,"[""Cinsault""]","[""Shellfish"", ""Spicy Food"", ""Appetizer"", ""Snack"", ""Fruit Dessert""]",14.0,Lebanon,2434,Bekaa Valley,68430,Château Kefraya
+195263,Cellar Selection Syrah,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",14.5,New Zealand,2475,Auckland,68930,Villa Maria
+195300,Zweigelt,Red,Varietal/100%,"[""Zweigelt""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Pork""]",12.5,Austria,2082,Niederösterreich,62086,Schloss Gobelsburg
+195407,Earth Smoke Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Beef"", ""Veal"", ""Game Meat"", ""Poultry""]",13.2,New Zealand,2477,Canterbury,68966,Pyramid Valley Vineyards
+195459,Woodthorpe Vineyard Syrah,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.5,New Zealand,2483,Hawke's Bay,69168,Te Mata
+195476,Cuvée Alexander Rose de Pinot Extra Brut,Sparkling,Varietal/>75%,"[""Pinot Noir"", ""Cabernet Sauvignon""]","[""Appetizer"", ""Snack"", ""Shellfish"", ""Rich Fish""]",12.5,Russia,2536,Taman Peninsula (Таманский полуостров),60337,Aristov
+195548,Syrah,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Poultry""]",13.2,New Zealand,2483,Hawke's Bay,69078,Church Road
+195560,Syrah,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese""]",13.0,Malta,2457,Malta,68629,Gran Cavalier
+195607,Úrágya Tokaji Furmint,White,Varietal/100%,"[""Furmint""]","[""Shellfish"", ""Seafood"", ""Salad"", ""Maturated Cheese""]",14.0,Hungary,2413,Tokaj,68161,Szepsy
+195646,Special Reserve Brut Cuvée,Sparkling,Assemblage/Blend,"[""Chardonnay"", ""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.0,New Zealand,2490,North Island,69631,Lindauer
+195679,Manastir,Red,Varietal/100%,"[""Bogazkere""]","[""Beef"", ""Lamb"", ""Game Meat"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese"", ""Poultry""]",13.0,Turkey,2564,Southeastern Anatolia,70214,Shiluh
+195821,Maximum Grüner Veltliner,White,Varietal/100%,"[""Grüner Veltliner""]","[""Pork"", ""Vegetarian"", ""Poultry"", ""Lean Fish"", ""Cured Meat""]",14.0,Austria,2077,Kamptal,62078,Hiedler
+195831,Kormilitsa Red,Red,Assemblage/Blend,"[""Cabernet Sauvignon"", ""Limnio""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Poultry""]",14.1,Greece,2328,Chalkidiki,67523,Tsantali
+195869,Zweigelt Classic,Red,Varietal/100%,"[""Zweigelt""]","[""Beef"", ""Lamb"", ""Game Meat""]",13.0,Austria,2082,Niederösterreich,62400,Urbanihof
+195882,Merlot,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Game Meat""]",13.0,Malta,2457,Malta,68629,Gran Cavalier
+195939,Late Harvest Sémillon,Dessert,Varietal/100%,"[""Sémillon""]","[""Rich Fish"", ""Shellfish"", ""Sweet Dessert"", ""Poultry""]",9.5,New Zealand,2483,Hawke's Bay,69124,Sileni Estates
+195958,Merlot-Cabernet Franc,Red,Assemblage/Bordeaux Red Blend,"[""Cabernet Franc"", ""Merlot""]","[""Beef"", ""Pasta"", ""Veal"", ""Poultry""]",14.0,New Zealand,2483,Hawke's Bay,69091,Te Awanga Estate
+196087,Gemischter Satz,White,Assemblage/Blend,"[""Pinot Blanc"", ""Grüner Veltliner""]","[""Pork"", ""Rich Fish"", ""Shellfish"", ""Vegetarian"", ""Lean Fish"", ""Soft Cheese"", ""Goat Cheese""]",12.5,Austria,2074,Burgenland,61849,Laessiger
+196091,Tokaji Muscat Lunel Aszu 6 Puttonyos,Dessert,Varietal/100%,"[""Muscat Blanc""]","[""Sweet Dessert"", ""Blue Cheese""]",11.4,Hungary,2413,Tokaj,68177,Pauleczki Szolobirtok
+196197,Riesling Wagramterrassen,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",13.4,Austria,2090,Wagram,62425,Leth
+196249,Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",13.5,Austria,2080,Neusiedlersee,62201,Schloss Halbturn
+196255,Gelber Muskateller,White,Varietal/100%,"[""Gelber Muskateller""]","[""Pasta"", ""Shellfish"", ""Maturated Cheese"", ""Hard Cheese"", ""Lean Fish"", ""Cured Meat""]",11.5,Austria,2083,Steiermark,62450,Regele
+196273,Merlot,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Game Meat""]",12.5,Malta,2457,Malta,68634,Medina
+196313,Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.5,Malta,2457,Malta,68629,Gran Cavalier
+196323,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Rich Fish"", ""Shellfish"", ""Vegetarian""]",14.5,Slovenia,2539,Goriška Brda,70091,Quercus
+196531,Tokaji Aszú 6 Puttonyos,Dessert,Varietal/100%,"[""Furmint""]","[""Sweet Dessert"", ""Blue Cheese""]",10.0,Hungary,2413,Tokaj,68180,Vinum Regum Rex Vinorum
+196602,Zweigeltrebe,Red,Varietal/100%,"[""Zweigelt""]","[""Lamb"", ""Pork"", ""Maturated Cheese"", ""Hard Cheese"", ""Blue Cheese""]",13.0,Czech Republic,2295,Morava,66953,Znovín Znojmo
+196626,Syrah,Red,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese""]",14.0,Greece,2330,Continental Greece,67551,Karipidis
+196663,Maximum Reserve Grüner Veltliner,White,Varietal/100%,"[""Grüner Veltliner""]","[""Pork"", ""Vegetarian"", ""Poultry"", ""Lean Fish"", ""Cured Meat""]",14.0,Austria,2077,Kamptal,62078,Hiedler
+196687,Pošip,White,Varietal/100%,"[""Posip Bijeli""]","[""Pasta"", ""Vegetarian"", ""Appetizer"", ""Snack"", ""Lean Fish"", ""Cured Meat""]",13.0,Croatia,2387,Dalmatian Coast,67844,Testament
+196710,The Soloist Pinot Rosé,Rosé,Varietal/100%,"[""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Poultry""]",13.5,New Zealand,2478,Central Otago,69028,Misha's Vineyard
+196718,Select Rosé Brut,Sparkling,Assemblage/Blend,"[""Pinot Blanc"", ""Bianca"", ""Muscat/Moscato"", ""Saperavi"", ""Müller-Thurgau""]","[""Shellfish"", ""Appetizer"", ""Snack"", ""Lean Fish""]",12.5,Russia,2536,Taman Peninsula (Таманский полуостров),60334,Château Tamagne
+196838,Kallisto,White,Assemblage/Blend,"[""Assyrtiko"", ""Robola""]","[""Shellfish"", ""Lean Fish"", ""Poultry"", ""Blue Cheese""]",13.0,Greece,2344,Ilia,67626,Mercouri Estate
+196894,Merlot,Red,Varietal/100%,"[""Merlot""]","[""Beef"", ""Game Meat""]",14.5,Greece,2352,Krania,67654,Katsaros
+196920,Cabernet Sauvignon Rosé,Rosé,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Poultry""]",13.5,Moldova,2449,Moldova Viniculture,68548,Castel Mimi
+196946,Villányi Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Poultry""]",14.0,Hungary,2415,Villány,68212,Gere Tamás
+196988,Cabernet Sauvignon Rosé,Rosé,Varietal/100%,"[""Cabernet Sauvignon""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Poultry""]",11.5,Czech Republic,2295,Morava,66953,Znovín Znojmo
+197511,Single Vineyard Pinot Rosé,Rosé,Varietal/100%,"[""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Poultry""]",13.2,New Zealand,2481,Gisborne,69058,Matawhero
+197580,Grenache Rosé,Rosé,Varietal/100%,"[""Grenache""]","[""Beef"", ""Maturated Cheese"", ""Hard Cheese""]",12.5,Malta,2457,Malta,68634,Medina
+197673,St. Laurent Reserve,Red,Varietal/100%,"[""St. Laurent""]","[""Beef"", ""Lamb"", ""Game Meat""]",13.2,Austria,2082,Niederösterreich,62442,Johann Gisperg
+197701,Sauvignon Blanc,White,Varietal/100%,"[""Sauvignon Blanc""]","[""Shellfish"", ""Vegetarian"", ""Goat Cheese""]",12.0,Austria,2083,Steiermark,62456,Tscheppe
+197934,Riesling Reserve Stratzinger Sunogeln 1ÖTW,White,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",13.2,Austria,2082,Niederösterreich,62276,Weingut Josef Schmid
+198014,Limited Edition Barrel Fermented Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",14.0,Romania,2517,Transylvania,69923,Sebes Estate
+198061,Petite Arvine,White,Varietal/100%,"[""Petite Arvine""]","[""Pasta"", ""Shellfish"", ""Maturated Cheese"", ""Hard Cheese"", ""Lean Fish"", ""Cured Meat""]",13.0,Switzerland,2251,Valais,66671,Jacques Germanier
+198088,Cellar Selection Cabernet Franc Rosé,Rosé,Varietal/100%,"[""Cabernet Franc""]","[""Beef"", ""Pork"", ""Game Meat"", ""Poultry"", ""Soft Cheese""]",13.0,New Zealand,2483,Hawke's Bay,69124,Sileni Estates
+198090,Pinot Noir,Red,Varietal/100%,"[""Pinot Noir""]","[""Veal"", ""Pork"", ""Game Meat"", ""Rich Fish"", ""Poultry""]",11.5,Romania,2508,Murfatlar,69859,Murfatlar
+198479,Vieilles Vignes Chasselas,White,Varietal/100%,"[""Chasselas""]","[""Poultry"", ""Lean Fish"", ""Soft Cheese"", ""Appetizer""]",12.0,Switzerland,2238,Neuchâtel,66408,Domaine Saint-Sébaste
+198580,The Falcon Pinot Gris,White,Varietal/100%,"[""Pinot Gris""]","[""Pork"", ""Spicy Food"", ""Mushrooms"", ""Vegetarian""]",13.0,New Zealand,2485,Marlborough,69205,Lake Chalice
+198885,Chasselas,White,Varietal/100%,"[""Chasselas""]","[""Poultry"", ""Lean Fish"", ""Soft Cheese"", ""Appetizer""]",12.0,Switzerland,2219,Bielersee,66420,Robert Andrey Schafis
+199204,Late Harvest Riesling,Dessert,Varietal/100%,"[""Riesling""]","[""Pork"", ""Shellfish"", ""Spicy Food"", ""Poultry"", ""Cured Meat""]",11.8,New Zealand,2486,Martinborough,69578,Martinborough Vineyard
+199306,Sweet Beak Late Harvest Riesling,Dessert,Varietal/100%,"[""Riesling""]","[""Pork"", ""Rich Fish"", ""Spicy Food"", ""Sweet Dessert"", ""Vegetarian"", ""Poultry""]",9.5,New Zealand,2485,Marlborough,69205,Lake Chalice
+199360,Grüner Veltliner Alte Reben,White,Varietal/100%,"[""Grüner Veltliner""]","[""Pork"", ""Vegetarian"", ""Poultry"", ""Lean Fish"", ""Cured Meat""]",13.5,Austria,2090,Wagram,62400,Urbanihof
+199408,Petite Arvine,White,Varietal/100%,"[""Petite Arvine""]","[""Pasta"", ""Shellfish"", ""Maturated Cheese"", ""Hard Cheese"", ""Lean Fish"", ""Cured Meat""]",13.5,Switzerland,2251,Valais,66662,Niklaus Wittwer
+199481,St. Laurent Reserve,Red,Varietal/100%,"[""St. Laurent""]","[""Beef"", ""Lamb"", ""Game Meat""]",14.0,Austria,2079,Mittelburgenland,62148,Hundsdorfer
+199533,Mariengarten Chardonnay,White,Varietal/100%,"[""Chardonnay""]","[""Pork"", ""Rich Fish"", ""Vegetarian"", ""Poultry""]",12.2,Austria,2086,Südsteiermark,62556,Muster-Gamlitz
+199885,Grüner Veltliner Federspiel Ried Kreuzberg,White,Varietal/100%,"[""Grüner Veltliner""]","[""Pork"", ""Vegetarian"", ""Poultry"", ""Lean Fish"", ""Cured Meat""]",12.2,Austria,2089,Wachau,62656,Josef Fischer
+200139,Drama Queen Rosé,Rosé,Varietal/100%,"[""Syrah/Shiraz""]","[""Beef"", ""Lamb"", ""Spicy Food"", ""Maturated Cheese"", ""Hard Cheese""]",13.0,New Zealand,2490,North Island,69643,Bridge Pa Vineyards
