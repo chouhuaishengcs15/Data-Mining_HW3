@@ -136,17 +136,9 @@ python3 data/download_xwines.py            # 從 Kaggle 下載，並核對 SHA-2
 
 ## 來源、授權與引用
 
-- Kaggle：https://www.kaggle.com/datasets/rogerioxavier/x-wines-slim-version （2026-11-30 下載，CSV 與作者公布的 SHA-256 相同）
-- 作者的 GitHub：https://github.com/rogerioxavier/X-Wines
-
-**兩處標示的授權不同：** Kaggle 標示為 Open Database License（ODbL）+ Database Contents License（DbCL），GitHub 標示為 CC0-1.0。本專案使用 Kaggle 版，因此採用較嚴格的條款：
-
-> This project contains information from X-Wines Slim v1.0 by Rogério Xavier de Azambuja, which is made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Individual contents are under the [Database Contents License (DbCL) 1.0](https://opendatacommons.org/licenses/dbcl/1-0/). The derived database in `data/dataset/` is also made available under the ODbL 1.0.
-
-作者要求引用第一篇論文；第二篇用來說明收集與篩選方式。
-
-- de Azambuja, Morais & Filipe (2023). *X-Wines: A Wine Dataset for Recommender Systems and Machine Learning.* Big Data and Cognitive Computing, 7(1), 20. https://doi.org/10.3390/bdcc7010020
-- de Azambuja, Morais & Filipe (2024). *X-Wines: Dados sobre Vinhos para Ampla Utilização.* ERBD 2024, 131–140. https://doi.org/10.5753/erbd.2024.238852
+- **來源：** [X-Wines Slim v1.0（Kaggle）](https://www.kaggle.com/datasets/rogerioxavier/x-wines-slim-version)，作者為 Rogério Xavier de Azambuja，2026-11-30 下載。
+- **授權：** 原始資料採用 Kaggle 標示的 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)，內容採用 [DbCL 1.0](https://opendatacommons.org/licenses/dbcl/1-0/)；`dataset/` 中處理後的資料也以 ODbL 1.0 公開。（[作者的 GitHub](https://github.com/rogerioxavier/X-Wines) 標示為 CC0，本專案採用較嚴格的 ODbL。）
+- **引用：** de Azambuja et al. (2023), [X-Wines 資料集論文](https://doi.org/10.3390/bdcc7010020)（作者要求引用）；de Azambuja et al. (2024), [資料收集與篩選說明](https://doi.org/10.5753/erbd.2024.238852)。
 
 ## 書面與簡報
 
