@@ -139,6 +139,7 @@ python model/export_rankings.py --model all    --split val --out <輸出資料�
 |---|---|---|
 | 共用評估程式 | `main` 上還沒有；P3 用自己的 `evaluate.py` | 提供後 P3 會用它重算 Gate 1 到 L2-D 的全部驗證數字 |
 | Tie-breaking | 分數相同時 WineID 遞增 | 是否採用；或由評估程式統一處理同分 |
+| 近似同分 | 不處理：分數只差浮點誤差的候選，先後隨數值函式庫改變（只影響純內容模型） | 是否在同分規則前把分數量化（例如四捨五入到 1e-9） |
 | Ranking schema | 第 5 節的 JSONL | 欄位名稱、是否需要 `scores`、是否只要 Top-K、檔名規則 |
 | MRR | 在完整排名上計算 | 是否改為 MRR@10 |
 | NDCG | 單一正解，`1/log2(rank+1)` | 確認相同 |
@@ -153,6 +154,11 @@ python model/export_rankings.py --model all    --split val --out <輸出資料�
 - **Tail 的結論建立在很少的命中數上**：Validation B 有 575 題 tail 答案，多數模型只命中 1–10 題。
 - **P2 重現差異**：P2 表中 105 格有 6 格（都在 content: raw）差 0.0001–0.0002；P2 原腳本原封不動重跑也有同樣差異，
   推測是 float32 近似同分在不同平台的捨入不同，沒有進一步驗證。
+- **純內容模型的排名會隨數值函式庫改變**：已提交的結果用 Anaconda 的 numpy（MKL）產生。改用 pip 的 numpy（OpenBLAS）時，
+  `Content_Raw` 有 424／4,535 題的正解名次不同（最多差 35 名；Validation B NDCG@10 0.0380 → 0.0383），`Content_Processed` 有 8 題不同；
+  其餘 9 個候選模型逐題完全相同。原因是 raw one-hot 特徵產生大量數學上相等的分數，先後由浮點捨入決定。
+  量測腳本 `check_environment_sensitivity.py`，紀錄在 `results/P3_Final/environment_sensitivity.csv`。沒有修正（修正會改變排名規則，應由 P4 統一決定）。
+  這也是上一點 P2 重現差異最可能的原因。
 - **P2 特徵 npz 的位元組不可重現**（`EDA/check_features.py` 19 項中 1 項不過）；陣列內容完全相同。
 - **環境**：Python 3.13.5、numpy 2.1.3、scipy 1.15.3、pandas 2.2.3（P2 指定 pandas 3.1.1，未使用）。
   LightFM 需要另一個 Python 3.9 環境，文字編碼需要 torch；候選名單上的 11 個模型都不需要這兩者。

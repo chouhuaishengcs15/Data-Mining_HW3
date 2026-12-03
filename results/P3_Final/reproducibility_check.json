@@ -1,0 +1,153 @@
+{
+  "what": "All five rounds (Gate 1, L2-A, L2-B, L2-C incl. LightFM retraining, L2-D) were re-run from scratch in a clean git worktree of commit 3f82cef (after the move to model/), twice, and compared with the committed result files. The committed files were not overwritten.",
+  "date": "2026-12-03",
+  "same_environment_as_the_committed_results": {
+    "environment": "Anaconda Python 3.13.5, numpy 2.1.3 (MKL), scipy 1.15.3, pandas 2.2.3",
+    "rounds": {
+      "P3": {
+        "outputs_in_manifest": 11,
+        "outputs_with_different_bytes": [],
+        "frozen_config_identical": true,
+        "max_abs_metric_diff": 0.0,
+        "max_abs_NDCG_diff": 0.0,
+        "models_with_any_metric_diff": []
+      },
+      "P3_L2": {
+        "outputs_in_manifest": 9,
+        "outputs_with_different_bytes": [],
+        "frozen_config_identical": true,
+        "max_abs_metric_diff": 0.0,
+        "max_abs_NDCG_diff": 0.0,
+        "models_with_any_metric_diff": []
+      },
+      "P3_L2B": {
+        "outputs_in_manifest": 14,
+        "outputs_with_different_bytes": [],
+        "frozen_config_identical": true,
+        "max_abs_metric_diff": 0.0,
+        "max_abs_NDCG_diff": 0.0,
+        "models_with_any_metric_diff": []
+      },
+      "P3_L2C": {
+        "outputs_in_manifest": 12,
+        "outputs_with_different_bytes": [
+          "tuning_lightfm_A.csv"
+        ],
+        "frozen_config_identical": true,
+        "max_abs_metric_diff": 0.0,
+        "max_abs_NDCG_diff": 0.0,
+        "models_with_any_metric_diff": []
+      },
+      "P3_L2D": {
+        "outputs_in_manifest": 9,
+        "outputs_with_different_bytes": [],
+        "frozen_config_identical": true,
+        "max_abs_metric_diff": 0.0,
+        "max_abs_NDCG_diff": 0.0,
+        "models_with_any_metric_diff": []
+      }
+    },
+    "summary": "Every frozen config and every metric is reproduced exactly. 54 of the 55 outputs listed in the manifests are byte-identical; results/P3_L2C/tuning_lightfm_A.csv differs only in its train_seconds column (wall-clock time), which should not have been listed as a deterministic output."
+  },
+  "fresh_pip_environment": {
+    "environment": "python -m venv + pip install -r model/requirements.txt: Python 3.13.5, numpy 2.1.3 (OpenBLAS 0.3.27), scipy 1.15.3, pandas 2.2.3",
+    "rounds": {
+      "P3": {
+        "outputs_in_manifest": 11,
+        "outputs_with_different_bytes": [
+          "validation_grid_search.csv",
+          "validation_results.csv",
+          "validation_slice_results.csv",
+          "validation_grid_search_B_postfreeze.csv",
+          "bootstrap_results.json",
+          "per_question_metrics.csv.gz",
+          "validation_top10.csv.gz",
+          "validation_score_components.csv.gz"
+        ],
+        "frozen_config_identical": true,
+        "max_abs_metric_diff": 0.0010980000000000434,
+        "max_abs_NDCG_diff": 0.00034899999999999515,
+        "models_with_any_metric_diff": [
+          "Content_Raw",
+          "Content_Processed",
+          "X_Content_ProcessedTuned"
+        ]
+      },
+      "P3_L2": {
+        "outputs_in_manifest": 9,
+        "outputs_with_different_bytes": [
+          "representation_comparison.csv",
+          "slice_results.csv",
+          "bootstrap_results.json",
+          "per_question_metrics.csv.gz",
+          "validation_top10.csv.gz"
+        ],
+        "frozen_config_identical": true,
+        "max_abs_metric_diff": 0.0010980000000000434,
+        "max_abs_NDCG_diff": 0.00034899999999999515,
+        "models_with_any_metric_diff": [
+          "Content_Raw",
+          "Content_Processed"
+        ]
+      },
+      "P3_L2B": {
+        "outputs_in_manifest": 14,
+        "outputs_with_different_bytes": [
+          "tuning_validation_A.csv",
+          "model_comparison.csv",
+          "slice_results.csv",
+          "bootstrap_results.json",
+          "tradeoff_B_postfreeze.csv",
+          "exposure_vs_accuracy_B.csv",
+          "case_studies.json",
+          "per_question_metrics.csv.gz",
+          "validation_top10.csv.gz"
+        ],
+        "frozen_config_identical": true,
+        "max_abs_metric_diff": 0.0010980000000000434,
+        "max_abs_NDCG_diff": 0.00034899999999999515,
+        "models_with_any_metric_diff": [
+          "Content_Raw",
+          "Content_Processed"
+        ]
+      },
+      "P3_L2C": {
+        "outputs_in_manifest": 12,
+        "outputs_with_different_bytes": [
+          "tuning_lightfm_A.csv",
+          "model_comparison.csv",
+          "slice_results.csv",
+          "bootstrap_results.json",
+          "overall_tail_vs_itemcf_B.csv",
+          "per_question_metrics.csv.gz",
+          "validation_top10.csv.gz"
+        ],
+        "frozen_config_identical": true,
+        "max_abs_metric_diff": 0.0010980000000000434,
+        "max_abs_NDCG_diff": 0.00034899999999999515,
+        "models_with_any_metric_diff": [
+          "Content_Raw",
+          "Content_Processed"
+        ]
+      },
+      "P3_L2D": {
+        "outputs_in_manifest": 9,
+        "outputs_with_different_bytes": [
+          "model_comparison.csv",
+          "slice_results.csv",
+          "bootstrap_results.json",
+          "per_question_metrics.csv.gz",
+          "validation_top10.csv.gz"
+        ],
+        "frozen_config_identical": true,
+        "max_abs_metric_diff": 0.0010980000000000434,
+        "max_abs_NDCG_diff": 0.00034899999999999515,
+        "models_with_any_metric_diff": [
+          "Content_Raw",
+          "Content_Processed"
+        ]
+      }
+    },
+    "summary": "All five frozen configs are identical, so no model selection changes. Only the pure content models differ (Content_Raw, Content_Processed, and Gate 1's X_Content_ProcessedTuned): max absolute NDCG@10 difference 0.00035, max difference in any reported metric 0.0011 (Coverage@10, one wine out of 911). Files that contain those models' per-question ranks, top-10 lists or bootstrap comparisons therefore differ in bytes. See environment_sensitivity.csv."
+  }
+}

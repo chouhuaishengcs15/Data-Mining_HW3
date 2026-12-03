@@ -149,7 +149,11 @@ Validation 欄位為 **Validation B**（n = 2,267）的 HR@10／NDCG@10／tail �
 
 ## 3. Quick Start
 
-以下指令都從 **repository 根目錄**執行，並已在乾淨的 checkout 與全新的虛擬環境中實際跑過（Python 3.13.5，Linux）。
+以下指令都從 **repository 根目錄**執行，並已在乾淨的 checkout 與全新的虛擬環境中實際跑過（Python 3.13.5，Linux／WSL2）。
+
+> **數值環境提醒**：已提交的結果是用 Anaconda 的 numpy（MKL）產生的。用下面的 `pip` 環境（numpy 底層是 OpenBLAS）時，
+> 9 個候選模型的排名與已提交結果**逐題完全相同**；只有純內容模型不同：`Content_Raw` 有 424／4,535 題的正解名次不同
+> （Validation B 的 NDCG@10 0.0380 → 0.0383），`Content_Processed` 有 8 題不同（0.04665 → 0.04664）。原因與量測見 7 的「已知限制」。
 
 ### 3.1 安裝
 
@@ -237,7 +241,11 @@ python model/run_l2d.py --stage all            # L2-D：Feature-enhanced EASE
 python model/finalize.py --run-tests           # 整合表、圖、排名輸出檢查、稽核
 ```
 
-每個腳本先在 Validation A 選設定並寫出凍結的 `candidate_config.json`，再評估 Validation B。重跑會覆寫 `results/` 下對應的檔案（指標檔內容相同；含計時的檔案會變）。
+每個腳本先在 Validation A 選設定並寫出凍結的 `candidate_config.json`，再評估 Validation B。
+
+**重現性檢查**（[`results/P3_Final/reproducibility_check.json`](../results/P3_Final/reproducibility_check.json)）：搬移到 `model/` 之後，五輪實驗在乾淨的 worktree 中從頭重跑了兩次。
+用原環境（Anaconda，MKL）時，凍結設定與全部指標完全重現，manifest 列出的 55 個結果檔有 54 個逐位元相同
+（唯一不同的 `results/P3_L2C/tuning_lightfm_A.csv` 含訓練秒數欄位）。用 3.1 的 pip 環境時，五個凍結設定仍完全相同，只有純內容模型的數字不同（NDCG@10 最多差 0.00035）。重跑會覆寫 `results/` 下對應的檔案（指標檔內容相同；含計時的檔案會變）。
 
 ---
 
@@ -454,6 +462,7 @@ candidates = recommend.candidate_ids(question)            # catalog − exclude�
 
 - 共用評估程式（尚未提供）。提供後 P3 會用它重算全部驗證數字。
 - 同分規則、排名檔欄位（是否需要分數、是否只要 Top-K）、檔名規則。
+- **近似同分的處理**：是否在同分規則前先把分數量化（見已知限制），讓純內容模型的排名不隨執行環境改變。
 - MRR 是否改為 MRR@10；NDCG 與 head／tail 的定義是否一致。
 - 正式測試要報告哪些比較、是否做多重比較校正；要送評估的模型清單。
 
@@ -463,6 +472,13 @@ candidates = recommend.candidate_ids(question)            # catalog − exclude�
 - Tail 的結論建立在很少的命中數上。
 - P2 重現：105 格中 6 格（content: raw）差 0.0001–0.0002，P2 原腳本重跑也有同樣差異；推測是 float32 近似同分在不同平台的捨入不同，未進一步驗證。
 - P2 特徵 npz 的位元組不可重現（陣列內容相同）。兩者都屬於 P2 的檔案，P3 沒有修改。
+- **純內容模型的排名會隨數值函式庫改變**（本次稽核新發現，也解釋了上一點的 P2 重現差異）。raw one-hot 特徵讓許多候選的分數在數學上相等，
+  實際計算時只差最後幾個位元；它們之間的先後就由浮點捨入決定，而不是由「WineID 遞增」的同分規則決定。
+  同一台機器、同一份程式、同一版 numpy，只是 BLAS 不同（MKL 對 OpenBLAS）：`Content_Raw` 424 題名次不同（最多差 35 名，5 題進出 Top-10），
+  `Content_Processed` 8 題；Item-CF、EASE、Fixed hybrid、Feature-enhanced EASE、MostPop 完全相同。
+  量測：`python model/check_environment_sensitivity.py`，紀錄在 [`environment_sensitivity.csv`](../results/P3_Final/environment_sensitivity.csv)。
+  **沒有修正**：修正方式是在套用同分規則前把分數量化（例如四捨五入到 1e-9），但那會改變排名規則與已凍結的結果，應由 P4 在共用評估程式中統一決定。
+  影響範圍：raw vs processed 的內容模型比較（+0.0087）在兩種環境下方向與量級相同（pip 環境約 +0.0083）。
 - 環境是 pandas 2.2.3；P2 的 `EDA/requirements.txt` 指定 pandas 3.1.1，P3 沒有在該版本下測試。
 - Feature-enhanced EASE 的尺度規則只對齊對角線，同一個 ρ 對 raw 與 processed 的實際強度不同。
 

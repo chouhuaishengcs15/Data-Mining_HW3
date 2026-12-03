@@ -1,10 +1,10 @@
 {
   "branch": "p3-final",
-  "head": "1bd0659",
+  "head": "3f82cef",
   "local_branches": [
     "main 6018206 origin/main",
     "p3-adaptive-hybrid a64a0cf ",
-    "p3-final 1bd0659 ",
+    "p3-final 3f82cef ",
     "p3-hybrid-baseline dbce92d origin/p3-hybrid-baseline",
     "p3-learnable-hybrid af63f6d ",
     "p3-multi-representation 431d361 origin/p3-multi-representation"
@@ -62,12 +62,12 @@
     "explanation": "P1 / P2 files show as modified because the working tree has CRLF and the index LF; content is identical."
   },
   "files_changed_relative_to_main": {
-    "count": 174,
+    "count": 178,
     "outside_model_and_results_P3": []
   },
   "unit_tests": {
-    "returncode": 1,
-    "summary": "3 failed, 141 passed in 90.43s (0:01:30)"
+    "returncode": 0,
+    "summary": "145 passed in 99.26s (0:01:39)"
   },
   "reproducibility": "Each round was run twice when it was produced and gave identical metric files; this audit re-checks that every saved output still matches the hash in its manifest and that every frozen config matches its recorded SHA256."
 }
