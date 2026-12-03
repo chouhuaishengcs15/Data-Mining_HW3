@@ -1,0 +1,142 @@
+{
+  "note": "Wall time, one machine, one Python process, CPU only. Offline build and tuning are one-off; per-request cost is the latency block (score ~900 candidates and sort them, single-question code path, n=4,535).",
+  "offline_build_seconds": {
+    "item_cf_similarity": 0.09892714199997954,
+    "ease": {
+      "gram_RtR": 0.005066625999916141,
+      "cholesky_solve_per_lambda": {
+        "1": 0.029302067000003262,
+        "10": 0.025431996999941475,
+        "30": 0.027195390000088082,
+        "100": 0.029135515000007217,
+        "300": 0.02877284699991378,
+        "1000": 0.029270868000025985
+      },
+      "matrix": "1,007 x 1,007 float64"
+    },
+    "feature_loading": {
+      "raw": 0.0157161229999474,
+      "processed": 0.011259303000088039,
+      "processed_tuned": 0.0409275899999102
+    },
+    "kg": {
+      "graph_build": {
+        "raw": 0.024673702999962188,
+        "processed": 0.016711507000081838
+      },
+      "ppr_all_1007_seeds": {
+        "raw_0.5": 0.7527541059999976,
+        "raw_0.75": 1.7318945819999954,
+        "raw_0.85": 3.128850333999935,
+        "raw_0.95": 9.757112484000004,
+        "processed_0.5": 0.7453208119999317,
+        "processed_0.75": 1.5398332280000204,
+        "processed_0.85": 2.3182969890000322,
+        "processed_0.95": 4.770666526000014
+      },
+      "iterations": {
+        "raw_0.5": 35,
+        "raw_0.75": 83,
+        "raw_0.85": 146,
+        "raw_0.95": 463,
+        "processed_0.5": 32,
+        "processed_0.75": 70,
+        "processed_0.85": 109,
+        "processed_0.95": 221
+      }
+    },
+    "text": {
+      "encoder": "intfloat/e5-small-v2",
+      "revision": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+      "parameters": 33360000,
+      "device": "cpu",
+      "model_load": 0.8492809300000204,
+      "encode_1007_cards": {
+        "raw": 13.63180862500002,
+        "processed": 19.406877580000014
+      },
+      "tokens_total": {
+        "raw": 62958,
+        "processed": 85933
+      },
+      "tokens_mean": {
+        "raw": 62.52035749751738,
+        "processed": 85.3356504468719
+      },
+      "embedding_dim": 384,
+      "model_download_mb": 129,
+      "environment": {
+        "python": "3.9.19",
+        "torch": "2.8.0+cu128",
+        "transformers": "4.57.1",
+        "numpy": "1.26.4",
+        "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+      },
+      "load_cached_embeddings": {
+        "raw": 0.026489949999927376,
+        "processed": 0.04322825600002034
+      }
+    }
+  },
+  "tuning_validation_A": {
+    "tuning_seconds": 8.8265131039999,
+    "settings": 280
+  },
+  "inference_single_question": {
+    "B0_MostPop": {
+      "latency_ms_mean": 0.025745163616358622,
+      "latency_ms_p50": 0.022939000018595834,
+      "latency_ms_p95": 0.029456300057972843,
+      "latency_ms_max": 1.0162239999544909
+    },
+    "B1_ItemCF": {
+      "latency_ms_mean": 0.05859672348387331,
+      "latency_ms_p50": 0.05048900004567258,
+      "latency_ms_p95": 0.09395470003710217,
+      "latency_ms_max": 1.6428690000793722
+    },
+    "EASE": {
+      "latency_ms_mean": 0.057430427343844,
+      "latency_ms_p50": 0.051253999913569714,
+      "latency_ms_p95": 0.07991609999180582,
+      "latency_ms_max": 1.6446860000769448
+    },
+    "Content_Processed": {
+      "latency_ms_mean": 0.7681390370462224,
+      "latency_ms_p50": 0.7085969999707231,
+      "latency_ms_p95": 1.1373589999379876,
+      "latency_ms_max": 3.5498080000024856
+    },
+    "KGPPR_Processed": {
+      "latency_ms_mean": 0.06197991003249558,
+      "latency_ms_p50": 0.058042000091518275,
+      "latency_ms_p95": 0.08806849998563848,
+      "latency_ms_max": 0.34564899999622867
+    },
+    "Text_Processed": {
+      "latency_ms_mean": 0.2306296725464312,
+      "latency_ms_p50": 0.206998999942698,
+      "latency_ms_p95": 0.32906810000668,
+      "latency_ms_max": 2.07360100000642
+    },
+    "M1_Hybrid_Processed": {
+      "latency_ms_mean": 0.8619015009925961,
+      "latency_ms_p50": 0.8052670000324724,
+      "latency_ms_p95": 1.2784384000610771,
+      "latency_ms_max": 2.7010100000097736
+    }
+  },
+  "inference_note": "The text model does NOT run the encoder per request: wine embeddings are precomputed, a request is a mean of rows and one matrix-vector product, like the feature content model.",
+  "money_usd": 0,
+  "llm_generation_tokens": 0,
+  "gpu": "none (encoder run on CPU)",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "note": "P2 pins pandas==3.1.1 (EDA/requirements.txt); this run used the versions listed here."
+  }
+}

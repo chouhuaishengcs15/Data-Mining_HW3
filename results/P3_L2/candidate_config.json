@@ -1,0 +1,228 @@
+{
+  "name": "P3 L2-A multi-representation benchmark",
+  "iteration": "L2-A (exploratory; Validation B was already used by P2 and by Gate 1)",
+  "selection_split": "Validation A (odd question ids), n=2268",
+  "selection_rule": "maximize NDCG@10 on Validation A; ties -> HR@10 -> MRR -> smallest parameter value",
+  "tie_break": "WineID ascending (PROVISIONAL, pending P4)",
+  "k": 10,
+  "gate1": {
+    "config_sha256": "b543536ebaa25676aa4e9022e4ac92baa1ba977925dee84eb4665ee3456962d4",
+    "strict_common_weights": [
+      2,
+      6,
+      2
+    ],
+    "note": "Gate 1 models are rebuilt from the frozen Gate 1 config, not re-tuned"
+  },
+  "ease": {
+    "interaction": "binary Liked==1 (same R as item-CF)",
+    "solver": "Cholesky (scipy.linalg.cho_solve)",
+    "dtype": "float64",
+    "diagonal": "0",
+    "lambda_grid": [
+      1,
+      10,
+      30,
+      100,
+      300,
+      1000
+    ],
+    "lambda": 300,
+    "A_metrics": {
+      "NDCG@10": 0.10524910266411439,
+      "HR@10": 0.20679012345679013,
+      "MRR": 0.09139601185968237
+    }
+  },
+  "kg_ppr": {
+    "edges": "undirected, weight 1 per distinct triple",
+    "transition": "column-stochastic random walk",
+    "dangling": "mass returns to the seed distribution",
+    "seeds": "uniform over liked wines",
+    "tol_l1": 1e-10,
+    "max_iter": 1000,
+    "dtype": "float64",
+    "damping_grid": [
+      0.5,
+      0.75,
+      0.85,
+      0.95
+    ],
+    "strict_common_damping": 0.5,
+    "strict_common_rule": "one damping for both graphs: highest MEAN of the raw-graph and processed-graph NDCG@10 on Validation A",
+    "separately_tuned_damping": {
+      "raw": 0.75,
+      "processed": 0.5
+    },
+    "raw_graph": "wine-attribute edges from P1 wines.csv columns as they are",
+    "processed_graph": "P2 EDA/processed/kg_triples.tsv, undirected"
+  },
+  "text": {
+    "model": "intfloat/e5-small-v2",
+    "revision": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+    "prefix": "query: ",
+    "max_length": 512,
+    "pooling": "mean over attention mask, last hidden state",
+    "normalization": "L2",
+    "truncation": "longest_first to max_length (tokens, including [CLS]/[SEP])",
+    "fine_tuning": "none (frozen)",
+    "hyperparameters_tuned": "none",
+    "user_profile": "uniform mean of liked-wine embeddings, then L2",
+    "cards": "interaction statistics and the WineID tag removed from both card sets"
+  },
+  "fusion_screening": {
+    "definition": "Gate 1 hybrid with the content branch replaced by the KG-PPR (common damping) or text score; same item-CF and popularity branches, same per-question min-max",
+    "fixed_weights_from_gate1": [
+      2,
+      6,
+      2
+    ],
+    "common_rule": "66-grid on A, alpha >= 0.1, highest MEAN of raw and processed NDCG@10",
+    "kg": {
+      "common_on_A": {
+        "int": [
+          1,
+          7,
+          2
+        ],
+        "alpha": 0.1,
+        "beta": 0.7,
+        "gamma": 0.2,
+        "A_metrics": {
+          "HR@10": 0.1935626102292769,
+          "NDCG@10": 0.10000803969762898,
+          "MRR": 0.08981066606374491
+        }
+      },
+      "separately_tuned": {
+        "raw": {
+          "int": [
+            1,
+            7,
+            2
+          ],
+          "alpha": 0.1,
+          "beta": 0.7,
+          "gamma": 0.2,
+          "A_metrics": {
+            "HR@10": 0.19444444444444445,
+            "NDCG@10": 0.10028852892543247,
+            "MRR": 0.08987149279388931
+          }
+        },
+        "processed": {
+          "int": [
+            1,
+            7,
+            2
+          ],
+          "alpha": 0.1,
+          "beta": 0.7,
+          "gamma": 0.2,
+          "A_metrics": {
+            "HR@10": 0.19268077601410935,
+            "NDCG@10": 0.09972755046982548,
+            "MRR": 0.0897498393336005
+          }
+        }
+      }
+    },
+    "text": {
+      "common_on_A": {
+        "int": [
+          3,
+          5,
+          2
+        ],
+        "alpha": 0.3,
+        "beta": 0.5,
+        "gamma": 0.2,
+        "A_metrics": {
+          "HR@10": 0.19400352733686066,
+          "NDCG@10": 0.10022809906955701,
+          "MRR": 0.08920965884093465
+        }
+      },
+      "separately_tuned": {
+        "raw": {
+          "int": [
+            3,
+            5,
+            2
+          ],
+          "alpha": 0.3,
+          "beta": 0.5,
+          "gamma": 0.2,
+          "A_metrics": {
+            "HR@10": 0.1966490299823633,
+            "NDCG@10": 0.10119238029120554,
+            "MRR": 0.08953208030211221
+          }
+        },
+        "processed": {
+          "int": [
+            2,
+            5,
+            3
+          ],
+          "alpha": 0.2,
+          "beta": 0.5,
+          "gamma": 0.3,
+          "A_metrics": {
+            "HR@10": 0.19268077601410935,
+            "NDCG@10": 0.09971150299647673,
+            "MRR": 0.08936438318495163
+          }
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "n_boot": 2000,
+    "seed": 0
+  },
+  "inputs": {
+    "data/dataset/history.csv": {
+      "sha256_lf": "0863c1eaafe4d507ffb1f920e11ffc43b220c009bd98b738b8517eb20977f941"
+    },
+    "data/dataset/catalog.csv": {
+      "sha256_lf": "ffbc249b098790ac46fca99069ecfac704705f3301e870c29e2f31e5f88c1960"
+    },
+    "data/dataset/wines.csv": {
+      "sha256_lf": "1717551e3fe44664f6587d9f891b9391692eb0531d425c10b22f9179b2508e44"
+    },
+    "data/dataset/val_questions.jsonl": {
+      "sha256_lf": "d823d307db0086ee9cf793f011bd9a91b71fed678e7ecdcfc484529ea38b57d9"
+    },
+    "data/dataset/val_answers.jsonl": {
+      "sha256_lf": "d5595b1a530d2effbc3912162e3d8bc80a3cc40efa3362a088fb407eeadbf94d"
+    },
+    "EDA/processed/item_features_raw.npz": {
+      "sha256_bytes": "b9f46051e876de794378df517aea38caf5d968045b174a509bfb2b540edad838"
+    },
+    "EDA/processed/item_features_processed.npz": {
+      "sha256_bytes": "779910fbee4ae8837240edf84e1f91b3dde4cdf7d3c3fb3efed426fb7bfe6332"
+    },
+    "EDA/processed/kg_triples.tsv": {
+      "sha256_lf": "c5554912b96d7730e3af64408eeaf43e97bcb6b0c55523a5f47b5ad46f14551a"
+    },
+    "EDA/processed/wines_normalized.csv": {
+      "sha256_lf": "2462226f0846a03aedf188e1c8e4998d3514a944c4787e41390d172a0d97fa30"
+    },
+    "results/P3_L2/text/cards_raw.jsonl": {
+      "sha256": "663c1137c2b6667a35b730af9277e400ef85ec25f890a8c9641c74ebddaa0fc3"
+    },
+    "results/P3_L2/text/embeddings_raw.npy": {
+      "sha256_bytes": "7c715784a9f088c1cc320349ebd6bfa0223459fb1c85dca44f847ef42e38850f"
+    },
+    "results/P3_L2/text/cards_processed.jsonl": {
+      "sha256": "0aeba77f848bb20e70a792338cb56b35bd88e77d26e9abda79711a486cb7ef3b"
+    },
+    "results/P3_L2/text/embeddings_processed.npy": {
+      "sha256_bytes": "a9214c191a6bef74f45bc23e4bf86b4e1ee1858ffc798fe7c20910165954ad84"
+    },
+    "results/P3/candidate_config.json (Gate 1, frozen)": {
+      "sha256_bytes": "b543536ebaa25676aa4e9022e4ac92baa1ba977925dee84eb4665ee3456962d4"
+    }
+  }
+}

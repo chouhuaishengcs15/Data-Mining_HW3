@@ -3,6 +3,8 @@
 狀態：**Gate 1 待驗收**。只用歷史資料（2012–2019）與驗證集（2020）；沒有讀取測試答案，沒有做正式測試。
 Validation B 已被 P2 用過，**不是獨立測試集**。
 
+後續：L2-A Multi-representation Benchmark（EASE、KG-PPR、Text embedding）見 [`README_L2.md`](README_L2.md)，結果在 `results/P3_L2/`。
+
 ## 方法
 
 ```

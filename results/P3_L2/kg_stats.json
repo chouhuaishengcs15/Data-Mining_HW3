@@ -1,0 +1,193 @@
+{
+  "raw": {
+    "nodes": 2483,
+    "undirected_edges": 11825,
+    "triples": 11825,
+    "relations": {
+      "pairs_with": 4199,
+      "made_from": 1584,
+      "has_elaborate": 1007,
+      "has_type": 1007,
+      "has_abv": 1007,
+      "from_country": 1007,
+      "from_region": 1007,
+      "made_by": 1007
+    },
+    "nodes_by_kind": {
+      "wine": 1007,
+      "winery": 792,
+      "region": 324,
+      "grape": 188,
+      "abv": 76,
+      "food": 46,
+      "country": 31,
+      "elaborate": 13,
+      "type": 6
+    },
+    "dangling_nodes": 0,
+    "connected_components": 1,
+    "degree_all": {
+      "min": 1,
+      "p50": 4.0,
+      "mean": 9.524768425291985,
+      "p90": 13.0,
+      "max": 719
+    },
+    "degree_wine": {
+      "min": 8,
+      "p50": 11.0,
+      "mean": 11.742800397219463,
+      "p90": 14.0,
+      "max": 22
+    },
+    "degree_attribute": {
+      "min": 1,
+      "p50": 1.0,
+      "mean": 8.011517615176151,
+      "p90": 7.0,
+      "max": 719
+    },
+    "degree_by_kind_mean": {
+      "abv": 13.25,
+      "country": 32.484,
+      "elaborate": 77.462,
+      "food": 91.283,
+      "grape": 8.426,
+      "region": 3.108,
+      "type": 167.833,
+      "wine": 11.743,
+      "winery": 1.271
+    },
+    "ppr": {
+      "0.5": {
+        "iterations": 35,
+        "last_l1_change": 5.820843528475207e-11,
+        "column_sum_min": 0.9999999999999946,
+        "column_sum_max": 1.0000000000000056
+      },
+      "0.75": {
+        "iterations": 83,
+        "last_l1_change": 8.533503903219276e-11,
+        "column_sum_min": 0.9999999999999944,
+        "column_sum_max": 1.000000000000005
+      },
+      "0.85": {
+        "iterations": 146,
+        "last_l1_change": 9.912831232436177e-11,
+        "column_sum_min": 0.999999999999995,
+        "column_sum_max": 1.0000000000000047
+      },
+      "0.95": {
+        "iterations": 463,
+        "last_l1_change": 9.706573697546993e-11,
+        "column_sum_min": 0.9999999999999949,
+        "column_sum_max": 1.0000000000000056
+      }
+    },
+    "ppr_seconds": {
+      "0.5": 0.7527541059999976,
+      "0.75": 1.7318945819999954,
+      "0.85": 3.128850333999935,
+      "0.95": 9.757112484000004
+    }
+  },
+  "processed": {
+    "nodes": 2410,
+    "undirected_edges": 12053,
+    "triples": 12053,
+    "relations": {
+      "pairs_with": 4189,
+      "made_from": 1584,
+      "has_type": 1007,
+      "has_style": 1007,
+      "abv_level": 1007,
+      "made_by": 1007,
+      "from_region": 1007,
+      "located_in": 792,
+      "in_country": 324,
+      "blend_family": 92,
+      "in_food_group": 37
+    },
+    "nodes_by_kind": {
+      "wine": 1007,
+      "winery": 792,
+      "region": 324,
+      "grape": 188,
+      "food": 37,
+      "country": 31,
+      "blend": 10,
+      "foodgroup": 8,
+      "type": 6,
+      "abv": 5,
+      "style": 2
+    },
+    "dangling_nodes": 0,
+    "connected_components": 1,
+    "degree_all": {
+      "min": 1,
+      "p50": 6.0,
+      "mean": 10.002489626556017,
+      "p90": 13.0,
+      "max": 727
+    },
+    "degree_wine": {
+      "min": 7,
+      "p50": 10.0,
+      "mean": 10.824230387288978,
+      "p90": 13.0,
+      "max": 21
+    },
+    "degree_attribute": {
+      "min": 1,
+      "p50": 2.0,
+      "mean": 9.412687099073414,
+      "p90": 9.0,
+      "max": 727
+    },
+    "degree_by_kind_mean": {
+      "abv": 201.4,
+      "blend": 9.2,
+      "country": 10.452,
+      "food": 114.216,
+      "foodgroup": 4.625,
+      "grape": 8.426,
+      "region": 6.552,
+      "style": 503.5,
+      "type": 167.833,
+      "wine": 10.824,
+      "winery": 2.271
+    },
+    "ppr": {
+      "0.5": {
+        "iterations": 32,
+        "last_l1_change": 8.790144529449016e-11,
+        "column_sum_min": 0.9999999999999951,
+        "column_sum_max": 1.000000000000006
+      },
+      "0.75": {
+        "iterations": 70,
+        "last_l1_change": 7.777562833344767e-11,
+        "column_sum_min": 0.9999999999999949,
+        "column_sum_max": 1.000000000000004
+      },
+      "0.85": {
+        "iterations": 109,
+        "last_l1_change": 9.507469219016847e-11,
+        "column_sum_min": 0.9999999999999953,
+        "column_sum_max": 1.000000000000005
+      },
+      "0.95": {
+        "iterations": 221,
+        "last_l1_change": 9.475411603211475e-11,
+        "column_sum_min": 0.9999999999999947,
+        "column_sum_max": 1.0000000000000047
+      }
+    },
+    "ppr_seconds": {
+      "0.5": 0.7453208119999317,
+      "0.75": 1.5398332280000204,
+      "0.85": 2.3182969890000322,
+      "0.95": 4.770666526000014
+    }
+  }
+}

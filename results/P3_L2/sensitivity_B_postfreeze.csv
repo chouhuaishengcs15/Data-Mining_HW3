@@ -1,0 +1,15 @@
+split,family,variant,parameter,value,selected,HR@10,NDCG@10,MRR,NDCG@10_tail,processed_minus_raw_NDCG@10,ci95_low,ci95_high
+"B (post-freeze, not used for selection)",EASE,,lambda,1.000000,False,0.188796,0.098085,0.084444,0.003417,,,
+"B (post-freeze, not used for selection)",EASE,,lambda,10.000000,False,0.195412,0.102693,0.089281,0.001754,,,
+"B (post-freeze, not used for selection)",EASE,,lambda,30.000000,False,0.204676,0.104636,0.089722,0.000673,,,
+"B (post-freeze, not used for selection)",EASE,,lambda,100.000000,False,0.207322,0.106372,0.092478,0.001103,,,
+"B (post-freeze, not used for selection)",EASE,,lambda,300.000000,True,0.215704,0.107812,0.092297,0.000619,,,
+"B (post-freeze, not used for selection)",EASE,,lambda,1000.000000,False,0.208205,0.105021,0.091809,0.000000,,,
+"B (post-freeze, not used for selection)",KG-PPR,raw,damping,0.500000,True,0.074107,0.036269,0.034811,0.020644,-0.000752,-0.002772,0.001294
+"B (post-freeze, not used for selection)",KG-PPR,processed,damping,0.500000,True,0.072342,0.035516,0.033515,0.019753,-0.000752,-0.002772,0.001294
+"B (post-freeze, not used for selection)",KG-PPR,raw,damping,0.750000,False,0.072783,0.035222,0.033806,0.020705,-0.000271,-0.002347,0.001761
+"B (post-freeze, not used for selection)",KG-PPR,processed,damping,0.750000,False,0.072342,0.034951,0.032684,0.020854,-0.000271,-0.002347,0.001761
+"B (post-freeze, not used for selection)",KG-PPR,raw,damping,0.850000,False,0.073225,0.034638,0.032551,0.020796,-0.000674,-0.002876,0.001510
+"B (post-freeze, not used for selection)",KG-PPR,processed,damping,0.850000,False,0.071460,0.033963,0.031529,0.020991,-0.000674,-0.002876,0.001510
+"B (post-freeze, not used for selection)",KG-PPR,raw,damping,0.950000,False,0.060873,0.029848,0.028742,0.020515,-0.001787,-0.003882,0.000254
+"B (post-freeze, not used for selection)",KG-PPR,processed,damping,0.950000,False,0.056462,0.028060,0.027313,0.020520,-0.001787,-0.003882,0.000254

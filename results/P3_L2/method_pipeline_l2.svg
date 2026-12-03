@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1250 640" width="1250" height="640" font-family="Helvetica, Arial, sans-serif">
+<rect width="1250" height="640" fill="#ffffff"/>
+<text x="24" y="30" font-size="17" font-weight="600" fill="#1f2933">P3 L2-A: three data representations, one evaluation protocol (validation phase)</text>
+<text x="24" y="74" font-size="12" font-weight="600" fill="#52606d">INPUT (before 2020 only)</text>
+<text x="262" y="74" font-size="12" font-weight="600" fill="#52606d">RAW variant</text>
+<text x="520" y="74" font-size="12" font-weight="600" fill="#52606d">PROCESSED variant</text>
+<text x="778" y="74" font-size="12" font-weight="600" fill="#52606d">OFFLINE structure</text>
+<text x="1016" y="74" font-size="12" font-weight="600" fill="#52606d">PER QUESTION score</text>
+<rect x="24" y="96" width="210" height="74" rx="8" fill="#eef2f7" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="129.0" y="118" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">A  Feature</text>
+<text x="129.0" y="138" text-anchor="middle" font-size="12" fill="#52606d">P1 wines.csv attributes</text>
+<text x="129.0" y="155" text-anchor="middle" font-size="12" fill="#52606d">(1,007 wines)</text>
+<rect x="262" y="96" width="230" height="74" rx="8" fill="#e6f0fa" stroke="#4a7fb5" stroke-width="1.5"/>
+<text x="377.0" y="118" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">One-hot of raw columns</text>
+<text x="377.0" y="138" text-anchor="middle" font-size="12" fill="#52606d">1,007 x 1,476</text>
+<rect x="520" y="96" width="230" height="74" rx="8" fill="#e6f0fa" stroke="#4a7fb5" stroke-width="1.5"/>
+<text x="635.0" y="118" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">P2 item features</text>
+<text x="635.0" y="138" text-anchor="middle" font-size="12" fill="#52606d">normalized + hierarchy + IDF</text>
+<text x="635.0" y="155" text-anchor="middle" font-size="12" fill="#52606d">1,007 x 1,403</text>
+<rect x="778" y="96" width="210" height="74" rx="8" fill="#e8f3ec" stroke="#4f9a6a" stroke-width="1.5"/>
+<text x="883.0" y="118" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Item vectors X</text>
+<text x="883.0" y="138" text-anchor="middle" font-size="12" fill="#52606d">rows L2-normalized</text>
+<rect x="1016" y="96" width="210" height="74" rx="8" fill="#fdf3e1" stroke="#c98a1b" stroke-width="1.5"/>
+<text x="1121.0" y="118" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Content cosine</text>
+<text x="1121.0" y="138" text-anchor="middle" font-size="12" fill="#52606d">profile = L2(mean x over H)</text>
+<text x="1121.0" y="155" text-anchor="middle" font-size="12" fill="#52606d">profile . x_candidate</text>
+<line x1="234" y1="133.0" x2="251.0" y2="133.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="260,133.0 251.0,129.0 251.0,137.0" fill="#7b8794"/>
+<line x1="750" y1="133.0" x2="767.0" y2="133.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="776,133.0 767.0,129.0 767.0,137.0" fill="#7b8794"/>
+<line x1="492" y1="133.0" x2="509.0" y2="133.0" stroke="#7b8794" stroke-width="1.5" stroke-dasharray="5 4"/><polygon points="518,133.0 509.0,129.0 509.0,137.0" fill="#7b8794"/>
+<line x1="988" y1="133.0" x2="1005.0" y2="133.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="1014,133.0 1005.0,129.0 1005.0,137.0" fill="#7b8794"/>
+<rect x="24" y="206" width="210" height="74" rx="8" fill="#eef2f7" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="129.0" y="228" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">B  Knowledge graph</text>
+<text x="129.0" y="248" text-anchor="middle" font-size="12" fill="#52606d">same attributes</text>
+<text x="129.0" y="265" text-anchor="middle" font-size="12" fill="#52606d">as wine - attribute edges</text>
+<rect x="262" y="206" width="230" height="74" rx="8" fill="#e6f0fa" stroke="#4a7fb5" stroke-width="1.5"/>
+<text x="377.0" y="228" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Raw graph</text>
+<text x="377.0" y="248" text-anchor="middle" font-size="12" fill="#52606d">2,483 nodes, 11,825 edges</text>
+<text x="377.0" y="265" text-anchor="middle" font-size="12" fill="#52606d">raw values, exact ABV</text>
+<rect x="520" y="206" width="230" height="74" rx="8" fill="#e6f0fa" stroke="#4a7fb5" stroke-width="1.5"/>
+<text x="635.0" y="228" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">P2 kg_triples.tsv</text>
+<text x="635.0" y="248" text-anchor="middle" font-size="12" fill="#52606d">2,410 nodes, 12,053 edges</text>
+<text x="635.0" y="265" text-anchor="middle" font-size="12" fill="#52606d">food group, region &#8594; country</text>
+<rect x="778" y="206" width="210" height="74" rx="8" fill="#e8f3ec" stroke="#4f9a6a" stroke-width="1.5"/>
+<text x="883.0" y="228" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Personalized PageRank</text>
+<text x="883.0" y="248" text-anchor="middle" font-size="12" fill="#52606d">random walk, damping 0.5</text>
+<text x="883.0" y="265" text-anchor="middle" font-size="12" fill="#52606d">one vector per seed wine</text>
+<rect x="1016" y="206" width="210" height="74" rx="8" fill="#fdf3e1" stroke="#c98a1b" stroke-width="1.5"/>
+<text x="1121.0" y="228" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">KG-PPR</text>
+<text x="1121.0" y="248" text-anchor="middle" font-size="12" fill="#52606d">mean PPR mass from the</text>
+<text x="1121.0" y="265" text-anchor="middle" font-size="12" fill="#52606d">liked wines to the candidate</text>
+<line x1="234" y1="243.0" x2="251.0" y2="243.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="260,243.0 251.0,239.0 251.0,247.0" fill="#7b8794"/>
+<line x1="750" y1="243.0" x2="767.0" y2="243.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="776,243.0 767.0,239.0 767.0,247.0" fill="#7b8794"/>
+<line x1="492" y1="243.0" x2="509.0" y2="243.0" stroke="#7b8794" stroke-width="1.5" stroke-dasharray="5 4"/><polygon points="518,243.0 509.0,239.0 509.0,247.0" fill="#7b8794"/>
+<line x1="988" y1="243.0" x2="1005.0" y2="243.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="1014,243.0 1005.0,239.0 1005.0,247.0" fill="#7b8794"/>
+<rect x="24" y="316" width="210" height="74" rx="8" fill="#eef2f7" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="129.0" y="338" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">C  Text card</text>
+<text x="129.0" y="358" text-anchor="middle" font-size="12" fill="#52606d">same attributes</text>
+<text x="129.0" y="375" text-anchor="middle" font-size="12" fill="#52606d">as a 6-line text card</text>
+<rect x="262" y="316" width="230" height="74" rx="8" fill="#e6f0fa" stroke="#4a7fb5" stroke-width="1.5"/>
+<text x="377.0" y="338" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Raw card</text>
+<text x="377.0" y="358" text-anchor="middle" font-size="12" fill="#52606d">raw strings</text>
+<text x="377.0" y="375" text-anchor="middle" font-size="12" fill="#52606d">mean 63 tokens</text>
+<rect x="520" y="316" width="230" height="74" rx="8" fill="#e6f0fa" stroke="#4a7fb5" stroke-width="1.5"/>
+<text x="635.0" y="338" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">P2 card (processed)</text>
+<text x="635.0" y="358" text-anchor="middle" font-size="12" fill="#52606d">ABV level, food groups</text>
+<text x="635.0" y="375" text-anchor="middle" font-size="12" fill="#52606d">mean 85 tokens</text>
+<rect x="778" y="316" width="210" height="74" rx="8" fill="#e8f3ec" stroke="#4f9a6a" stroke-width="1.5"/>
+<text x="883.0" y="338" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Frozen e5-small-v2</text>
+<text x="883.0" y="358" text-anchor="middle" font-size="12" fill="#52606d">mean pooling + L2, 384-d</text>
+<text x="883.0" y="375" text-anchor="middle" font-size="12" fill="#52606d">no fine-tuning, no LLM generation</text>
+<rect x="1016" y="316" width="210" height="74" rx="8" fill="#fdf3e1" stroke="#c98a1b" stroke-width="1.5"/>
+<text x="1121.0" y="338" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Embedding cosine</text>
+<text x="1121.0" y="358" text-anchor="middle" font-size="12" fill="#52606d">profile = L2(mean e over H)</text>
+<text x="1121.0" y="375" text-anchor="middle" font-size="12" fill="#52606d">profile . e_candidate</text>
+<line x1="234" y1="353.0" x2="251.0" y2="353.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="260,353.0 251.0,349.0 251.0,357.0" fill="#7b8794"/>
+<line x1="750" y1="353.0" x2="767.0" y2="353.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="776,353.0 767.0,349.0 767.0,357.0" fill="#7b8794"/>
+<line x1="492" y1="353.0" x2="509.0" y2="353.0" stroke="#7b8794" stroke-width="1.5" stroke-dasharray="5 4"/><polygon points="518,353.0 509.0,349.0 509.0,357.0" fill="#7b8794"/>
+<line x1="988" y1="353.0" x2="1005.0" y2="353.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="1014,353.0 1005.0,349.0 1005.0,357.0" fill="#7b8794"/>
+<rect x="24" y="426" width="210" height="74" rx="8" fill="#eef2f7" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="129.0" y="448" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Interactions</text>
+<text x="129.0" y="468" text-anchor="middle" font-size="12" fill="#52606d">P1 history.csv</text>
+<text x="129.0" y="485" text-anchor="middle" font-size="12" fill="#52606d">binary R: 10,024 x 1,007</text>
+<rect x="778" y="426" width="210" height="74" rx="8" fill="#e8f3ec" stroke="#4f9a6a" stroke-width="1.5"/>
+<text x="883.0" y="448" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Item-CF cosine S / EASE B</text>
+<text x="883.0" y="468" text-anchor="middle" font-size="12" fill="#52606d">EASE: B from (R&#7488;R + 300 I)&#8315;&#185;</text>
+<text x="883.0" y="485" text-anchor="middle" font-size="12" fill="#52606d">closed form, no iterations</text>
+<rect x="1016" y="426" width="210" height="74" rx="8" fill="#fdf3e1" stroke="#c98a1b" stroke-width="1.5"/>
+<text x="1121.0" y="448" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Item-CF / EASE</text>
+<text x="1121.0" y="468" text-anchor="middle" font-size="12" fill="#52606d">mean S[j, i]  /  sum B[j, i]</text>
+<text x="1121.0" y="485" text-anchor="middle" font-size="12" fill="#52606d">over the liked wines j</text>
+<line x1="234" y1="463.0" x2="767.0" y2="463.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="776,463.0 767.0,459.0 767.0,467.0" fill="#7b8794"/>
+<line x1="988" y1="463.0" x2="1005.0" y2="463.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="1014,463.0 1005.0,459.0 1005.0,467.0" fill="#7b8794"/>
+<rect x="520" y="536" width="706" height="74" rx="8" fill="#f7f7f7" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="873.0" y="558" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Common to every model</text>
+<text x="873.0" y="578" text-anchor="middle" font-size="12" fill="#52606d">same history H, same candidates (catalog minus rated wines), score descending / WineID ascending*</text>
+<text x="873.0" y="595" text-anchor="middle" font-size="12" fill="#52606d">hyperparameters chosen on Validation A, frozen, then HR@10 / NDCG@10 / MRR on Validation B</text>
+<text x="24" y="548" font-size="12" font-weight="400" fill="#52606d">Dashed arrow: the raw / processed switch. Within one row the</text>
+<text x="24" y="566" font-size="12" font-weight="400" fill="#52606d">algorithm and its hyperparameters are identical for both variants.</text>
+<text x="24" y="590" font-size="12" font-weight="400" fill="#52606d">Rows A-C use wine metadata only; no row mixes in user interactions.</text>
+<text x="24" y="614" font-size="12" font-weight="400" fill="#52606d">* provisional tie rule until P4 publishes the shared evaluator.</text>
+</svg>

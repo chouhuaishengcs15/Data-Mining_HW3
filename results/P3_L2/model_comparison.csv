@@ -1,0 +1,82 @@
+model,family,representation,variant,group,setting,split,n,HR@10,NDCG@10,MRR,NDCG@10_head,NDCG@10_tail,HR@10_tail,Coverage@10,TailShare@10,offline_build_seconds,latency_ms_mean,latency_ms_p95
+B0_MostPop,Popularity,interactions,,gate1_baseline,log(1+HistoryLikes),A,2268,0.105820,0.049670,0.049565,0.066658,0.000000,0.000000,0.019759,0.000000,0.000000,0.025745,0.029456
+B0_MostPop,Popularity,interactions,,gate1_baseline,log(1+HistoryLikes),B,2267,0.119541,0.055468,0.052338,0.074318,0.000000,0.000000,0.019759,0.000000,0.000000,0.025745,0.029456
+B0_MostPop,Popularity,interactions,,gate1_baseline,log(1+HistoryLikes),all,4535,0.112679,0.052568,0.050951,0.070490,0.000000,0.000000,0.019759,0.000000,0.000000,0.025745,0.029456
+B1_ItemCF,Item-CF,interactions,,gate1_baseline,"item-based CF, mean cosine to liked wines",A,2268,0.192240,0.098148,0.087753,0.127599,0.012035,0.020761,0.646542,0.052734,0.098927,0.058597,0.093955
+B1_ItemCF,Item-CF,interactions,,gate1_baseline,"item-based CF, mean cosine to liked wines",B,2267,0.207764,0.103420,0.089749,0.137369,0.003523,0.010435,0.647640,0.051875,0.098927,0.058597,0.093955
+B1_ItemCF,Item-CF,interactions,,gate1_baseline,"item-based CF, mean cosine to liked wines",all,4535,0.200000,0.100783,0.088751,0.132487,0.007790,0.015611,0.776070,0.052304,0.098927,0.058597,0.093955
+Content_Raw,Feature content,feature,raw,gate1_baseline,"content cosine, raw features",A,2268,0.078924,0.039370,0.037108,0.047659,0.015132,0.036332,0.695939,0.455908,0.015716,0.768139,1.137359
+Content_Raw,Feature content,feature,raw,gate1_baseline,"content cosine, raw features",B,2267,0.072342,0.037982,0.037883,0.046369,0.013300,0.027826,0.693743,0.449581,0.015716,0.768139,1.137359
+Content_Raw,Feature content,feature,raw,gate1_baseline,"content cosine, raw features",all,4535,0.075634,0.038676,0.037495,0.047014,0.014218,0.032090,0.757409,0.452745,0.015716,0.768139,1.137359
+Content_Processed,Feature content,feature,processed,gate1_baseline,"content cosine, processed features (default weights)",A,2268,0.091270,0.048182,0.045288,0.055550,0.026640,0.055363,0.736553,0.473280,0.011259,0.768139,1.137359
+Content_Processed,Feature content,feature,processed,gate1_baseline,"content cosine, processed features (default weights)",B,2267,0.086899,0.046651,0.045269,0.056767,0.016883,0.033043,0.751921,0.464667,0.011259,0.768139,1.137359
+Content_Processed,Feature content,feature,processed,gate1_baseline,"content cosine, processed features (default weights)",all,4535,0.089085,0.047417,0.045278,0.056159,0.021774,0.044232,0.809001,0.468975,0.011259,0.768139,1.137359
+B2_ContentPop_Raw,Feature content + pop,feature,raw,gate1_baseline,"P2 formula, beta=1.0",A,2268,0.143739,0.074706,0.068782,0.100046,0.000616,0.001730,0.178924,0.004101,,,
+B2_ContentPop_Raw,Feature content + pop,feature,raw,gate1_baseline,"P2 formula, beta=1.0",B,2267,0.153948,0.077662,0.069526,0.103657,0.001168,0.003478,0.174533,0.004764,,,
+B2_ContentPop_Raw,Feature content + pop,feature,raw,gate1_baseline,"P2 formula, beta=1.0",all,4535,0.148842,0.076184,0.069154,0.101853,0.000891,0.002602,0.193194,0.004432,,,
+B2_ContentPop_Processed,Feature content + pop,feature,processed,gate1_baseline,"P2 formula, beta=1.5",A,2268,0.156966,0.082450,0.076368,0.110452,0.000577,0.001730,0.165752,0.001587,,,
+B2_ContentPop_Processed,Feature content + pop,feature,processed,gate1_baseline,"P2 formula, beta=1.5",B,2267,0.167181,0.083989,0.075508,0.112531,0.000000,0.000000,0.170143,0.003000,,,
+B2_ContentPop_Processed,Feature content + pop,feature,processed,gate1_baseline,"P2 formula, beta=1.5",all,4535,0.162073,0.083219,0.075938,0.111492,0.000289,0.000867,0.181120,0.002293,,,
+M0_Hybrid_Raw,Fixed hybrid (feature),feature,raw,gate1_strict_controlled,alpha/beta/gamma=0.2/0.6/0.2 (common),A,2268,0.192240,0.100288,0.090164,0.130779,0.011136,0.019031,0.479693,0.023765,,0.861902,1.278438
+M0_Hybrid_Raw,Fixed hybrid (feature),feature,raw,gate1_strict_controlled,alpha/beta/gamma=0.2/0.6/0.2 (common),B,2267,0.203352,0.101789,0.088993,0.135442,0.002762,0.006957,0.424808,0.022364,,0.861902,1.278438
+M0_Hybrid_Raw,Fixed hybrid (feature),feature,raw,gate1_strict_controlled,alpha/beta/gamma=0.2/0.6/0.2 (common),all,4535,0.197795,0.101039,0.089578,0.133112,0.006960,0.013010,0.579583,0.023065,,0.861902,1.278438
+M1_Hybrid_Processed,Fixed hybrid (feature),feature,processed,gate1_strict_controlled,alpha/beta/gamma=0.2/0.6/0.2 (common),A,2268,0.194004,0.100548,0.090044,0.130951,0.011653,0.017301,0.482986,0.028395,,0.861902,1.278438
+M1_Hybrid_Processed,Fixed hybrid (feature),feature,processed,gate1_strict_controlled,alpha/beta/gamma=0.2/0.6/0.2 (common),B,2267,0.205558,0.104184,0.091617,0.138140,0.004264,0.010435,0.456641,0.027349,,0.861902,1.278438
+M1_Hybrid_Processed,Fixed hybrid (feature),feature,processed,gate1_strict_controlled,alpha/beta/gamma=0.2/0.6/0.2 (common),all,4535,0.199779,0.102365,0.090830,0.134548,0.007968,0.013877,0.596048,0.027872,,0.861902,1.278438
+EASE,EASE,interactions,,l2_standalone,lambda=300,A,2268,0.206790,0.105249,0.091396,0.140425,0.002399,0.005190,0.222832,0.003483,0.033839,0.057430,0.079916
+EASE,EASE,interactions,,l2_standalone,lambda=300,B,2267,0.215704,0.107812,0.092297,0.144239,0.000619,0.001739,0.208562,0.003088,0.033839,0.057430,0.079916
+EASE,EASE,interactions,,l2_standalone,lambda=300,all,4535,0.211246,0.106530,0.091846,0.142333,0.001512,0.003469,0.244786,0.003286,0.033839,0.057430,0.079916
+KGPPR_Raw,KG-PPR,kg,raw,l2_strict_controlled,damping=0.5 (common),A,2268,0.076279,0.039315,0.038172,0.041441,0.033098,0.067474,0.882547,0.601675,0.777428,0.061980,0.088068
+KGPPR_Raw,KG-PPR,kg,raw,l2_strict_controlled,damping=0.5 (common),B,2267,0.074107,0.036269,0.034811,0.041578,0.020644,0.045217,0.877058,0.591619,0.777428,0.061980,0.088068
+KGPPR_Raw,KG-PPR,kg,raw,l2_strict_controlled,damping=0.5 (common),all,4535,0.075193,0.037792,0.036492,0.041510,0.026887,0.056375,0.913282,0.596648,0.777428,0.061980,0.088068
+Text_Raw,Text embedding,text,raw,l2_strict_controlled,"e5-small-v2, frozen, no hyperparameter",A,2268,0.079365,0.039663,0.037368,0.050339,0.008447,0.022491,0.610318,0.511243,13.631809,0.230630,0.329068
+Text_Raw,Text embedding,text,raw,l2_strict_controlled,"e5-small-v2, frozen, no hyperparameter",B,2267,0.075871,0.037260,0.035646,0.046575,0.009849,0.022609,0.619100,0.516012,13.631809,0.230630,0.329068
+Text_Raw,Text embedding,text,raw,l2_strict_controlled,"e5-small-v2, frozen, no hyperparameter",all,4535,0.077619,0.038462,0.036507,0.048456,0.009146,0.022550,0.684962,0.513627,13.631809,0.230630,0.329068
+KGPPR_Processed,KG-PPR,kg,processed,l2_strict_controlled,damping=0.5 (common),A,2268,0.070988,0.037149,0.036299,0.040365,0.027745,0.060554,0.852909,0.605335,0.762032,0.061980,0.088068
+KGPPR_Processed,KG-PPR,kg,processed,l2_strict_controlled,damping=0.5 (common),B,2267,0.072342,0.035516,0.033515,0.040873,0.019753,0.040000,0.845225,0.596559,0.762032,0.061980,0.088068
+KGPPR_Processed,KG-PPR,kg,processed,l2_strict_controlled,damping=0.5 (common),all,4535,0.071665,0.036333,0.034907,0.040620,0.023760,0.050304,0.886937,0.600948,0.762032,0.061980,0.088068
+Text_Processed,Text embedding,text,processed,l2_strict_controlled,"e5-small-v2, frozen, no hyperparameter",A,2268,0.079806,0.038455,0.035754,0.049179,0.007097,0.019031,0.615807,0.514594,19.406878,0.230630,0.329068
+Text_Processed,Text embedding,text,processed,l2_strict_controlled,"e5-small-v2, frozen, no hyperparameter",B,2267,0.076753,0.036777,0.034842,0.045572,0.010897,0.027826,0.615807,0.517292,19.406878,0.230630,0.329068
+Text_Processed,Text embedding,text,processed,l2_strict_controlled,"e5-small-v2, frozen, no hyperparameter",all,4535,0.078280,0.037616,0.035298,0.047375,0.008992,0.023417,0.690450,0.515943,19.406878,0.230630,0.329068
+KGPPRsep_Raw,KG-PPR,kg,raw,l2_separately_tuned,damping=0.75,A,2268,0.075838,0.039372,0.038248,0.040872,0.034986,0.069204,0.869374,0.611861,0.777428,0.061980,0.088068
+KGPPRsep_Raw,KG-PPR,kg,raw,l2_separately_tuned,damping=0.75,B,2267,0.072783,0.035222,0.033806,0.040156,0.020705,0.045217,0.866081,0.604014,0.777428,0.061980,0.088068
+KGPPRsep_Raw,KG-PPR,kg,raw,l2_separately_tuned,damping=0.75,all,4535,0.074311,0.037297,0.036027,0.040513,0.027864,0.057242,0.904501,0.607938,0.777428,0.061980,0.088068
+KGPPRsep_Processed,KG-PPR,kg,processed,l2_separately_tuned,damping=0.5,A,2268,0.070988,0.037149,0.036299,0.040365,0.027745,0.060554,0.852909,0.605335,0.762032,0.061980,0.088068
+KGPPRsep_Processed,KG-PPR,kg,processed,l2_separately_tuned,damping=0.5,B,2267,0.072342,0.035516,0.033515,0.040873,0.019753,0.040000,0.845225,0.596559,0.762032,0.061980,0.088068
+KGPPRsep_Processed,KG-PPR,kg,processed,l2_separately_tuned,damping=0.5,all,4535,0.071665,0.036333,0.034907,0.040620,0.023760,0.050304,0.886937,0.600948,0.762032,0.061980,0.088068
+HybKG_Raw,Fixed hybrid (KG in content slot),kg,raw,l2_fusion_fixed_gate1_weights,alpha/beta/gamma=0.2/0.6/0.2,A,2268,0.194885,0.100180,0.089366,0.130496,0.011537,0.017301,0.491767,0.028571,,,
+HybKG_Raw,Fixed hybrid (KG in content slot),kg,raw,l2_fusion_fixed_gate1_weights,alpha/beta/gamma=0.2/0.6/0.2,B,2267,0.204676,0.104174,0.091987,0.138188,0.004083,0.008696,0.463227,0.029202,,,
+HybKG_Raw,Fixed hybrid (KG in content slot),kg,raw,l2_fusion_fixed_gate1_weights,alpha/beta/gamma=0.2/0.6/0.2,all,4535,0.199779,0.102176,0.090676,0.134345,0.007820,0.013010,0.600439,0.028886,,,
+HybKGc_Raw,Fixed hybrid (KG in content slot),kg,raw,l2_fusion_common_weights_A,alpha/beta/gamma=0.1/0.7/0.2,A,2268,0.194444,0.100289,0.089871,0.130706,0.011351,0.017301,0.500549,0.027866,,,
+HybKGc_Raw,Fixed hybrid (KG in content slot),kg,raw,l2_fusion_common_weights_A,alpha/beta/gamma=0.1/0.7/0.2,B,2267,0.205558,0.104362,0.091885,0.138776,0.003095,0.008696,0.482986,0.026952,,,
+HybKGc_Raw,Fixed hybrid (KG in content slot),kg,raw,l2_fusion_common_weights_A,alpha/beta/gamma=0.1/0.7/0.2,all,4535,0.200000,0.102325,0.090878,0.134743,0.007233,0.013010,0.624588,0.027409,,,
+HybKGsep_Raw,Fixed hybrid (KG in content slot),kg,raw,l2_fusion_separately_tuned,alpha/beta/gamma=0.1/0.7/0.2,A,2268,0.194444,0.100289,0.089871,0.130706,0.011351,0.017301,0.500549,0.027866,,,
+HybKGsep_Raw,Fixed hybrid (KG in content slot),kg,raw,l2_fusion_separately_tuned,alpha/beta/gamma=0.1/0.7/0.2,B,2267,0.205558,0.104362,0.091885,0.138776,0.003095,0.008696,0.482986,0.026952,,,
+HybKGsep_Raw,Fixed hybrid (KG in content slot),kg,raw,l2_fusion_separately_tuned,alpha/beta/gamma=0.1/0.7/0.2,all,4535,0.200000,0.102325,0.090878,0.134743,0.007233,0.013010,0.624588,0.027409,,,
+HybKG_Processed,Fixed hybrid (KG in content slot),kg,processed,l2_fusion_fixed_gate1_weights,alpha/beta/gamma=0.2/0.6/0.2,A,2268,0.192240,0.098690,0.088348,0.128516,0.011484,0.017301,0.493963,0.027778,,,
+HybKG_Processed,Fixed hybrid (KG in content slot),kg,processed,l2_fusion_fixed_gate1_weights,alpha/beta/gamma=0.2/0.6/0.2,B,2267,0.202911,0.104002,0.092375,0.137921,0.004190,0.008696,0.462130,0.028408,,,
+HybKG_Processed,Fixed hybrid (KG in content slot),kg,processed,l2_fusion_fixed_gate1_weights,alpha/beta/gamma=0.2/0.6/0.2,all,4535,0.197574,0.101345,0.090361,0.133221,0.007847,0.013010,0.604830,0.028093,,,
+HybKGc_Processed,Fixed hybrid (KG in content slot),kg,processed,l2_fusion_common_weights_A,alpha/beta/gamma=0.1/0.7/0.2,A,2268,0.192681,0.099728,0.089750,0.129954,0.011351,0.017301,0.502744,0.027337,,,
+HybKGc_Processed,Fixed hybrid (KG in content slot),kg,processed,l2_fusion_common_weights_A,alpha/beta/gamma=0.1/0.7/0.2,B,2267,0.202470,0.103381,0.091703,0.137440,0.003160,0.008696,0.480790,0.026555,,,
+HybKGc_Processed,Fixed hybrid (KG in content slot),kg,processed,l2_fusion_common_weights_A,alpha/beta/gamma=0.1/0.7/0.2,all,4535,0.197574,0.101554,0.090726,0.133699,0.007266,0.013010,0.628979,0.026946,,,
+HybKGsep_Processed,Fixed hybrid (KG in content slot),kg,processed,l2_fusion_separately_tuned,alpha/beta/gamma=0.1/0.7/0.2,A,2268,0.192681,0.099728,0.089750,0.129954,0.011351,0.017301,0.502744,0.027337,,,
+HybKGsep_Processed,Fixed hybrid (KG in content slot),kg,processed,l2_fusion_separately_tuned,alpha/beta/gamma=0.1/0.7/0.2,B,2267,0.202470,0.103381,0.091703,0.137440,0.003160,0.008696,0.480790,0.026555,,,
+HybKGsep_Processed,Fixed hybrid (KG in content slot),kg,processed,l2_fusion_separately_tuned,alpha/beta/gamma=0.1/0.7/0.2,all,4535,0.197574,0.101554,0.090726,0.133699,0.007266,0.013010,0.628979,0.026946,,,
+HybText_Raw,Fixed hybrid (Text in content slot),text,raw,l2_fusion_fixed_gate1_weights,alpha/beta/gamma=0.2/0.6/0.2,A,2268,0.195326,0.100160,0.089060,0.130532,0.011356,0.017301,0.470911,0.023104,,,
+HybText_Raw,Fixed hybrid (Text in content slot),text,raw,l2_fusion_fixed_gate1_weights,alpha/beta/gamma=0.2/0.6/0.2,B,2267,0.199824,0.100748,0.089011,0.134042,0.002778,0.006957,0.433589,0.021967,,,
+HybText_Raw,Fixed hybrid (Text in content slot),text,raw,l2_fusion_fixed_gate1_weights,alpha/beta/gamma=0.2/0.6/0.2,all,4535,0.197574,0.100454,0.089035,0.132288,0.007078,0.012142,0.583974,0.022536,,,
+HybTextc_Raw,Fixed hybrid (Text in content slot),text,raw,l2_fusion_common_weights_A,alpha/beta/gamma=0.3/0.5/0.2,A,2268,0.196649,0.101192,0.089532,0.132018,0.011062,0.019031,0.428101,0.020370,,,
+HybTextc_Raw,Fixed hybrid (Text in content slot),text,raw,l2_fusion_common_weights_A,alpha/beta/gamma=0.3/0.5/0.2,B,2267,0.199824,0.100857,0.088657,0.134175,0.002818,0.006957,0.397366,0.019629,,,
+HybTextc_Raw,Fixed hybrid (Text in content slot),text,raw,l2_fusion_common_weights_A,alpha/beta/gamma=0.3/0.5/0.2,all,4535,0.198236,0.101025,0.089094,0.133097,0.006951,0.013010,0.526894,0.020000,,,
+HybTextsep_Raw,Fixed hybrid (Text in content slot),text,raw,l2_fusion_separately_tuned,alpha/beta/gamma=0.3/0.5/0.2,A,2268,0.196649,0.101192,0.089532,0.132018,0.011062,0.019031,0.428101,0.020370,,,
+HybTextsep_Raw,Fixed hybrid (Text in content slot),text,raw,l2_fusion_separately_tuned,alpha/beta/gamma=0.3/0.5/0.2,B,2267,0.199824,0.100857,0.088657,0.134175,0.002818,0.006957,0.397366,0.019629,,,
+HybTextsep_Raw,Fixed hybrid (Text in content slot),text,raw,l2_fusion_separately_tuned,alpha/beta/gamma=0.3/0.5/0.2,all,4535,0.198236,0.101025,0.089094,0.133097,0.006951,0.013010,0.526894,0.020000,,,
+HybText_Processed,Fixed hybrid (Text in content slot),text,processed,l2_fusion_fixed_gate1_weights,alpha/beta/gamma=0.2/0.6/0.2,A,2268,0.192681,0.099321,0.088938,0.129518,0.011031,0.017301,0.475302,0.023016,,,
+HybText_Processed,Fixed hybrid (Text in content slot),text,processed,l2_fusion_fixed_gate1_weights,alpha/beta/gamma=0.2/0.6/0.2,B,2267,0.202029,0.100663,0.088072,0.133928,0.002778,0.006957,0.436883,0.022364,,,
+HybText_Processed,Fixed hybrid (Text in content slot),text,processed,l2_fusion_fixed_gate1_weights,alpha/beta/gamma=0.2/0.6/0.2,all,4535,0.197354,0.099992,0.088505,0.131724,0.006915,0.012142,0.587267,0.022690,,,
+HybTextc_Processed,Fixed hybrid (Text in content slot),text,processed,l2_fusion_common_weights_A,alpha/beta/gamma=0.3/0.5/0.2,A,2268,0.191358,0.099264,0.088887,0.129622,0.010502,0.017301,0.424808,0.019709,,,
+HybTextc_Processed,Fixed hybrid (Text in content slot),text,processed,l2_fusion_common_weights_A,alpha/beta/gamma=0.3/0.5/0.2,B,2267,0.200265,0.099667,0.086942,0.132580,0.002818,0.006957,0.401756,0.019762,,,
+HybTextc_Processed,Fixed hybrid (Text in content slot),text,processed,l2_fusion_common_weights_A,alpha/beta/gamma=0.3/0.5/0.2,all,4535,0.195810,0.099465,0.087915,0.131101,0.006670,0.012142,0.531284,0.019735,,,
+HybTextsep_Processed,Fixed hybrid (Text in content slot),text,processed,l2_fusion_separately_tuned,alpha/beta/gamma=0.2/0.5/0.3,A,2268,0.192681,0.099712,0.089364,0.131407,0.007036,0.013841,0.331504,0.011376,,,
+HybTextsep_Processed,Fixed hybrid (Text in content slot),text,processed,l2_fusion_separately_tuned,alpha/beta/gamma=0.2/0.5/0.3,B,2267,0.198941,0.099867,0.087921,0.132974,0.002444,0.006957,0.311745,0.010454,,,
+HybTextsep_Processed,Fixed hybrid (Text in content slot),text,processed,l2_fusion_separately_tuned,alpha/beta/gamma=0.2/0.5/0.3,all,4535,0.195810,0.099789,0.088643,0.132191,0.004746,0.010408,0.413831,0.010915,,,

@@ -1,0 +1,56 @@
+{
+  "model": "intfloat/e5-small-v2",
+  "revision": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+  "prefix": "query: ",
+  "max_length": 512,
+  "pooling": "mean over attention mask, last hidden state",
+  "normalization": "L2",
+  "truncation": "longest_first to max_length (tokens, including [CLS]/[SEP])",
+  "fine_tuning": "none (frozen)",
+  "device": "cpu",
+  "dtype": "float32",
+  "batch_size": 32,
+  "parameters": 33360000,
+  "model_load_seconds": 0.8492809300000204,
+  "environment": {
+    "python": "3.9.19",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.1",
+    "numpy": "1.26.4",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+  },
+  "variants": {
+    "raw": {
+      "cards_file": "cards_raw.jsonl",
+      "cards_sha256": "663c1137c2b6667a35b730af9277e400ef85ec25f890a8c9641c74ebddaa0fc3",
+      "n_cards": 1007,
+      "embedding_dim": 384,
+      "tokens_min": 42,
+      "tokens_mean": 62.52035749751738,
+      "tokens_p95": 79.0,
+      "tokens_max": 124,
+      "tokens_total": 62958,
+      "cards_truncated": 0,
+      "characters_mean": 197.7100297914598,
+      "encode_seconds": 13.63180862500002,
+      "encode_ms_per_card": 13.537049280039742,
+      "embeddings_sha256": "acbf388b1b57368ab45d01fa7aebf28e0839591cd558ba706cdc5d0012a31d11"
+    },
+    "processed": {
+      "cards_file": "cards_processed.jsonl",
+      "cards_sha256": "0aeba77f848bb20e70a792338cb56b35bd88e77d26e9abda79711a486cb7ef3b",
+      "n_cards": 1007,
+      "embedding_dim": 384,
+      "tokens_min": 59,
+      "tokens_mean": 85.3356504468719,
+      "tokens_p95": 104.0,
+      "tokens_max": 145,
+      "tokens_total": 85933,
+      "cards_truncated": 0,
+      "characters_mean": 271.7954319761668,
+      "encode_seconds": 19.406877580000014,
+      "encode_ms_per_card": 19.271973763654433,
+      "embeddings_sha256": "84ff1794d7b221d897c5818310a6f1c22b3e283a006f4cf6dc5e44629c1f510b"
+    }
+  }
+}
