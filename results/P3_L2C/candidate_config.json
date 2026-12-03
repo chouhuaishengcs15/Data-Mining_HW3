@@ -1,0 +1,326 @@
+{
+  "name": "P3 L2-C learnable hybrid and strong CF",
+  "iteration": "L2-C (exploratory; Validation A and B have both been used in four earlier rounds)",
+  "selection_split": "Validation A (odd question ids), n=2268",
+  "selection_rule": "maximize NDCG@10 on Validation A; ties -> HR@10 -> MRR -> first setting in grid order",
+  "tie_break": "WineID ascending (PROVISIONAL, pending P4)",
+  "k": 10,
+  "reference_item_cf_on_A": {
+    "HR@10": 0.19223985890652556,
+    "NDCG@10": 0.09814758935710091,
+    "MRR": 0.08775321499288281,
+    "NDCG@10_head": 0.12759903267591166,
+    "NDCG@10_tail": 0.012035237784799539,
+    "HR@10_tail": 0.020761245674740483,
+    "Coverage@10": 0.6465422612513722,
+    "TailShare@10": 0.0527336860670194
+  },
+  "item_knn": {
+    "similarity": "asymmetric cosine",
+    "asym": 0.4,
+    "shrink": 50,
+    "topk": 100,
+    "topk_note": "0 = all neighbours; top-K kept per candidate (column)",
+    "formula": "W[j,i] = c[j,i] / (n[i]^asym * n[j]^(1-asym) + shrink)",
+    "A_metrics": {
+      "NDCG@10": 0.10209224689211105,
+      "HR@10": 0.19929453262786595,
+      "MRR": 0.09070619139108847
+    },
+    "search": "stage 1: cosine, top-K x shrink (20); stage 2: asymmetric exponent at the stage-1 optimum (4)",
+    "grid": {
+      "topk": [
+        20,
+        50,
+        100,
+        200,
+        0
+      ],
+      "shrink": [
+        0,
+        10,
+        50,
+        100
+      ],
+      "asym": [
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7
+      ]
+    }
+  },
+  "rp3beta": {
+    "alpha": 0.75,
+    "beta": 0.4,
+    "topk": 100,
+    "normalize_rows": true,
+    "topk_note": "0 = all; top-K kept per source wine (row)",
+    "A_metrics": {
+      "NDCG@10": 0.10347711284079453,
+      "HR@10": 0.2001763668430335,
+      "MRR": 0.09219512603665776
+    },
+    "grid": {
+      "alpha": [
+        0.5,
+        0.75,
+        1.0
+      ],
+      "beta": [
+        0.0,
+        0.2,
+        0.4,
+        0.6
+      ],
+      "topk": [
+        100,
+        0
+      ]
+    }
+  },
+  "slim_elasticnet": {
+    "alpha": 0.003,
+    "l1_ratio": 0.1,
+    "positive": true,
+    "A_metrics": {
+      "NDCG@10": 0.10262887595386,
+      "HR@10": 0.1988536155202822,
+      "MRR": 0.09024877869382977
+    },
+    "grid": {
+      "alpha": [
+        0.001,
+        0.003,
+        0.01
+      ],
+      "l1_ratio": [
+        0.1,
+        0.5
+      ]
+    }
+  },
+  "lightfm": {
+    "variants": {
+      "LF0": "identity only",
+      "LF1": "identity + P2 raw features",
+      "LF2": "identity + P2 processed features"
+    },
+    "common": {
+      "loss": "warp",
+      "dim": 32,
+      "epochs": 5
+    },
+    "common_selected_on": "LF1 (raw), Validation A, seed 0",
+    "separately_tuned": {
+      "LF0": {
+        "loss": "warp",
+        "dim": 32,
+        "epochs": 5
+      },
+      "LF1": {
+        "loss": "warp",
+        "dim": 32,
+        "epochs": 5
+      },
+      "LF2": {
+        "loss": "warp",
+        "dim": 16,
+        "epochs": 5
+      }
+    },
+    "seeds_for_final": [
+      0,
+      1,
+      2
+    ],
+    "fixed": {
+      "learning_schedule": "adagrad",
+      "learning_rate": 0.05,
+      "item_alpha": 0.0,
+      "user_alpha": 0.0,
+      "max_sampled": 10,
+      "num_threads": 1
+    },
+    "metadata_scale": 1.0,
+    "item_feature_matrices": {
+      "LF0": {
+        "blocks": [
+          "identity"
+        ],
+        "shape": [
+          1007,
+          1007
+        ],
+        "nnz": 1007
+      },
+      "LF1": {
+        "blocks": [
+          "identity",
+          "P2 raw features (as saved, x1)"
+        ],
+        "shape": [
+          1007,
+          2483
+        ],
+        "nnz": 12832,
+        "metadata_columns": 1476,
+        "metadata_nnz_per_wine_mean": 11.742800397219463,
+        "metadata_row_l2_norm_min": 0.9999998807907104,
+        "metadata_row_l2_norm_max": 1.0,
+        "metadata_value_min_nonzero": 0.21320071816444397,
+        "metadata_value_max": 0.3535533845424652,
+        "lightfm_normalization": "none (matrix passed directly to fit_partial)"
+      },
+      "LF2": {
+        "blocks": [
+          "identity",
+          "P2 processed features (as saved, x1)"
+        ],
+        "shape": [
+          1007,
+          2410
+        ],
+        "nnz": 15600,
+        "metadata_columns": 1403,
+        "metadata_nnz_per_wine_mean": 14.491559086395233,
+        "metadata_row_l2_norm_min": 0.9999999403953552,
+        "metadata_row_l2_norm_max": 1.0,
+        "metadata_value_min_nonzero": 0.008840122260153294,
+        "metadata_value_max": 0.737113893032074,
+        "lightfm_normalization": "none (matrix passed directly to fit_partial)"
+      }
+    },
+    "grid": {
+      "loss": [
+        "warp",
+        "bpr"
+      ],
+      "dim": [
+        16,
+        32,
+        64
+      ],
+      "epochs": [
+        2,
+        5,
+        10,
+        30,
+        50
+      ]
+    },
+    "epoch_grid_note": "The planned epoch grid was {10, 30, 50}. The first Stage A run put the best value of every variant at 10, the lower edge, with accuracy falling as epochs grew, so {2, 5} were added ONCE and Stage A was rerun. This was done before any Validation B evaluation of an L2-C model. No other grid was changed.",
+    "A_metrics_at_common_seed0": {
+      "LF0": {
+        "NDCG@10": 0.0917965081417319,
+        "HR@10": 0.1781305114638448,
+        "MRR": 0.08468028026414827
+      },
+      "LF1": {
+        "NDCG@10": 0.09588547796625098,
+        "HR@10": 0.1917989417989418,
+        "MRR": 0.08399556868015855
+      },
+      "LF2": {
+        "NDCG@10": 0.08803017953245577,
+        "HR@10": 0.18165784832451498,
+        "MRR": 0.0770414334332082
+      }
+    },
+    "lightfm_version": "1.17"
+  },
+  "primary_comparisons_holm": [
+    {
+      "name": "LightFM processed vs raw",
+      "x": "LF2",
+      "y": "LF1"
+    },
+    {
+      "name": "LightFM metadata vs identity only",
+      "x": "LF2",
+      "y": "LF0"
+    },
+    {
+      "name": "LightFM vs item-CF",
+      "x": "LF2",
+      "y": "B1_ItemCF"
+    },
+    {
+      "name": "LightFM vs EASE",
+      "x": "LF2",
+      "y": "EASE"
+    },
+    {
+      "name": "tuned item-KNN vs original item-CF",
+      "x": "ItemKNN_Tuned",
+      "y": "B1_ItemCF"
+    },
+    {
+      "name": "RP3beta vs item-CF",
+      "x": "RP3beta",
+      "y": "B1_ItemCF"
+    },
+    {
+      "name": "RP3beta vs EASE",
+      "x": "RP3beta",
+      "y": "EASE"
+    }
+  ],
+  "primary_metric": "overall NDCG@10 on Validation B, paired bootstrap p-value, Holm over the 7 comparisons",
+  "ease_lambda_from_gate2": 300,
+  "bootstrap": {
+    "n_boot": 2000,
+    "seed": 0
+  },
+  "inputs": {
+    "data/dataset/history.csv": {
+      "sha256_lf": "0863c1eaafe4d507ffb1f920e11ffc43b220c009bd98b738b8517eb20977f941"
+    },
+    "data/dataset/catalog.csv": {
+      "sha256_lf": "ffbc249b098790ac46fca99069ecfac704705f3301e870c29e2f31e5f88c1960"
+    },
+    "data/dataset/wines.csv": {
+      "sha256_lf": "1717551e3fe44664f6587d9f891b9391692eb0531d425c10b22f9179b2508e44"
+    },
+    "data/dataset/val_questions.jsonl": {
+      "sha256_lf": "d823d307db0086ee9cf793f011bd9a91b71fed678e7ecdcfc484529ea38b57d9"
+    },
+    "data/dataset/val_answers.jsonl": {
+      "sha256_lf": "d5595b1a530d2effbc3912162e3d8bc80a3cc40efa3362a088fb407eeadbf94d"
+    },
+    "EDA/processed/item_features_raw.npz": {
+      "sha256_bytes": "b9f46051e876de794378df517aea38caf5d968045b174a509bfb2b540edad838"
+    },
+    "EDA/processed/item_features_processed.npz": {
+      "sha256_bytes": "779910fbee4ae8837240edf84e1f91b3dde4cdf7d3c3fb3efed426fb7bfe6332"
+    },
+    "EDA/processed/kg_triples.tsv": {
+      "sha256_lf": "c5554912b96d7730e3af64408eeaf43e97bcb6b0c55523a5f47b5ad46f14551a"
+    },
+    "EDA/processed/wines_normalized.csv": {
+      "sha256_lf": "2462226f0846a03aedf188e1c8e4998d3514a944c4787e41390d172a0d97fa30"
+    },
+    "results/P3_L2/text/cards_raw.jsonl": {
+      "sha256": "663c1137c2b6667a35b730af9277e400ef85ec25f890a8c9641c74ebddaa0fc3"
+    },
+    "results/P3_L2/text/embeddings_raw.npy": {
+      "sha256_bytes": "7c715784a9f088c1cc320349ebd6bfa0223459fb1c85dca44f847ef42e38850f"
+    },
+    "results/P3_L2/text/cards_processed.jsonl": {
+      "sha256": "0aeba77f848bb20e70a792338cb56b35bd88e77d26e9abda79711a486cb7ef3b"
+    },
+    "results/P3_L2/text/embeddings_processed.npy": {
+      "sha256_bytes": "a9214c191a6bef74f45bc23e4bf86b4e1ee1858ffc798fe7c20910165954ad84"
+    },
+    "results/P3/candidate_config.json (Gate 1, frozen)": {
+      "sha256_bytes": "b543536ebaa25676aa4e9022e4ac92baa1ba977925dee84eb4665ee3456962d4"
+    },
+    "results/P3_L2/candidate_config.json (Gate 2, frozen)": {
+      "sha256_bytes": "2e5a3b5d880ca4e13af7390f97b14804cad064d182b76f7ab7f4cf635b5a8be7"
+    },
+    "results/P3_L2B/candidate_config.json (Gate 3, frozen)": {
+      "sha256_bytes": "92822626abee60423f265789eca5bbb74c8eb65b1baa52f62cb9f7b1299112c4"
+    }
+  }
+}

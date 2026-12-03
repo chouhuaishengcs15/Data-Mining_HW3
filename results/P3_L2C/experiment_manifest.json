@@ -1,0 +1,196 @@
+{
+  "experiment": "P3 L2-C learnable hybrid and strong CF, validation only (Gate 4)",
+  "iteration": "L2-C (exploratory; Validation A and B have both been used in four earlier rounds)",
+  "base_commit": "a64a0cf57587f21567cabb4d66c4a5c1e6f139d2",
+  "branch": "p3-learnable-hybrid",
+  "earlier_gates": {
+    "gate1": "dbce92d",
+    "gate2": "431d361",
+    "gate3": "a64a0cf"
+  },
+  "commands": [
+    "~/.venvs/hw03-lightfm/bin/python model/p3/lightfm_train.py --mode search",
+    "python model/p3/run_l2c.py --stage A",
+    "~/.venvs/hw03-lightfm/bin/python model/p3/lightfm_train.py --mode final",
+    "python model/p3/run_l2c.py --stage B",
+    "python -m pytest model/p3/tests -q"
+  ],
+  "full_rankings": "not committed and not written by default; rebuild with `python model/p3/run_l2c.py --stage B --write-rankings`",
+  "full_rankings_sha256": {},
+  "answers_of_test_split_read": false,
+  "test_evaluation_run": false,
+  "validation_answers_used_for_training": false,
+  "frozen_config_sha256": "0850c12e9eeb6a3ae4553b97be800ba476860af3b0fbd90da3ba9e917d694874",
+  "reference_regression_max_abs_diff_vs_gate3": 4.928335170795162e-07,
+  "seed": 0,
+  "n_boot": 2000,
+  "lightfm_final_embeddings_sha256": {
+    "LF0_warp_d32_e5_s0.npz": "a069d334d0466a3456f602781318cc61da4922b6cbc3c3153fdffa577da2a5f0",
+    "LF0_warp_d32_e5_s1.npz": "6f6a91a5662dccc8293393d13d14f6167860e3300a821d77c10363eef00ca706",
+    "LF0_warp_d32_e5_s2.npz": "db507a3a8fdbfcbcef143c8fa8348fcdddc644706c6694c680feae6de4ee5891",
+    "LF1_warp_d32_e5_s0.npz": "c0a66bb54c76600dfa056e1fb0044d07838594127c74a386a44168b3f6da0798",
+    "LF1_warp_d32_e5_s1.npz": "4bc7dc2a54df7cae7eb6bdfb352d0a53b6db244b917c8f05adc553a5b7fc2cfc",
+    "LF1_warp_d32_e5_s2.npz": "28785893dece09e694063bbdd3dbbe3d735bbc2259f8d00b3078bbc76d83de0f",
+    "LF2_warp_d16_e5_s0.npz": "f66dbeb437a06c266471b2072d9e6b04b6b614180eb3b9b2802f754b88e85eb6",
+    "LF2_warp_d16_e5_s1.npz": "1b1187f56cdd9621596e0c03acc687aa029ff7ef6943156f96f0dda84a439361",
+    "LF2_warp_d16_e5_s2.npz": "adedd8dc69778a2d9a57e016c2c1aa7fdfa2729ac805a4167df5d9b596db7df6",
+    "LF2_warp_d32_e5_s0.npz": "e5ff36feb05c14d42af08ea42af8d15b87e702b7009a5a0f96245095b4505eeb",
+    "LF2_warp_d32_e5_s1.npz": "a56e78b53c5ef05a59ff0179b4dc0e210791046548da7914ac20af9cf13bccf9",
+    "LF2_warp_d32_e5_s2.npz": "a7550e11089b46c10c9bab720baa5ed8458a7ea633923c2a6e11173cf71e4f93"
+  },
+  "lightfm_final_note": "results/P3_L2C/lightfm/final_compact/*.npz keep only the users of validation questions; the npz container is not byte-deterministic, the arrays are (hashes above are of the full arrays)",
+  "inputs": {
+    "data/dataset/history.csv": {
+      "sha256_lf": "0863c1eaafe4d507ffb1f920e11ffc43b220c009bd98b738b8517eb20977f941"
+    },
+    "data/dataset/catalog.csv": {
+      "sha256_lf": "ffbc249b098790ac46fca99069ecfac704705f3301e870c29e2f31e5f88c1960"
+    },
+    "data/dataset/wines.csv": {
+      "sha256_lf": "1717551e3fe44664f6587d9f891b9391692eb0531d425c10b22f9179b2508e44"
+    },
+    "data/dataset/val_questions.jsonl": {
+      "sha256_lf": "d823d307db0086ee9cf793f011bd9a91b71fed678e7ecdcfc484529ea38b57d9"
+    },
+    "data/dataset/val_answers.jsonl": {
+      "sha256_lf": "d5595b1a530d2effbc3912162e3d8bc80a3cc40efa3362a088fb407eeadbf94d"
+    },
+    "EDA/processed/item_features_raw.npz": {
+      "sha256_bytes": "b9f46051e876de794378df517aea38caf5d968045b174a509bfb2b540edad838"
+    },
+    "EDA/processed/item_features_processed.npz": {
+      "sha256_bytes": "779910fbee4ae8837240edf84e1f91b3dde4cdf7d3c3fb3efed426fb7bfe6332"
+    },
+    "EDA/processed/kg_triples.tsv": {
+      "sha256_lf": "c5554912b96d7730e3af64408eeaf43e97bcb6b0c55523a5f47b5ad46f14551a"
+    },
+    "EDA/processed/wines_normalized.csv": {
+      "sha256_lf": "2462226f0846a03aedf188e1c8e4998d3514a944c4787e41390d172a0d97fa30"
+    },
+    "results/P3_L2/text/cards_raw.jsonl": {
+      "sha256": "663c1137c2b6667a35b730af9277e400ef85ec25f890a8c9641c74ebddaa0fc3"
+    },
+    "results/P3_L2/text/embeddings_raw.npy": {
+      "sha256_bytes": "7c715784a9f088c1cc320349ebd6bfa0223459fb1c85dca44f847ef42e38850f"
+    },
+    "results/P3_L2/text/cards_processed.jsonl": {
+      "sha256": "0aeba77f848bb20e70a792338cb56b35bd88e77d26e9abda79711a486cb7ef3b"
+    },
+    "results/P3_L2/text/embeddings_processed.npy": {
+      "sha256_bytes": "a9214c191a6bef74f45bc23e4bf86b4e1ee1858ffc798fe7c20910165954ad84"
+    },
+    "results/P3/candidate_config.json (Gate 1, frozen)": {
+      "sha256_bytes": "b543536ebaa25676aa4e9022e4ac92baa1ba977925dee84eb4665ee3456962d4"
+    },
+    "results/P3_L2/candidate_config.json (Gate 2, frozen)": {
+      "sha256_bytes": "2e5a3b5d880ca4e13af7390f97b14804cad064d182b76f7ab7f4cf635b5a8be7"
+    },
+    "results/P3_L2B/candidate_config.json (Gate 3, frozen)": {
+      "sha256_bytes": "92822626abee60423f265789eca5bbb74c8eb65b1baa52f62cb9f7b1299112c4"
+    }
+  },
+  "deterministic_outputs_sha256": {
+    "candidate_config.json": "0850c12e9eeb6a3ae4553b97be800ba476860af3b0fbd90da3ba9e917d694874",
+    "tuning_itemknn_A.csv": "a275862d8e60278dee3dfa3534c636a9c3dea0ee1594d27e69a5e6acac6b61f6",
+    "tuning_rp3beta_A.csv": "fe5e098eac28332f3fbba2b1da70ae992f0d5b706b74f4fab384a4bccca1f273",
+    "tuning_lightfm_A.csv": "96061b641de407c0e9cace7c0b490636572462023a13288b58f89a56fc8a94fb",
+    "model_comparison.csv": "5c6618571d18bb25ddd46aee29023e147604f5c59dbdb9d7d0e57d1cec6ebaa7",
+    "slice_results.csv": "e0b2a3799da8c2ceac2d4e2c398bf4dd7b521d7bb602b4518a004432f4f8173b",
+    "seed_variability.csv": "de49d8c7a16bfb3491658c3ada659f8dc8e20e94d3a789b810a09a495fa04994",
+    "bootstrap_results.json": "a921216fc296f2f3ae2cd1bbb7f10c9d140e5f454a84408c4c012ea274fc4d94",
+    "primary_comparisons_holm.csv": "0ae2e3ddeea1faf957e8bc093d9fb40235aecb960e060ee4584885cfffd6cd20",
+    "overall_tail_vs_itemcf_B.csv": "ce98d210f1aa329282d547fc80e857497921eac199b38ef4a0e1456f4b95d370",
+    "per_question_metrics.csv.gz": "44868bc03289ac736d5a4969e1419f9cc981c1c6a888d403cc14b80681ef135b",
+    "validation_top10.csv.gz": "b5e9f30ccb2c520cab8550513bada0120d706fe3539343c87884f51e8759a625"
+  },
+  "not_byte_deterministic": "tuning_slim_A.csv and cost_log.json contain wall-clock timings",
+  "models": {
+    "B0_MostPop": {
+      "family": "Popularity",
+      "group": "reference",
+      "setting": "log(1+HistoryLikes)",
+      "n_seeds": 1
+    },
+    "B1_ItemCF": {
+      "family": "Item-CF (original)",
+      "group": "reference",
+      "setting": "item-based CF, mean cosine to liked wines",
+      "n_seeds": 1
+    },
+    "Content_Raw": {
+      "family": "Feature content",
+      "group": "reference",
+      "setting": "content cosine, raw features",
+      "n_seeds": 1
+    },
+    "Content_Processed": {
+      "family": "Feature content",
+      "group": "reference",
+      "setting": "content cosine, processed features (default weights)",
+      "n_seeds": 1
+    },
+    "M1_Hybrid_Processed": {
+      "family": "Gate 1 fixed hybrid",
+      "group": "reference",
+      "setting": "alpha/beta/gamma=0.2/0.6/0.2 (common)",
+      "n_seeds": 1
+    },
+    "EASE": {
+      "family": "EASE",
+      "group": "reference",
+      "setting": "lambda=300",
+      "n_seeds": 1
+    },
+    "ItemKNN_Tuned": {
+      "family": "Item-KNN (tuned)",
+      "group": "l2c_collaborative",
+      "setting": "asymmetric cosine, asym=0.4, topK=100, shrink=50",
+      "n_seeds": 1
+    },
+    "RP3beta": {
+      "family": "RP3beta",
+      "group": "l2c_collaborative",
+      "setting": "alpha=0.75, beta=0.4, topK=100",
+      "n_seeds": 1
+    },
+    "SLIM_ElasticNet": {
+      "family": "SLIM-ElasticNet",
+      "group": "l2c_collaborative",
+      "setting": "alpha=0.003, l1_ratio=0.1, positive",
+      "n_seeds": 1
+    },
+    "LF0": {
+      "family": "LightFM (identity only)",
+      "group": "l2c_lightfm_common",
+      "setting": "warp, dim=32, epochs=5 (common, from LF1)",
+      "n_seeds": 3
+    },
+    "LF1": {
+      "family": "LightFM (identity + P2 raw features)",
+      "group": "l2c_lightfm_common",
+      "setting": "warp, dim=32, epochs=5 (common, from LF1)",
+      "n_seeds": 3
+    },
+    "LF2": {
+      "family": "LightFM (identity + P2 processed features)",
+      "group": "l2c_lightfm_common",
+      "setting": "warp, dim=32, epochs=5 (common, from LF1)",
+      "n_seeds": 3
+    },
+    "LF2sep": {
+      "family": "LightFM (identity + P2 processed features)",
+      "group": "l2c_lightfm_separately_tuned",
+      "setting": "warp, dim=16, epochs=5",
+      "n_seeds": 3
+    }
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "note": "P2 pins pandas==3.1.1 (EDA/requirements.txt); this run used the versions listed here."
+  }
+}

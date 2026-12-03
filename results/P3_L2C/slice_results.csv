@@ -1,0 +1,274 @@
+model,family,group,split,slice,n,NDCG@10,HR@10,MRR
+B0_MostPop,Popularity,reference,A,overall,2268,0.049670,0.105820,0.049565
+B0_MostPop,Popularity,reference,A,head items,1690,0.066658,0.142012,0.065404
+B0_MostPop,Popularity,reference,A,tail items,578,0.000000,0.000000,0.003253
+B0_MostPop,Popularity,reference,A,history 3-4,747,0.047557,0.099063,0.048400
+B0_MostPop,Popularity,reference,A,history 5-6,624,0.055672,0.113782,0.055250
+B0_MostPop,Popularity,reference,A,history 7-9,501,0.049459,0.103792,0.049724
+B0_MostPop,Popularity,reference,A,history 10+,396,0.044463,0.108586,0.042601
+B0_MostPop,Popularity,reference,B,overall,2267,0.055468,0.119541,0.052338
+B0_MostPop,Popularity,reference,B,head items,1692,0.074318,0.160165,0.068967
+B0_MostPop,Popularity,reference,B,tail items,575,0.000000,0.000000,0.003403
+B0_MostPop,Popularity,reference,B,history 3-4,712,0.061083,0.133427,0.054905
+B0_MostPop,Popularity,reference,B,history 5-6,598,0.056139,0.117057,0.054212
+B0_MostPop,Popularity,reference,B,history 7-9,508,0.065292,0.139764,0.059119
+B0_MostPop,Popularity,reference,B,history 10+,449,0.034556,0.077951,0.038097
+B0_MostPop,Popularity,reference,all,overall,4535,0.052568,0.112679,0.050951
+B0_MostPop,Popularity,reference,all,head items,3382,0.070490,0.151094,0.067187
+B0_MostPop,Popularity,reference,all,tail items,1153,0.000000,0.000000,0.003328
+B0_MostPop,Popularity,reference,all,history 3-4,1459,0.054158,0.115833,0.051575
+B0_MostPop,Popularity,reference,all,history 5-6,1222,0.055901,0.115385,0.054742
+B0_MostPop,Popularity,reference,all,history 7-9,1009,0.057431,0.121903,0.054454
+B0_MostPop,Popularity,reference,all,history 10+,845,0.039199,0.092308,0.040207
+B1_ItemCF,Item-CF (original),reference,A,overall,2268,0.098148,0.192240,0.087753
+B1_ItemCF,Item-CF (original),reference,A,head items,1690,0.127599,0.250888,0.112152
+B1_ItemCF,Item-CF (original),reference,A,tail items,578,0.012035,0.020761,0.016413
+B1_ItemCF,Item-CF (original),reference,A,history 3-4,747,0.088233,0.178046,0.077456
+B1_ItemCF,Item-CF (original),reference,A,history 5-6,624,0.117154,0.219551,0.102569
+B1_ItemCF,Item-CF (original),reference,A,history 7-9,501,0.096478,0.195609,0.086495
+B1_ItemCF,Item-CF (original),reference,A,history 10+,396,0.089012,0.171717,0.085423
+B1_ItemCF,Item-CF (original),reference,B,overall,2267,0.103420,0.207764,0.089749
+B1_ItemCF,Item-CF (original),reference,B,head items,1692,0.137369,0.274823,0.117318
+B1_ItemCF,Item-CF (original),reference,B,tail items,575,0.003523,0.010435,0.008626
+B1_ItemCF,Item-CF (original),reference,B,history 3-4,712,0.111470,0.213483,0.097183
+B1_ItemCF,Item-CF (original),reference,B,history 5-6,598,0.110792,0.219064,0.095735
+B1_ItemCF,Item-CF (original),reference,B,history 7-9,508,0.097851,0.206693,0.084362
+B1_ItemCF,Item-CF (original),reference,B,history 10+,449,0.087138,0.184855,0.076085
+B1_ItemCF,Item-CF (original),reference,all,overall,4535,0.100783,0.200000,0.088751
+B1_ItemCF,Item-CF (original),reference,all,head items,3382,0.132487,0.262862,0.114737
+B1_ItemCF,Item-CF (original),reference,all,tail items,1153,0.007790,0.015611,0.012530
+B1_ItemCF,Item-CF (original),reference,all,history 3-4,1459,0.099573,0.195339,0.087083
+B1_ItemCF,Item-CF (original),reference,all,history 5-6,1222,0.114041,0.219313,0.099225
+B1_ItemCF,Item-CF (original),reference,all,history 7-9,1009,0.097169,0.201189,0.085421
+B1_ItemCF,Item-CF (original),reference,all,history 10+,845,0.088016,0.178698,0.080461
+Content_Raw,Feature content,reference,A,overall,2268,0.039370,0.078924,0.037108
+Content_Raw,Feature content,reference,A,head items,1690,0.047659,0.093491,0.044230
+Content_Raw,Feature content,reference,A,tail items,578,0.015132,0.036332,0.016282
+Content_Raw,Feature content,reference,A,history 3-4,747,0.051254,0.095047,0.047175
+Content_Raw,Feature content,reference,A,history 5-6,624,0.040611,0.083333,0.037576
+Content_Raw,Feature content,reference,A,history 7-9,501,0.030124,0.065868,0.029478
+Content_Raw,Feature content,reference,A,history 10+,396,0.026691,0.058081,0.027033
+Content_Raw,Feature content,reference,B,overall,2267,0.037982,0.072342,0.037883
+Content_Raw,Feature content,reference,B,head items,1692,0.046369,0.087470,0.045299
+Content_Raw,Feature content,reference,B,tail items,575,0.013300,0.027826,0.016060
+Content_Raw,Feature content,reference,B,history 3-4,712,0.036681,0.070225,0.036533
+Content_Raw,Feature content,reference,B,history 5-6,598,0.047656,0.088629,0.045294
+Content_Raw,Feature content,reference,B,history 7-9,508,0.031752,0.062992,0.033377
+Content_Raw,Feature content,reference,B,history 10+,449,0.034209,0.064588,0.035251
+Content_Raw,Feature content,reference,all,overall,4535,0.038676,0.075634,0.037495
+Content_Raw,Feature content,reference,all,head items,3382,0.047014,0.090479,0.044765
+Content_Raw,Feature content,reference,all,tail items,1153,0.014218,0.032090,0.016171
+Content_Raw,Feature content,reference,all,history 3-4,1459,0.044142,0.082934,0.041982
+Content_Raw,Feature content,reference,all,history 5-6,1222,0.044059,0.085925,0.041353
+Content_Raw,Feature content,reference,all,history 7-9,1009,0.030944,0.064420,0.031441
+Content_Raw,Feature content,reference,all,history 10+,845,0.030686,0.061538,0.031399
+Content_Processed,Feature content,reference,A,overall,2268,0.048182,0.091270,0.045288
+Content_Processed,Feature content,reference,A,head items,1690,0.055550,0.103550,0.051446
+Content_Processed,Feature content,reference,A,tail items,578,0.026640,0.055363,0.027281
+Content_Processed,Feature content,reference,A,history 3-4,747,0.056352,0.104418,0.051504
+Content_Processed,Feature content,reference,A,history 5-6,624,0.052245,0.099359,0.048734
+Content_Processed,Feature content,reference,A,history 7-9,501,0.044426,0.079840,0.044152
+Content_Processed,Feature content,reference,A,history 10+,396,0.031119,0.068182,0.029568
+Content_Processed,Feature content,reference,B,overall,2267,0.046651,0.086899,0.045269
+Content_Processed,Feature content,reference,B,head items,1692,0.056767,0.105201,0.053294
+Content_Processed,Feature content,reference,B,tail items,575,0.016883,0.033043,0.021655
+Content_Processed,Feature content,reference,B,history 3-4,712,0.046705,0.084270,0.045870
+Content_Processed,Feature content,reference,B,history 5-6,598,0.047490,0.090301,0.045573
+Content_Processed,Feature content,reference,B,history 7-9,508,0.047721,0.088583,0.046049
+Content_Processed,Feature content,reference,B,history 10+,449,0.044237,0.084633,0.043029
+Content_Processed,Feature content,reference,all,overall,4535,0.047417,0.089085,0.045278
+Content_Processed,Feature content,reference,all,head items,3382,0.056159,0.104376,0.052371
+Content_Processed,Feature content,reference,all,tail items,1153,0.021774,0.044232,0.024475
+Content_Processed,Feature content,reference,all,history 3-4,1459,0.051644,0.094585,0.048755
+Content_Processed,Feature content,reference,all,history 5-6,1222,0.049918,0.094926,0.047187
+Content_Processed,Feature content,reference,all,history 7-9,1009,0.046085,0.084242,0.045107
+Content_Processed,Feature content,reference,all,history 10+,845,0.038089,0.076923,0.036721
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,A,overall,2268,0.100548,0.194004,0.090044
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,A,head items,1690,0.130951,0.254438,0.115153
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,A,tail items,578,0.011653,0.017301,0.016629
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,A,history 3-4,747,0.094945,0.190094,0.082393
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,A,history 5-6,624,0.116863,0.216346,0.103758
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,A,history 7-9,501,0.097966,0.191617,0.088599
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,A,history 10+,396,0.088677,0.169192,0.084696
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,B,overall,2267,0.104184,0.205558,0.091617
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,B,head items,1692,0.138140,0.271868,0.119666
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,B,tail items,575,0.004264,0.010435,0.009080
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,B,history 3-4,712,0.119601,0.224719,0.104256
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,B,history 5-6,598,0.103630,0.210702,0.089405
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,B,history 7-9,508,0.097571,0.198819,0.086629
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,B,history 10+,449,0.087954,0.175947,0.080163
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,all,overall,4535,0.102365,0.199779,0.090830
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,all,head items,3382,0.134548,0.263158,0.117410
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,all,tail items,1153,0.007968,0.013877,0.012864
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,all,history 3-4,1459,0.106978,0.206991,0.093062
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,all,history 5-6,1222,0.110387,0.213584,0.096734
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,all,history 7-9,1009,0.097767,0.195243,0.087607
+M1_Hybrid_Processed,Gate 1 fixed hybrid,reference,all,history 10+,845,0.088292,0.172781,0.082287
+EASE,EASE,reference,A,overall,2268,0.105249,0.206790,0.091396
+EASE,EASE,reference,A,head items,1690,0.140425,0.275740,0.119828
+EASE,EASE,reference,A,tail items,578,0.002399,0.005190,0.008265
+EASE,EASE,reference,A,history 3-4,747,0.096322,0.192771,0.082259
+EASE,EASE,reference,A,history 5-6,624,0.118164,0.224359,0.102267
+EASE,EASE,reference,A,history 7-9,501,0.102253,0.205589,0.089528
+EASE,EASE,reference,A,history 10+,396,0.105529,0.207071,0.093865
+EASE,EASE,reference,B,overall,2267,0.107812,0.215704,0.092297
+EASE,EASE,reference,B,head items,1692,0.144239,0.288416,0.121193
+EASE,EASE,reference,B,tail items,575,0.000619,0.001739,0.007266
+EASE,EASE,reference,B,history 3-4,712,0.123501,0.234551,0.105428
+EASE,EASE,reference,B,history 5-6,598,0.107655,0.215719,0.092443
+EASE,EASE,reference,B,history 7-9,508,0.106127,0.214567,0.091784
+EASE,EASE,reference,B,history 10+,449,0.085046,0.187082,0.071859
+EASE,EASE,reference,all,overall,4535,0.106530,0.211246,0.091846
+EASE,EASE,reference,all,head items,3382,0.142333,0.282082,0.120511
+EASE,EASE,reference,all,tail items,1153,0.001512,0.003469,0.007766
+EASE,EASE,reference,all,history 3-4,1459,0.109586,0.213160,0.093566
+EASE,EASE,reference,all,history 5-6,1222,0.113021,0.220131,0.097459
+EASE,EASE,reference,all,history 7-9,1009,0.104203,0.210109,0.090664
+EASE,EASE,reference,all,history 10+,845,0.094645,0.196450,0.082172
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,A,overall,2268,0.102092,0.199295,0.090706
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,A,head items,1690,0.135399,0.263905,0.118348
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,A,tail items,578,0.004707,0.010381,0.009885
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,A,history 3-4,747,0.096031,0.195448,0.082138
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,A,history 5-6,624,0.119150,0.221154,0.104783
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,A,history 7-9,501,0.095623,0.191617,0.087055
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,A,history 10+,396,0.094832,0.181818,0.089307
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,B,overall,2267,0.103754,0.205999,0.090825
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,B,head items,1692,0.138785,0.275414,0.119035
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,B,tail items,575,0.000673,0.001739,0.007813
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,B,history 3-4,712,0.112342,0.216292,0.097655
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,B,history 5-6,598,0.112421,0.214047,0.099437
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,B,history 7-9,508,0.100481,0.202756,0.089486
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,B,history 10+,449,0.082296,0.182628,0.070039
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,all,overall,4535,0.102923,0.202646,0.090765
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,all,head items,3382,0.137093,0.269663,0.118692
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,all,tail items,1153,0.002695,0.006071,0.008851
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,all,history 3-4,1459,0.103991,0.205620,0.089710
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,all,history 5-6,1222,0.115857,0.217676,0.102167
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,all,history 7-9,1009,0.098069,0.197225,0.088279
+ItemKNN_Tuned,Item-KNN (tuned),l2c_collaborative,all,history 10+,845,0.088171,0.182249,0.079069
+RP3beta,RP3beta,l2c_collaborative,A,overall,2268,0.103477,0.200176,0.092195
+RP3beta,RP3beta,l2c_collaborative,A,head items,1690,0.134918,0.261538,0.118231
+RP3beta,RP3beta,l2c_collaborative,A,tail items,578,0.011549,0.020761,0.016069
+RP3beta,RP3beta,l2c_collaborative,A,history 3-4,747,0.091895,0.188755,0.078694
+RP3beta,RP3beta,l2c_collaborative,A,history 5-6,624,0.122085,0.222756,0.108294
+RP3beta,RP3beta,l2c_collaborative,A,history 7-9,501,0.101704,0.197605,0.093295
+RP3beta,RP3beta,l2c_collaborative,A,history 10+,396,0.098246,0.189394,0.090902
+RP3beta,RP3beta,l2c_collaborative,B,overall,2267,0.106337,0.209087,0.092737
+RP3beta,RP3beta,l2c_collaborative,B,head items,1692,0.142245,0.279551,0.121656
+RP3beta,RP3beta,l2c_collaborative,B,tail items,575,0.000673,0.001739,0.007639
+RP3beta,RP3beta,l2c_collaborative,B,history 3-4,712,0.114510,0.216292,0.099628
+RP3beta,RP3beta,l2c_collaborative,B,history 5-6,598,0.114398,0.230769,0.096055
+RP3beta,RP3beta,l2c_collaborative,B,history 7-9,508,0.103086,0.198819,0.094476
+RP3beta,RP3beta,l2c_collaborative,B,history 10+,449,0.086315,0.180401,0.075422
+RP3beta,RP3beta,l2c_collaborative,all,overall,4535,0.104906,0.204631,0.092466
+RP3beta,RP3beta,l2c_collaborative,all,head items,3382,0.138583,0.270550,0.119945
+RP3beta,RP3beta,l2c_collaborative,all,tail items,1153,0.006125,0.011275,0.011865
+RP3beta,RP3beta,l2c_collaborative,all,history 3-4,1459,0.102931,0.202193,0.088910
+RP3beta,RP3beta,l2c_collaborative,all,history 5-6,1222,0.118324,0.226678,0.102305
+RP3beta,RP3beta,l2c_collaborative,all,history 7-9,1009,0.102400,0.198216,0.093890
+RP3beta,RP3beta,l2c_collaborative,all,history 10+,845,0.091907,0.184615,0.082677
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,A,overall,2268,0.102629,0.198854,0.090249
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,A,head items,1690,0.136692,0.264497,0.118287
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,A,tail items,578,0.003033,0.006920,0.008270
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,A,history 3-4,747,0.094111,0.180723,0.083239
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,A,history 5-6,624,0.120897,0.230769,0.102571
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,A,history 7-9,501,0.093128,0.183633,0.084685
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,A,history 10+,396,0.101932,0.202020,0.091093
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,B,overall,2267,0.106081,0.206881,0.092566
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,B,head items,1692,0.141611,0.275414,0.121529
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,B,tail items,575,0.001529,0.005217,0.007337
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,B,history 3-4,712,0.117353,0.223315,0.100752
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,B,history 5-6,598,0.111534,0.209030,0.099563
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,B,history 7-9,508,0.096262,0.190945,0.086593
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,B,history 10+,449,0.092051,0.195991,0.077023
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,all,overall,4535,0.104354,0.202867,0.091407
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,all,head items,3382,0.139153,0.269959,0.119909
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,all,tail items,1153,0.002283,0.006071,0.007804
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,all,history 3-4,1459,0.105453,0.201508,0.091786
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,all,history 5-6,1222,0.116315,0.220131,0.101099
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,all,history 7-9,1009,0.094706,0.187314,0.085645
+SLIM_ElasticNet,SLIM-ElasticNet,l2c_collaborative,all,history 10+,845,0.096682,0.198817,0.083617
+LF0,LightFM (identity only),l2c_lightfm_common,A,overall,2268,0.089287,0.179600,0.080986
+LF0,LightFM (identity only),l2c_lightfm_common,A,head items,1690,0.119477,0.240039,0.106177
+LF0,LightFM (identity only),l2c_lightfm_common,A,tail items,578,0.001015,0.002884,0.007331
+LF0,LightFM (identity only),l2c_lightfm_common,A,history 3-4,747,0.078425,0.162427,0.072031
+LF0,LightFM (identity only),l2c_lightfm_common,A,history 5-6,624,0.100039,0.190171,0.091065
+LF0,LightFM (identity only),l2c_lightfm_common,A,history 7-9,501,0.099135,0.200266,0.087744
+LF0,LightFM (identity only),l2c_lightfm_common,A,history 10+,396,0.080376,0.169192,0.073445
+LF0,LightFM (identity only),l2c_lightfm_common,B,overall,2267,0.098225,0.197030,0.086549
+LF0,LightFM (identity only),l2c_lightfm_common,B,head items,1692,0.131355,0.263396,0.113356
+LF0,LightFM (identity only),l2c_lightfm_common,B,tail items,575,0.000738,0.001739,0.007668
+LF0,LightFM (identity only),l2c_lightfm_common,B,history 3-4,712,0.105575,0.205056,0.092990
+LF0,LightFM (identity only),l2c_lightfm_common,B,history 5-6,598,0.105474,0.217391,0.089117
+LF0,LightFM (identity only),l2c_lightfm_common,B,history 7-9,508,0.100545,0.197507,0.091320
+LF0,LightFM (identity only),l2c_lightfm_common,B,history 10+,449,0.074292,0.156644,0.067518
+LF0,LightFM (identity only),l2c_lightfm_common,all,overall,4535,0.093755,0.188313,0.083767
+LF0,LightFM (identity only),l2c_lightfm_common,all,head items,3382,0.125419,0.251725,0.109768
+LF0,LightFM (identity only),l2c_lightfm_common,all,tail items,1153,0.000877,0.002313,0.007499
+LF0,LightFM (identity only),l2c_lightfm_common,all,history 3-4,1459,0.091674,0.183231,0.082259
+LF0,LightFM (identity only),l2c_lightfm_common,all,history 5-6,1222,0.102699,0.203492,0.090112
+LF0,LightFM (identity only),l2c_lightfm_common,all,history 7-9,1009,0.099845,0.198877,0.089544
+LF0,LightFM (identity only),l2c_lightfm_common,all,history 10+,845,0.077143,0.162525,0.070295
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,A,overall,2268,0.090266,0.179012,0.081105
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,A,head items,1690,0.120025,0.236884,0.105460
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,A,tail items,578,0.003252,0.009804,0.009893
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,A,history 3-4,747,0.088903,0.172245,0.079971
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,A,history 5-6,624,0.096446,0.190171,0.086033
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,A,history 7-9,501,0.091420,0.180306,0.082904
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,A,history 10+,396,0.081636,0.172559,0.073201
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,B,overall,2267,0.091871,0.188649,0.080053
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,B,head items,1692,0.122480,0.250985,0.104112
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,B,tail items,575,0.001800,0.005217,0.009258
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,B,history 3-4,712,0.097527,0.193352,0.084956
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,B,history 5-6,598,0.097356,0.200111,0.083241
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,B,history 7-9,508,0.093699,0.200131,0.080626
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,B,history 10+,449,0.073527,0.152932,0.067385
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,all,overall,4535,0.091068,0.183829,0.080579
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,all,head items,3382,0.121253,0.243938,0.104786
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,all,tail items,1153,0.002528,0.007517,0.009576
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,all,history 3-4,1459,0.093111,0.182545,0.082404
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,all,history 5-6,1222,0.096891,0.195035,0.084667
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,all,history 7-9,1009,0.092567,0.190287,0.081757
+LF1,LightFM (identity + P2 raw features),l2c_lightfm_common,all,history 10+,845,0.077327,0.162130,0.070111
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,A,overall,2268,0.086258,0.172252,0.077918
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,A,head items,1690,0.114172,0.227219,0.100656
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,A,tail items,578,0.004640,0.011534,0.011434
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,A,history 3-4,747,0.079965,0.164659,0.070545
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,A,history 5-6,624,0.091380,0.180021,0.082252
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,A,history 7-9,501,0.092644,0.174318,0.086739
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,A,history 10+,396,0.081978,0.171717,0.073835
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,B,overall,2267,0.094705,0.189531,0.083388
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,B,head items,1692,0.125819,0.250788,0.108081
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,B,tail items,575,0.003148,0.009275,0.010727
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,B,history 3-4,712,0.104481,0.201311,0.091286
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,B,history 5-6,598,0.096985,0.198439,0.084035
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,B,history 7-9,508,0.096813,0.196850,0.085114
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,B,history 10+,449,0.073781,0.150705,0.068051
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,all,overall,4535,0.090481,0.180889,0.080652
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,all,head items,3382,0.119999,0.239010,0.104371
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,all,tail items,1153,0.003896,0.010408,0.011081
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,all,history 3-4,1459,0.091929,0.182545,0.080666
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,all,history 5-6,1222,0.094123,0.189034,0.083125
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,all,history 7-9,1009,0.094743,0.185662,0.085920
+LF2,LightFM (identity + P2 processed features),l2c_lightfm_common,all,history 10+,845,0.077623,0.160552,0.070762
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,A,overall,2268,0.091812,0.182981,0.082073
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,A,head items,1690,0.122402,0.242998,0.107184
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,A,tail items,578,0.002371,0.007497,0.008653
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,A,history 3-4,747,0.089851,0.182062,0.079064
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,A,history 5-6,624,0.096905,0.190171,0.086436
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,A,history 7-9,501,0.096279,0.185629,0.087140
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,A,history 10+,396,0.081835,0.170034,0.074466
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,B,overall,2267,0.093487,0.188796,0.082654
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,B,head items,1692,0.124927,0.251970,0.107860
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,B,tail items,575,0.000971,0.002899,0.008481
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,B,history 3-4,712,0.102414,0.196629,0.090549
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,B,history 5-6,598,0.101375,0.203456,0.088039
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,B,history 7-9,508,0.088378,0.183727,0.079987
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,B,history 10+,449,0.074605,0.162584,0.065979
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,all,overall,4535,0.092649,0.185888,0.082364
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,all,head items,3382,0.123665,0.247487,0.107522
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,all,tail items,1153,0.001673,0.005204,0.008568
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,all,history 3-4,1459,0.095981,0.189171,0.084669
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,all,history 5-6,1222,0.099093,0.196672,0.087221
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,all,history 7-9,1009,0.092301,0.184671,0.083539
+LF2sep,LightFM (identity + P2 processed features),l2c_lightfm_separately_tuned,all,history 10+,845,0.077993,0.166075,0.069956

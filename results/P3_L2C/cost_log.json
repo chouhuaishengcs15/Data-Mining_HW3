@@ -1,0 +1,67 @@
+{
+  "note": "Wall time, one machine, CPU only, single-threaded LightFM. Offline costs are one-off; the latency block is the per-request cost (score ~900 candidates and sort them, single-question code path, n=4,535).",
+  "offline_build_seconds": {
+    "item_cf_original": 0.09323809600027744,
+    "EASE": 0.04036968199989133,
+    "ItemKNN_Tuned": 0.02127912900004958,
+    "RP3beta": 0.023594504999891797,
+    "SLIM_ElasticNet": 1.102625314999841,
+    "lightfm_train_per_run_mean": {
+      "LF0 warp d32 e5": 0.17200358566666787,
+      "LF1 warp d32 e5": 0.7835765733334483,
+      "LF2 warp d16 e5": 0.5260608189999706,
+      "LF2 warp d32 e5": 0.8892909783332167
+    },
+    "lightfm_environment": {
+      "lightfm": "1.17",
+      "numpy": "1.26.4",
+      "python": "3.9.19"
+    }
+  },
+  "search_validation_A": {
+    "knn_search_seconds": 7.109028518999821,
+    "rp3beta_search_seconds": 5.81597770999997,
+    "slim_search_seconds": 6.03286241700016,
+    "settings": 144,
+    "lightfm_search_train_seconds": 129.30540136399986
+  },
+  "inference_single_question": {
+    "B1_ItemCF": {
+      "latency_ms_mean": 0.051915108929504704,
+      "latency_ms_p95": 0.0757296000756469
+    },
+    "EASE": {
+      "latency_ms_mean": 0.058725851597874405,
+      "latency_ms_p95": 0.08430130005763203
+    },
+    "ItemKNN_Tuned": {
+      "latency_ms_mean": 0.05850513605116941,
+      "latency_ms_p95": 0.09907760008900371
+    },
+    "RP3beta": {
+      "latency_ms_mean": 0.03964985335919528,
+      "latency_ms_p95": 0.06775719966753968
+    },
+    "SLIM_ElasticNet": {
+      "latency_ms_mean": 0.03220283703871639,
+      "latency_ms_p95": 0.05329840005288135
+    },
+    "LF2": {
+      "latency_ms_mean": 0.04994049041031471,
+      "latency_ms_p95": 0.05923909998273304
+    }
+  },
+  "lightfm_inference_note": "one dot product per candidate with stored embeddings; a new user would need (re)training or fold-in",
+  "money_usd": 0,
+  "llm_tokens": 0,
+  "gpu": "none",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "note": "P2 pins pandas==3.1.1 (EDA/requirements.txt); this run used the versions listed here."
+  }
+}

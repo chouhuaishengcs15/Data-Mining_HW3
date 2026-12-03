@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1250 600" width="1250" height="600" font-family="Helvetica, Arial, sans-serif">
+<rect width="1250" height="600" fill="#ffffff"/>
+<text x="24" y="30" font-size="17" font-weight="600" fill="#1f2933">P3 L2-C: learnable hybrid (LightFM) and item-item collaborative models</text>
+<text x="24" y="62" font-size="12" font-weight="600" fill="#52606d">A  LIGHTFM: wine embedding = sum of the embeddings of its features, learned from history likes</text>
+<rect x="24" y="80" width="230" height="74" rx="8" fill="#eef2f7" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="139.0" y="102" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">P1 history.csv</text>
+<text x="139.0" y="122" text-anchor="middle" font-size="12" fill="#52606d">57,696 likes, 10,024 users</text>
+<text x="139.0" y="139" text-anchor="middle" font-size="12" fill="#52606d">the only training signal</text>
+<rect x="24" y="176" width="230" height="74" rx="8" fill="#eef2f7" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="139.0" y="198" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Item feature matrix</text>
+<text x="139.0" y="218" text-anchor="middle" font-size="12" fill="#52606d">[ identity | metadata ], 1,007 rows</text>
+<text x="139.0" y="235" text-anchor="middle" font-size="12" fill="#52606d">passed as is, no re-normalization</text>
+<rect x="290" y="176" width="250" height="74" rx="8" fill="#e6f0fa" stroke="#4a7fb5" stroke-width="1.5"/>
+<text x="415.0" y="198" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Three variants, same settings</text>
+<text x="415.0" y="218" text-anchor="middle" font-size="12" fill="#52606d">LF0: identity only</text>
+<text x="415.0" y="235" text-anchor="middle" font-size="12" fill="#52606d">LF1: + P2 raw   |   LF2: + P2 processed</text>
+<rect x="576" y="128" width="230" height="74" rx="8" fill="#e8f3ec" stroke="#4f9a6a" stroke-width="1.5"/>
+<text x="691.0" y="150" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Feature embeddings</text>
+<text x="691.0" y="170" text-anchor="middle" font-size="12" fill="#52606d">WARP loss, dim 32, 5 epochs</text>
+<text x="691.0" y="187" text-anchor="middle" font-size="12" fill="#52606d">wine vector = sum over its features</text>
+<rect x="842" y="128" width="190" height="74" rx="8" fill="#fdf3e1" stroke="#c98a1b" stroke-width="1.5"/>
+<text x="937.0" y="150" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Score</text>
+<text x="937.0" y="170" text-anchor="middle" font-size="12" fill="#52606d">user vector . wine vector</text>
+<text x="937.0" y="187" text-anchor="middle" font-size="12" fill="#52606d">+ wine bias</text>
+<rect x="1068" y="128" width="158" height="74" rx="8" fill="#f4ecf7" stroke="#8e5aa8" stroke-width="1.5"/>
+<text x="1147.0" y="150" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Ranking</text>
+<text x="1147.0" y="170" text-anchor="middle" font-size="12" fill="#52606d">score descending</text>
+<text x="1147.0" y="187" text-anchor="middle" font-size="12" fill="#52606d">ties: WineID*</text>
+<line x1="254" y1="117" x2="565.0" y2="149.1" stroke="#7b8794" stroke-width="1.5"/><polygon points="574,150 565.5,145.1 564.6,153.1" fill="#7b8794"/>
+<line x1="254" y1="213" x2="279.0" y2="213.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="288,213 279.0,209.0 279.0,217.0" fill="#7b8794"/>
+<line x1="540" y1="213" x2="567.5" y2="186.3" stroke="#7b8794" stroke-width="1.5"/><polygon points="574,180 564.8,183.4 570.3,189.1" fill="#7b8794"/>
+<line x1="806" y1="165" x2="831.0" y2="165.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="840,165 831.0,161.0 831.0,169.0" fill="#7b8794"/>
+<line x1="1032" y1="165" x2="1057.0" y2="165.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="1066,165 1057.0,161.0 1057.0,169.0" fill="#7b8794"/>
+<text x="24" y="300" font-size="12" font-weight="600" fill="#52606d">B  ITEM-ITEM COLLABORATIVE MODELS: one weight matrix W, score(u, i) = sum of W[j, i] over the wines j that u liked</text>
+<rect x="24" y="320" width="230" height="74" rx="8" fill="#eef2f7" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="139.0" y="342" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Binary like matrix R</text>
+<text x="139.0" y="362" text-anchor="middle" font-size="12" fill="#52606d">10,024 x 1,007</text>
+<text x="139.0" y="379" text-anchor="middle" font-size="12" fill="#52606d">same matrix for every model</text>
+<rect x="290" y="320" width="220" height="74" rx="8" fill="#e8f3ec" stroke="#4f9a6a" stroke-width="1.5"/>
+<text x="400.0" y="342" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Item-KNN (tuned)</text>
+<text x="400.0" y="362" text-anchor="middle" font-size="12" fill="#52606d">asym. cosine a=0.4</text>
+<text x="400.0" y="379" text-anchor="middle" font-size="12" fill="#52606d">top-100, shrink 50</text>
+<rect x="528" y="320" width="220" height="74" rx="8" fill="#e8f3ec" stroke="#4f9a6a" stroke-width="1.5"/>
+<text x="638.0" y="342" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">RP3beta</text>
+<text x="638.0" y="362" text-anchor="middle" font-size="12" fill="#52606d">3-step walk on user-item graph</text>
+<text x="638.0" y="379" text-anchor="middle" font-size="12" fill="#52606d">alpha 0.75, beta 0.4, top-100</text>
+<rect x="766" y="320" width="220" height="74" rx="8" fill="#e8f3ec" stroke="#4f9a6a" stroke-width="1.5"/>
+<text x="876.0" y="342" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">SLIM-ElasticNet</text>
+<text x="876.0" y="362" text-anchor="middle" font-size="12" fill="#52606d">sparse, non-negative W</text>
+<text x="876.0" y="379" text-anchor="middle" font-size="12" fill="#52606d">alpha 0.003, l1 ratio 0.1</text>
+<rect x="1004" y="320" width="222" height="74" rx="8" fill="#e8f3ec" stroke="#4f9a6a" stroke-width="1.5"/>
+<text x="1115.0" y="342" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">EASE (Gate 2)</text>
+<text x="1115.0" y="362" text-anchor="middle" font-size="12" fill="#52606d">dense closed form</text>
+<text x="1115.0" y="379" text-anchor="middle" font-size="12" fill="#52606d">lambda 300</text>
+<line x1="254" y1="357" x2="279.0" y2="357.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="288,357 279.0,353.0 279.0,361.0" fill="#7b8794"/>
+<rect x="290" y="440" width="936" height="74" rx="8" fill="#f7f7f7" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="758.0" y="462" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Common to every model</text>
+<text x="758.0" y="482" text-anchor="middle" font-size="12" fill="#52606d">same history, candidates and ranking rule as Gate 1-3; settings chosen on Validation A, frozen, then Validation B</text>
+<text x="758.0" y="499" text-anchor="middle" font-size="12" fill="#52606d">LightFM: 3 seeds, metrics averaged; 7 primary comparisons fixed in advance and Holm-corrected</text>
+<text x="24" y="456" font-size="12" font-weight="400" fill="#52606d">No model here uses wine metadata</text>
+<text x="24" y="474" font-size="12" font-weight="400" fill="#52606d">except LightFM LF1 / LF2.</text>
+<text x="24" y="498" font-size="12" font-weight="400" fill="#52606d">RP3beta walks the user-item graph;</text>
+<text x="24" y="516" font-size="12" font-weight="400" fill="#52606d">it is not the KG-PPR of L2-A.</text>
+<text x="24" y="560" font-size="12" font-weight="400" fill="#52606d">* provisional tie rule until P4 publishes the shared evaluator.</text>
+</svg>
