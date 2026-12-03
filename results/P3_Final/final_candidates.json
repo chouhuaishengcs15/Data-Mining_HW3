@@ -1,7 +1,7 @@
 {
   "status": "CANDIDATES ONLY. The formal main method and the final configuration are NOT locked; they are chosen by Peter and the team, not by this file.",
   "provisional_main_method": "ItemCF (as stated by Peter; not locked)",
-  "api": "model/p3/recommend.py: recommend.build(name).recommend(history, candidates)",
+  "api": "model/recommend.py: recommend.build(name).recommend(history, candidates)",
   "tie_break": "WineID ascending (PROVISIONAL, pending P4)",
   "models": {
     "MostPop": {

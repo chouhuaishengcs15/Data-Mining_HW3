@@ -1,10 +1,10 @@
 {
   "branch": "p3-final",
-  "head": "af63f6d",
+  "head": "1bd0659",
   "local_branches": [
     "main 6018206 origin/main",
     "p3-adaptive-hybrid a64a0cf ",
-    "p3-final af63f6d ",
+    "p3-final 1bd0659 ",
     "p3-hybrid-baseline dbce92d origin/p3-hybrid-baseline",
     "p3-learnable-hybrid af63f6d ",
     "p3-multi-representation 431d361 origin/p3-multi-representation"
@@ -57,17 +57,17 @@
     }
   },
   "working_tree": {
-    "modified_tracked_files_outside_p3": 45,
+    "modified_tracked_files_outside_p3": 44,
     "those_differ_from_the_index_only_by_line_endings": true,
     "explanation": "P1 / P2 files show as modified because the working tree has CRLF and the index LF; content is identical."
   },
   "files_changed_relative_to_main": {
-    "count": 136,
-    "outside_model_p3_and_results_P3": []
+    "count": 174,
+    "outside_model_and_results_P3": []
   },
   "unit_tests": {
-    "returncode": 0,
-    "summary": "128 passed in 102.65s (0:01:42)"
+    "returncode": 1,
+    "summary": "3 failed, 141 passed in 90.43s (0:01:30)"
   },
   "reproducibility": "Each round was run twice when it was produced and gave identical metric files; this audit re-checks that every saved output still matches the hash in its manifest and that every frozen config matches its recorded SHA256."
 }

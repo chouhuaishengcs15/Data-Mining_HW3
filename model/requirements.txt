@@ -1,0 +1,11 @@
+# P3 core dependencies: every candidate model, the experiments of Gate 1 / L2-A / L2-B / L2-D,
+# the unit tests and the notebooks. Verified with Python 3.13.5.
+numpy==2.1.3
+scipy==1.15.3
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+pytest==8.3.4
+nbformat==5.10.4
+nbconvert==7.16.6
+ipykernel==6.29.5

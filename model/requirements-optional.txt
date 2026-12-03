@@ -1,0 +1,11 @@
+# OPTIONAL. Not needed for the candidate models, the tests or the notebooks: the arrays these
+# tools produce are already committed under results/. Install only to RETRAIN / RE-ENCODE.
+#
+# 1) LightFM (L2-C, model/lightfm_train.py). Does not install on Python 3.13; use a separate
+#    Python 3.9 environment:
+#        python3.9 -m venv ~/.venvs/hw03-lightfm
+#        ~/.venvs/hw03-lightfm/bin/pip install "numpy<2" scipy lightfm==1.17
+#
+# 2) Text encoder (L2-A, model/text_encode.py), any environment with:
+#        torch>=2.0        transformers>=4.40
+#    The encoder intfloat/e5-small-v2 (129 MB) is downloaded from Hugging Face on first use.
