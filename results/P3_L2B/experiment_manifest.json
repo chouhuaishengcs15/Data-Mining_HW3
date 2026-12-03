@@ -1,0 +1,199 @@
+{
+  "experiment": "P3 L2-B interaction-aware adaptive hybrid, validation only (Gate 3)",
+  "iteration": "L2-B (exploratory; Validation B was already used by P2, Gate 1 and Gate 2)",
+  "base_commit": "431d361974ede23e21c64fea4598a14f892cf704",
+  "branch": "p3-adaptive-hybrid",
+  "gate1_commit": "dbce92d",
+  "gate2_commit": "431d361",
+  "commands": [
+    "python model/p3/run_l2b.py --stage all",
+    "python -m pytest model/p3/tests -q"
+  ],
+  "full_rankings": "not committed and not written by default; rebuild with `python model/p3/run_l2b.py --stage B --write-rankings` -> results/P3_L2B/rankings/*.jsonl.gz",
+  "full_rankings_sha256": {},
+  "answers_of_test_split_read": false,
+  "test_evaluation_run": false,
+  "frozen_config_sha256": "92822626abee60423f265789eca5bbb74c8eb65b1baa52f62cb9f7b1299112c4",
+  "criteria": {
+    "reference": "B1_ItemCF on the same split",
+    "delta_overall_ndcg": 0.005,
+    "epsilon_tail_ndcg": 0.005,
+    "fixed_before_results": true
+  },
+  "reference_regression_max_abs_diff_vs_gate2": 4.928335170795162e-07,
+  "seed": 0,
+  "n_boot": 2000,
+  "inputs": {
+    "data/dataset/history.csv": {
+      "sha256_lf": "0863c1eaafe4d507ffb1f920e11ffc43b220c009bd98b738b8517eb20977f941"
+    },
+    "data/dataset/catalog.csv": {
+      "sha256_lf": "ffbc249b098790ac46fca99069ecfac704705f3301e870c29e2f31e5f88c1960"
+    },
+    "data/dataset/wines.csv": {
+      "sha256_lf": "1717551e3fe44664f6587d9f891b9391692eb0531d425c10b22f9179b2508e44"
+    },
+    "data/dataset/val_questions.jsonl": {
+      "sha256_lf": "d823d307db0086ee9cf793f011bd9a91b71fed678e7ecdcfc484529ea38b57d9"
+    },
+    "data/dataset/val_answers.jsonl": {
+      "sha256_lf": "d5595b1a530d2effbc3912162e3d8bc80a3cc40efa3362a088fb407eeadbf94d"
+    },
+    "EDA/processed/item_features_raw.npz": {
+      "sha256_bytes": "b9f46051e876de794378df517aea38caf5d968045b174a509bfb2b540edad838"
+    },
+    "EDA/processed/item_features_processed.npz": {
+      "sha256_bytes": "779910fbee4ae8837240edf84e1f91b3dde4cdf7d3c3fb3efed426fb7bfe6332"
+    },
+    "EDA/processed/kg_triples.tsv": {
+      "sha256_lf": "c5554912b96d7730e3af64408eeaf43e97bcb6b0c55523a5f47b5ad46f14551a"
+    },
+    "EDA/processed/wines_normalized.csv": {
+      "sha256_lf": "2462226f0846a03aedf188e1c8e4998d3514a944c4787e41390d172a0d97fa30"
+    },
+    "results/P3_L2/text/cards_raw.jsonl": {
+      "sha256": "663c1137c2b6667a35b730af9277e400ef85ec25f890a8c9641c74ebddaa0fc3"
+    },
+    "results/P3_L2/text/embeddings_raw.npy": {
+      "sha256_bytes": "7c715784a9f088c1cc320349ebd6bfa0223459fb1c85dca44f847ef42e38850f"
+    },
+    "results/P3_L2/text/cards_processed.jsonl": {
+      "sha256": "0aeba77f848bb20e70a792338cb56b35bd88e77d26e9abda79711a486cb7ef3b"
+    },
+    "results/P3_L2/text/embeddings_processed.npy": {
+      "sha256_bytes": "a9214c191a6bef74f45bc23e4bf86b4e1ee1858ffc798fe7c20910165954ad84"
+    },
+    "results/P3/candidate_config.json (Gate 1, frozen)": {
+      "sha256_bytes": "b543536ebaa25676aa4e9022e4ac92baa1ba977925dee84eb4665ee3456962d4"
+    }
+  },
+  "deterministic_outputs_sha256": {
+    "candidate_config.json": "92822626abee60423f265789eca5bbb74c8eb65b1baa52f62cb9f7b1299112c4",
+    "tuning_validation_A.csv": "3184ef9b1a9f1bcc0021821b3ef23359fb3d7517066021cf772c43dbd3ca50bd",
+    "model_comparison.csv": "42af4673bf3834e3db0af8b23c6a239b489987dbfc73b27a2843c99df4fb61bd",
+    "slice_results.csv": "2d6b7a8cf7c882ebf01ac222ce8cbe90d5e80687eb1accdfeff73c7be4d7dcda",
+    "bootstrap_results.json": "aa5ea57db6e9ca6b053b99f3d3bbda1daf898b4b98403ed97bcccf0901c17fe9",
+    "acceptance_check_B.csv": "f6b3a1f1924daedcda311367b6e6b2fa2fb38f813f22f015a12db8249e27bfbe",
+    "tradeoff_B_postfreeze.csv": "2e31e92e1d449017b749699a62ab206771cbc8122a4b0c75a3356d4a19916c66",
+    "gate_distribution.csv": "1ea93f96277ffd573e30e59b080594105032f878b155d382301d6ddd645d7d32",
+    "gate_by_wine.csv": "25e6be0c9bccbf4273aab74744a501f12a2adeaa48803e3be2131620340980fe",
+    "exposure_vs_accuracy_B.csv": "b09f92385d39a479fd31ffaf7851da2e28774620f62dadc3f08cb143bd142ac4",
+    "mechanism_analysis.json": "9eee716cb34a659ab913438c188e8d487c46509a872bfb07f3fd60c374ddacc3",
+    "case_studies.json": "e8b097b2daa82cc63fcce8729ecd57d01f1e5fe10da1e0b881862dc0e868f9c1",
+    "per_question_metrics.csv.gz": "caead896db3414fc5303077d5313971dc0599f8177dec63da79fe7262dac5bf8",
+    "validation_top10.csv.gz": "89cab5acb2d9187960cbafa28c19a9f2966c76434637e96af7797e47b23a0eec"
+  },
+  "models": {
+    "B0_MostPop": {
+      "family": "B0_MostPop",
+      "variant": "",
+      "group": "reference",
+      "setting": "log(1+HistoryLikes)"
+    },
+    "B1_ItemCF": {
+      "family": "B1_ItemCF",
+      "variant": "",
+      "group": "reference",
+      "setting": "item-based CF, mean cosine to liked wines"
+    },
+    "Content_Raw": {
+      "family": "Content",
+      "variant": "raw",
+      "group": "reference",
+      "setting": "content cosine, raw features"
+    },
+    "Content_Processed": {
+      "family": "Content",
+      "variant": "processed",
+      "group": "reference",
+      "setting": "content cosine, processed features (default weights)"
+    },
+    "M0_Hybrid_Raw": {
+      "family": "M0_Hybrid",
+      "variant": "raw",
+      "group": "reference",
+      "setting": "alpha/beta/gamma=0.2/0.6/0.2 (common)"
+    },
+    "M1_Hybrid_Processed": {
+      "family": "M1_Hybrid",
+      "variant": "processed",
+      "group": "reference",
+      "setting": "alpha/beta/gamma=0.2/0.6/0.2 (common)"
+    },
+    "EASE": {
+      "family": "EASE",
+      "variant": "",
+      "group": "reference",
+      "setting": "lambda=300"
+    },
+    "Ada_ItemCF_Content_Raw": {
+      "family": "Ada_ItemCF_Content",
+      "variant": "raw",
+      "group": "strict_controlled",
+      "setting": "tau=1 (common, from raw)"
+    },
+    "Ada_ItemCF_Content_Processed": {
+      "family": "Ada_ItemCF_Content",
+      "variant": "processed",
+      "group": "strict_controlled",
+      "setting": "tau=1 (common, from raw)"
+    },
+    "Ada_ItemCF_Contentsep_Processed": {
+      "family": "Ada_ItemCF_Content",
+      "variant": "processed",
+      "group": "separately_tuned",
+      "setting": "tau=30"
+    },
+    "Fix_ItemCF_Content_Raw": {
+      "family": "Fix_ItemCF_Content",
+      "variant": "raw",
+      "group": "strict_controlled",
+      "setting": "cf_weight=0.6 (common, from raw)"
+    },
+    "Fix_ItemCF_Content_Processed": {
+      "family": "Fix_ItemCF_Content",
+      "variant": "processed",
+      "group": "strict_controlled",
+      "setting": "cf_weight=0.6 (common, from raw)"
+    },
+    "Ada_EASE_Content_Raw": {
+      "family": "Ada_EASE_Content",
+      "variant": "raw",
+      "group": "strict_controlled",
+      "setting": "tau=1 (common, from raw)"
+    },
+    "Ada_EASE_Content_Processed": {
+      "family": "Ada_EASE_Content",
+      "variant": "processed",
+      "group": "strict_controlled",
+      "setting": "tau=1 (common, from raw)"
+    },
+    "Ada_EASE_Contentsep_Processed": {
+      "family": "Ada_EASE_Content",
+      "variant": "processed",
+      "group": "separately_tuned",
+      "setting": "tau=10"
+    },
+    "Ada_ItemCF_KG_Raw": {
+      "family": "Ada_ItemCF_KG",
+      "variant": "raw",
+      "group": "strict_controlled",
+      "setting": "tau=30 (common, from raw)"
+    },
+    "Ada_ItemCF_KG_Processed": {
+      "family": "Ada_ItemCF_KG",
+      "variant": "processed",
+      "group": "strict_controlled",
+      "setting": "tau=30 (common, from raw)"
+    }
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "note": "P2 pins pandas==3.1.1 (EDA/requirements.txt); this run used the versions listed here."
+  }
+}

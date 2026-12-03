@@ -1,0 +1,52 @@
+model,family,variant,group,setting,split,n,HR@10,NDCG@10,MRR,NDCG@10_head,HR@10_head,NDCG@10_tail,HR@10_tail,tail_hits,Coverage@10,TailShare@10
+B0_MostPop,B0_MostPop,,reference,log(1+HistoryLikes),A,2268,0.105820,0.049670,0.049565,0.066658,0.142012,0.000000,0.000000,0,0.019759,0.000000
+B0_MostPop,B0_MostPop,,reference,log(1+HistoryLikes),B,2267,0.119541,0.055468,0.052338,0.074318,0.160165,0.000000,0.000000,0,0.019759,0.000000
+B0_MostPop,B0_MostPop,,reference,log(1+HistoryLikes),all,4535,0.112679,0.052568,0.050951,0.070490,0.151094,0.000000,0.000000,0,0.019759,0.000000
+B1_ItemCF,B1_ItemCF,,reference,"item-based CF, mean cosine to liked wines",A,2268,0.192240,0.098148,0.087753,0.127599,0.250888,0.012035,0.020761,12,0.646542,0.052734
+B1_ItemCF,B1_ItemCF,,reference,"item-based CF, mean cosine to liked wines",B,2267,0.207764,0.103420,0.089749,0.137369,0.274823,0.003523,0.010435,6,0.647640,0.051875
+B1_ItemCF,B1_ItemCF,,reference,"item-based CF, mean cosine to liked wines",all,4535,0.200000,0.100783,0.088751,0.132487,0.262862,0.007790,0.015611,18,0.776070,0.052304
+Content_Raw,Content,raw,reference,"content cosine, raw features",A,2268,0.078924,0.039370,0.037108,0.047659,0.093491,0.015132,0.036332,21,0.695939,0.455908
+Content_Raw,Content,raw,reference,"content cosine, raw features",B,2267,0.072342,0.037982,0.037883,0.046369,0.087470,0.013300,0.027826,16,0.693743,0.449581
+Content_Raw,Content,raw,reference,"content cosine, raw features",all,4535,0.075634,0.038676,0.037495,0.047014,0.090479,0.014218,0.032090,37,0.757409,0.452745
+Content_Processed,Content,processed,reference,"content cosine, processed features (default weights)",A,2268,0.091270,0.048182,0.045288,0.055550,0.103550,0.026640,0.055363,32,0.736553,0.473280
+Content_Processed,Content,processed,reference,"content cosine, processed features (default weights)",B,2267,0.086899,0.046651,0.045269,0.056767,0.105201,0.016883,0.033043,19,0.751921,0.464667
+Content_Processed,Content,processed,reference,"content cosine, processed features (default weights)",all,4535,0.089085,0.047417,0.045278,0.056159,0.104376,0.021774,0.044232,51,0.809001,0.468975
+M0_Hybrid_Raw,M0_Hybrid,raw,reference,alpha/beta/gamma=0.2/0.6/0.2 (common),A,2268,0.192240,0.100288,0.090164,0.130779,0.251479,0.011136,0.019031,11,0.479693,0.023765
+M0_Hybrid_Raw,M0_Hybrid,raw,reference,alpha/beta/gamma=0.2/0.6/0.2 (common),B,2267,0.203352,0.101789,0.088993,0.135442,0.270095,0.002762,0.006957,4,0.424808,0.022364
+M0_Hybrid_Raw,M0_Hybrid,raw,reference,alpha/beta/gamma=0.2/0.6/0.2 (common),all,4535,0.197795,0.101039,0.089578,0.133112,0.260792,0.006960,0.013010,15,0.579583,0.023065
+M1_Hybrid_Processed,M1_Hybrid,processed,reference,alpha/beta/gamma=0.2/0.6/0.2 (common),A,2268,0.194004,0.100548,0.090044,0.130951,0.254438,0.011653,0.017301,10,0.482986,0.028395
+M1_Hybrid_Processed,M1_Hybrid,processed,reference,alpha/beta/gamma=0.2/0.6/0.2 (common),B,2267,0.205558,0.104184,0.091617,0.138140,0.271868,0.004264,0.010435,6,0.456641,0.027349
+M1_Hybrid_Processed,M1_Hybrid,processed,reference,alpha/beta/gamma=0.2/0.6/0.2 (common),all,4535,0.199779,0.102365,0.090830,0.134548,0.263158,0.007968,0.013877,16,0.596048,0.027872
+EASE,EASE,,reference,lambda=300,A,2268,0.206790,0.105249,0.091396,0.140425,0.275740,0.002399,0.005190,3,0.222832,0.003483
+EASE,EASE,,reference,lambda=300,B,2267,0.215704,0.107812,0.092297,0.144239,0.288416,0.000619,0.001739,1,0.208562,0.003088
+EASE,EASE,,reference,lambda=300,all,4535,0.211246,0.106530,0.091846,0.142333,0.282082,0.001512,0.003469,4,0.244786,0.003286
+Ada_ItemCF_Content_Raw,Ada_ItemCF_Content,raw,strict_controlled,"tau=1 (common, from raw)",A,2268,0.191799,0.098585,0.088040,0.128134,0.250296,0.012189,0.020761,12,0.636663,0.050044
+Ada_ItemCF_Content_Raw,Ada_ItemCF_Content,raw,strict_controlled,"tau=1 (common, from raw)",B,2267,0.207764,0.103926,0.089888,0.138209,0.275414,0.003045,0.008696,5,0.645445,0.050419
+Ada_ItemCF_Content_Raw,Ada_ItemCF_Content,raw,strict_controlled,"tau=1 (common, from raw)",all,4535,0.199779,0.101255,0.088964,0.133174,0.262862,0.007629,0.014744,17,0.778266,0.050232
+Ada_ItemCF_Content_Processed,Ada_ItemCF_Content,processed,strict_controlled,"tau=1 (common, from raw)",A,2268,0.191799,0.098782,0.088838,0.128380,0.250296,0.012240,0.020761,12,0.600439,0.042857
+Ada_ItemCF_Content_Processed,Ada_ItemCF_Content,processed,strict_controlled,"tau=1 (common, from raw)",B,2267,0.209528,0.104818,0.090986,0.139213,0.277187,0.003608,0.010435,6,0.602634,0.042303
+Ada_ItemCF_Content_Processed,Ada_ItemCF_Content,processed,strict_controlled,"tau=1 (common, from raw)",all,4535,0.200662,0.101799,0.089912,0.133800,0.263749,0.007935,0.015611,18,0.738749,0.042580
+Ada_ItemCF_Contentsep_Processed,Ada_ItemCF_Content,processed,separately_tuned,tau=30,A,2268,0.177249,0.093989,0.085290,0.121688,0.230178,0.013001,0.022491,13,0.593853,0.137875
+Ada_ItemCF_Contentsep_Processed,Ada_ItemCF_Content,processed,separately_tuned,tau=30,B,2267,0.191001,0.098977,0.087540,0.130306,0.251182,0.006789,0.013913,8,0.611416,0.138730
+Ada_ItemCF_Contentsep_Processed,Ada_ItemCF_Content,processed,separately_tuned,tau=30,all,4535,0.184123,0.096482,0.086415,0.125999,0.240686,0.009903,0.018213,21,0.711306,0.138302
+Fix_ItemCF_Content_Raw,Fix_ItemCF_Content,raw,strict_controlled,"cf_weight=0.6 (common, from raw)",A,2268,0.186949,0.097207,0.086445,0.125725,0.242012,0.013824,0.025952,15,0.614709,0.051808
+Fix_ItemCF_Content_Raw,Fix_ItemCF_Content,raw,strict_controlled,"cf_weight=0.6 (common, from raw)",B,2267,0.194089,0.098244,0.085883,0.129450,0.254137,0.006418,0.017391,10,0.586169,0.050728
+Fix_ItemCF_Content_Raw,Fix_ItemCF_Content,raw,strict_controlled,"cf_weight=0.6 (common, from raw)",all,4535,0.190518,0.097725,0.086164,0.127588,0.248078,0.010130,0.021683,25,0.725576,0.051268
+Fix_ItemCF_Content_Processed,Fix_ItemCF_Content,processed,strict_controlled,"cf_weight=0.6 (common, from raw)",A,2268,0.182540,0.095200,0.085796,0.122695,0.236686,0.014808,0.024221,14,0.636663,0.079321
+Fix_ItemCF_Content_Processed,Fix_ItemCF_Content,processed,strict_controlled,"cf_weight=0.6 (common, from raw)",B,2267,0.194530,0.097503,0.084951,0.128173,0.254728,0.007255,0.017391,10,0.638858,0.079841
+Fix_ItemCF_Content_Processed,Fix_ItemCF_Content,processed,strict_controlled,"cf_weight=0.6 (common, from raw)",all,4535,0.188534,0.096351,0.085374,0.125435,0.245713,0.011041,0.020815,24,0.759605,0.079581
+Ada_EASE_Content_Raw,Ada_EASE_Content,raw,strict_controlled,"tau=1 (common, from raw)",A,2268,0.203704,0.104261,0.087058,0.139099,0.271598,0.002399,0.005190,3,0.265642,0.039947
+Ada_EASE_Content_Raw,Ada_EASE_Content,raw,strict_controlled,"tau=1 (common, from raw)",B,2267,0.209528,0.105822,0.087580,0.141587,0.280142,0.000580,0.001739,1,0.243688,0.038774
+Ada_EASE_Content_Raw,Ada_EASE_Content,raw,strict_controlled,"tau=1 (common, from raw)",all,4535,0.206615,0.105041,0.087319,0.140344,0.275872,0.001492,0.003469,4,0.288694,0.039361
+Ada_EASE_Content_Processed,Ada_EASE_Content,processed,strict_controlled,"tau=1 (common, from raw)",A,2268,0.206790,0.105147,0.090805,0.140117,0.275148,0.002900,0.006920,4,0.246981,0.007055
+Ada_EASE_Content_Processed,Ada_EASE_Content,processed,strict_controlled,"tau=1 (common, from raw)",B,2267,0.213939,0.107282,0.091814,0.143530,0.286052,0.000619,0.001739,1,0.232711,0.006573
+Ada_EASE_Content_Processed,Ada_EASE_Content,processed,strict_controlled,"tau=1 (common, from raw)",all,4535,0.210364,0.106215,0.091310,0.141825,0.280603,0.001762,0.004337,5,0.272228,0.006814
+Ada_EASE_Contentsep_Processed,Ada_EASE_Content,processed,separately_tuned,tau=10,A,2268,0.188272,0.098394,0.085338,0.129839,0.246154,0.006454,0.019031,11,0.446762,0.160406
+Ada_EASE_Contentsep_Processed,Ada_EASE_Content,processed,separately_tuned,tau=10,B,2267,0.191884,0.099041,0.085416,0.131542,0.253546,0.003401,0.010435,6,0.441273,0.151742
+Ada_EASE_Contentsep_Processed,Ada_EASE_Content,processed,separately_tuned,tau=10,all,4535,0.190077,0.098717,0.085377,0.130691,0.249852,0.004932,0.014744,17,0.502744,0.156075
+Ada_ItemCF_KG_Raw,Ada_ItemCF_KG,raw,strict_controlled,"tau=30 (common, from raw)",A,2268,0.186067,0.096561,0.087495,0.124669,0.241420,0.014376,0.024221,14,0.578485,0.079145
+Ada_ItemCF_KG_Raw,Ada_ItemCF_KG,raw,strict_controlled,"tau=30 (common, from raw)",B,2267,0.200706,0.102053,0.090140,0.134206,0.264184,0.007439,0.013913,8,0.597146,0.080635
+Ada_ItemCF_KG_Raw,Ada_ItemCF_KG,raw,strict_controlled,"tau=30 (common, from raw)",all,4535,0.193385,0.099307,0.088817,0.129441,0.252809,0.010917,0.019081,22,0.691548,0.079890
+Ada_ItemCF_KG_Processed,Ada_ItemCF_KG,processed,strict_controlled,"tau=30 (common, from raw)",A,2268,0.186067,0.095987,0.086625,0.124091,0.241420,0.013815,0.024221,14,0.594951,0.081834
+Ada_ItemCF_KG_Processed,Ada_ItemCF_KG,processed,strict_controlled,"tau=30 (common, from raw)",B,2267,0.198941,0.101848,0.090251,0.133759,0.261229,0.007945,0.015652,9,0.592755,0.086193
+Ada_ItemCF_KG_Processed,Ada_ItemCF_KG,processed,strict_controlled,"tau=30 (common, from raw)",all,4535,0.192503,0.098917,0.088437,0.128928,0.251331,0.010888,0.019948,23,0.694841,0.084013

@@ -4,6 +4,7 @@
 Validation B 已被 P2 用過，**不是獨立測試集**。
 
 後續：L2-A Multi-representation Benchmark（EASE、KG-PPR、Text embedding）見 [`README_L2.md`](README_L2.md)，結果在 `results/P3_L2/`。
+L2-B Interaction-aware Adaptive Hybrid 見 [`README_L2B.md`](README_L2B.md)，結果在 `results/P3_L2B/`。
 
 ## 方法
 

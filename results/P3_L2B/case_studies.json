@@ -1,0 +1,675 @@
+{
+  "note": "Selected by fixed rules on Validation B after the freeze. Answers are used here for analysis only, never by a recommender. For each case type the models in case_models are tried in order.",
+  "case_models": [
+    "Ada_ItemCF_Content_Processed",
+    "Ada_ItemCF_Contentsep_Processed",
+    "Ada_ItemCF_KG_Processed"
+  ],
+  "cases": [
+    {
+      "case": "helps: tail answer, item-CF outside top-10, adaptive inside (largest rank gain)",
+      "found": true,
+      "adaptive_model_used": "Ada_ItemCF_Contentsep_Processed",
+      "adaptive_setting": "tau=30",
+      "is_primary_model": false,
+      "tried": [
+        {
+          "model": "Ada_ItemCF_Content_Processed",
+          "setting": "tau=1 (common, from raw)",
+          "questions_matching": 0
+        },
+        {
+          "model": "Ada_ItemCF_Contentsep_Processed",
+          "setting": "tau=30",
+          "questions_matching": 3
+        },
+        {
+          "model": "Ada_ItemCF_KG_Processed",
+          "setting": "tau=30 (common, from raw)",
+          "questions_matching": 4
+        }
+      ],
+      "question_id": "val_04478",
+      "history_len": 12,
+      "history": [
+        "Essential Red (Red, United States)",
+        "Cabernet Sauvignon (Red, United States)",
+        "Barbaresco (Red, Italy)",
+        "Sonoma Coast Pinot Noir (Red, United States)",
+        "Insignia (Red, United States)",
+        "Cabernet Sauvignon Aged in Bourbon Barrels (Red, United States)",
+        "Brunello di Montalcino (Red, Italy)",
+        "Special Selection Cabernet Sauvignon (Red, United States)",
+        "Napa Valley Cabernet Sauvignon (Red, United States)",
+        "Sauvignon Blanc (White, New Zealand)",
+        "Knights Valley Cabernet Sauvignon (Red, United States)",
+        "Cabernet Sauvignon (Red, United States)"
+      ],
+      "answer": {
+        "WineID": 182081,
+        "name": "Cabernet Sauvignon (Red, United States)",
+        "HistoryLikes": 6,
+        "pop_group": "tail",
+        "gate_g": 0.16666666666666666,
+        "collaborative_norm": 0.13280066447287944,
+        "knowledge_norm": 0.9707536178110158,
+        "adaptive_score": 0.8310947922546598
+      },
+      "answer_rank": {
+        "item_cf": 302,
+        "content_processed": 6,
+        "fixed_two_branch": 22,
+        "adaptive": 4,
+        "primary_adaptive": 132,
+        "ease": 270
+      },
+      "top5": {
+        "item_cf": [
+          {
+            "WineID": 179059,
+            "name": "Cabernet Sauvignon (Red, United States)",
+            "HistoryLikes": 365,
+            "pop_group": "head",
+            "gate_g": 0.9240506329113924
+          },
+          {
+            "WineID": 179016,
+            "name": "ARTEMIS Cabernet Sauvignon (Red, United States)",
+            "HistoryLikes": 570,
+            "pop_group": "head",
+            "gate_g": 0.95
+          },
+          {
+            "WineID": 179054,
+            "name": "Cabernet Sauvignon (Red, United States)",
+            "HistoryLikes": 287,
+            "pop_group": "head",
+            "gate_g": 0.9053627760252366
+          },
+          {
+            "WineID": 179069,
+            "name": "Napa Valley Merlot (Red, United States)",
+            "HistoryLikes": 329,
+            "pop_group": "head",
+            "gate_g": 0.9164345403899722
+          },
+          {
+            "WineID": 179131,
+            "name": "Dominus (Christian Moueix) (Red, United States)",
+            "HistoryLikes": 368,
+            "pop_group": "head",
+            "gate_g": 0.9246231155778895
+          }
+        ],
+        "adaptive": [
+          {
+            "WineID": 179059,
+            "name": "Cabernet Sauvignon (Red, United States)",
+            "HistoryLikes": 365,
+            "pop_group": "head",
+            "gate_g": 0.9240506329113924
+          },
+          {
+            "WineID": 179016,
+            "name": "ARTEMIS Cabernet Sauvignon (Red, United States)",
+            "HistoryLikes": 570,
+            "pop_group": "head",
+            "gate_g": 0.95
+          },
+          {
+            "WineID": 184116,
+            "name": "AME Cabernet Sauvignon (Red, United States)",
+            "HistoryLikes": 5,
+            "pop_group": "tail",
+            "gate_g": 0.14285714285714285
+          },
+          {
+            "WineID": 182081,
+            "name": "Cabernet Sauvignon (Red, United States)",
+            "HistoryLikes": 6,
+            "pop_group": "tail",
+            "gate_g": 0.16666666666666666
+          },
+          {
+            "WineID": 179054,
+            "name": "Cabernet Sauvignon (Red, United States)",
+            "HistoryLikes": 287,
+            "pop_group": "head",
+            "gate_g": 0.9053627760252366
+          }
+        ],
+        "fixed_two_branch": [
+          {
+            "WineID": 179059,
+            "name": "Cabernet Sauvignon (Red, United States)",
+            "HistoryLikes": 365,
+            "pop_group": "head",
+            "gate_g": 0.9240506329113924
+          },
+          {
+            "WineID": 179016,
+            "name": "ARTEMIS Cabernet Sauvignon (Red, United States)",
+            "HistoryLikes": 570,
+            "pop_group": "head",
+            "gate_g": 0.95
+          },
+          {
+            "WineID": 179069,
+            "name": "Napa Valley Merlot (Red, United States)",
+            "HistoryLikes": 329,
+            "pop_group": "head",
+            "gate_g": 0.9164345403899722
+          },
+          {
+            "WineID": 179054,
+            "name": "Cabernet Sauvignon (Red, United States)",
+            "HistoryLikes": 287,
+            "pop_group": "head",
+            "gate_g": 0.9053627760252366
+          },
+          {
+            "WineID": 179058,
+            "name": "Cabernet Sauvignon (Red, United States)",
+            "HistoryLikes": 200,
+            "pop_group": "head",
+            "gate_g": 0.8695652173913043
+          }
+        ]
+      }
+    },
+    {
+      "case": "hurts: head answer, item-CF inside top-10, adaptive outside (largest rank loss)",
+      "found": true,
+      "adaptive_model_used": "Ada_ItemCF_Contentsep_Processed",
+      "adaptive_setting": "tau=30",
+      "is_primary_model": false,
+      "tried": [
+        {
+          "model": "Ada_ItemCF_Content_Processed",
+          "setting": "tau=1 (common, from raw)",
+          "questions_matching": 0
+        },
+        {
+          "model": "Ada_ItemCF_Contentsep_Processed",
+          "setting": "tau=30",
+          "questions_matching": 61
+        },
+        {
+          "model": "Ada_ItemCF_KG_Processed",
+          "setting": "tau=30 (common, from raw)",
+          "questions_matching": 44
+        }
+      ],
+      "question_id": "val_02118",
+      "history_len": 6,
+      "history": [
+        "Châteauneuf-du-Pape (Red, France)",
+        "Gelblack Riesling Trocken (White, Germany)",
+        "Sauvignon Blanc (White, New Zealand)",
+        "Toscana (Red, Italy)",
+        "Cabernet Sauvignon (Red, United States)",
+        "Fine Ruby Port (Dessert/Port, Portugal)"
+      ],
+      "answer": {
+        "WineID": 135859,
+        "name": "Barbaresco (Red, Italy)",
+        "HistoryLikes": 361,
+        "pop_group": "head",
+        "gate_g": 0.9232736572890026,
+        "collaborative_norm": 0.7040397327961484,
+        "knowledge_norm": 0.29466053913581536,
+        "adaptive_score": 0.672629564484614
+      },
+      "answer_rank": {
+        "item_cf": 8,
+        "content_processed": 425,
+        "fixed_two_branch": 32,
+        "adaptive": 26,
+        "primary_adaptive": 8,
+        "ease": 9
+      },
+      "top5": {
+        "item_cf": [
+          {
+            "WineID": 111421,
+            "name": "Châteauneuf-du-Pape (Red, France)",
+            "HistoryLikes": 279,
+            "pop_group": "head",
+            "gate_g": 0.9029126213592233
+          },
+          {
+            "WineID": 193484,
+            "name": "Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 292,
+            "pop_group": "head",
+            "gate_g": 0.906832298136646
+          },
+          {
+            "WineID": 193482,
+            "name": "Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 264,
+            "pop_group": "head",
+            "gate_g": 0.8979591836734694
+          },
+          {
+            "WineID": 135860,
+            "name": "Brunello di Montalcino (Red, Italy)",
+            "HistoryLikes": 508,
+            "pop_group": "head",
+            "gate_g": 0.9442379182156134
+          },
+          {
+            "WineID": 193483,
+            "name": "Private Bin Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 301,
+            "pop_group": "head",
+            "gate_g": 0.9093655589123867
+          }
+        ],
+        "adaptive": [
+          {
+            "WineID": 111421,
+            "name": "Châteauneuf-du-Pape (Red, France)",
+            "HistoryLikes": 279,
+            "pop_group": "head",
+            "gate_g": 0.9029126213592233
+          },
+          {
+            "WineID": 193484,
+            "name": "Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 292,
+            "pop_group": "head",
+            "gate_g": 0.906832298136646
+          },
+          {
+            "WineID": 193482,
+            "name": "Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 264,
+            "pop_group": "head",
+            "gate_g": 0.8979591836734694
+          },
+          {
+            "WineID": 104878,
+            "name": "10 Year Old Tawny Porto (Dessert/Port, Portugal)",
+            "HistoryLikes": 2,
+            "pop_group": "tail",
+            "gate_g": 0.0625
+          },
+          {
+            "WineID": 141987,
+            "name": "Toscana Il Volano (Red, Italy)",
+            "HistoryLikes": 4,
+            "pop_group": "tail",
+            "gate_g": 0.11764705882352941
+          }
+        ],
+        "fixed_two_branch": [
+          {
+            "WineID": 193484,
+            "name": "Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 292,
+            "pop_group": "head",
+            "gate_g": 0.906832298136646
+          },
+          {
+            "WineID": 111421,
+            "name": "Châteauneuf-du-Pape (Red, France)",
+            "HistoryLikes": 279,
+            "pop_group": "head",
+            "gate_g": 0.9029126213592233
+          },
+          {
+            "WineID": 193482,
+            "name": "Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 264,
+            "pop_group": "head",
+            "gate_g": 0.8979591836734694
+          },
+          {
+            "WineID": 193483,
+            "name": "Private Bin Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 301,
+            "pop_group": "head",
+            "gate_g": 0.9093655589123867
+          },
+          {
+            "WineID": 179059,
+            "name": "Cabernet Sauvignon (Red, United States)",
+            "HistoryLikes": 365,
+            "pop_group": "head",
+            "gate_g": 0.9240506329113924
+          }
+        ]
+      }
+    },
+    {
+      "case": "differs from fixed fusion: adaptive inside top-10, fixed two-branch outside (largest rank gap)",
+      "found": true,
+      "adaptive_model_used": "Ada_ItemCF_Content_Processed",
+      "adaptive_setting": "tau=1 (common, from raw)",
+      "is_primary_model": true,
+      "tried": [
+        {
+          "model": "Ada_ItemCF_Content_Processed",
+          "setting": "tau=1 (common, from raw)",
+          "questions_matching": 117
+        },
+        {
+          "model": "Ada_ItemCF_Contentsep_Processed",
+          "setting": "tau=30",
+          "questions_matching": 77
+        },
+        {
+          "model": "Ada_ItemCF_KG_Processed",
+          "setting": "tau=30 (common, from raw)",
+          "questions_matching": 93
+        }
+      ],
+      "question_id": "val_01384",
+      "history_len": 4,
+      "history": [
+        "Cava Gran Reserva Brut Nature Reserva de la Familia (Sparkling, Spain)",
+        "Rioja Rosado (Rosé, Spain)",
+        "Sauvignon Blanc (White, New Zealand)",
+        "Vintner's Reserve Chardonnay (White, United States)"
+      ],
+      "answer": {
+        "WineID": 101660,
+        "name": "10 Year Old Tawny Port (Dessert/Port, Portugal)",
+        "HistoryLikes": 268,
+        "pop_group": "head",
+        "gate_g": 0.9962825278810409,
+        "collaborative_norm": 0.45543791001422523,
+        "knowledge_norm": 0.015079529800655094,
+        "adaptive_score": 0.45380089001343127
+      },
+      "answer_rank": {
+        "item_cf": 12,
+        "content_processed": 862,
+        "fixed_two_branch": 91,
+        "adaptive": 10,
+        "primary_adaptive": 10,
+        "ease": 9
+      },
+      "top5": {
+        "item_cf": [
+          {
+            "WineID": 196087,
+            "name": "Gemischter Satz (White, Austria)",
+            "HistoryLikes": 1,
+            "pop_group": "tail",
+            "gate_g": 0.5
+          },
+          {
+            "WineID": 193484,
+            "name": "Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 292,
+            "pop_group": "head",
+            "gate_g": 0.9965870307167235
+          },
+          {
+            "WineID": 193499,
+            "name": "Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 49,
+            "pop_group": "tail",
+            "gate_g": 0.98
+          },
+          {
+            "WineID": 193483,
+            "name": "Private Bin Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 301,
+            "pop_group": "head",
+            "gate_g": 0.9966887417218543
+          },
+          {
+            "WineID": 160271,
+            "name": "Rare Cream Sherry Superior (Solera Reserva) (Dessert/Port, Spain)",
+            "HistoryLikes": 13,
+            "pop_group": "tail",
+            "gate_g": 0.9285714285714286
+          }
+        ],
+        "adaptive": [
+          {
+            "WineID": 193484,
+            "name": "Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 292,
+            "pop_group": "head",
+            "gate_g": 0.9965870307167235
+          },
+          {
+            "WineID": 193499,
+            "name": "Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 49,
+            "pop_group": "tail",
+            "gate_g": 0.98
+          },
+          {
+            "WineID": 196087,
+            "name": "Gemischter Satz (White, Austria)",
+            "HistoryLikes": 1,
+            "pop_group": "tail",
+            "gate_g": 0.5
+          },
+          {
+            "WineID": 193483,
+            "name": "Private Bin Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 301,
+            "pop_group": "head",
+            "gate_g": 0.9966887417218543
+          },
+          {
+            "WineID": 160271,
+            "name": "Rare Cream Sherry Superior (Solera Reserva) (Dessert/Port, Spain)",
+            "HistoryLikes": 13,
+            "pop_group": "tail",
+            "gate_g": 0.9285714285714286
+          }
+        ],
+        "fixed_two_branch": [
+          {
+            "WineID": 193484,
+            "name": "Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 292,
+            "pop_group": "head",
+            "gate_g": 0.9965870307167235
+          },
+          {
+            "WineID": 193499,
+            "name": "Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 49,
+            "pop_group": "tail",
+            "gate_g": 0.98
+          },
+          {
+            "WineID": 193483,
+            "name": "Private Bin Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 301,
+            "pop_group": "head",
+            "gate_g": 0.9966887417218543
+          },
+          {
+            "WineID": 193482,
+            "name": "Sauvignon Blanc (White, New Zealand)",
+            "HistoryLikes": 264,
+            "pop_group": "head",
+            "gate_g": 0.9962264150943396
+          },
+          {
+            "WineID": 196087,
+            "name": "Gemischter Satz (White, Austria)",
+            "HistoryLikes": 1,
+            "pop_group": "tail",
+            "gate_g": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "case": "differs from fixed fusion (other direction): fixed inside top-10, adaptive outside (largest rank gap)",
+      "found": true,
+      "adaptive_model_used": "Ada_ItemCF_Content_Processed",
+      "adaptive_setting": "tau=1 (common, from raw)",
+      "is_primary_model": true,
+      "tried": [
+        {
+          "model": "Ada_ItemCF_Content_Processed",
+          "setting": "tau=1 (common, from raw)",
+          "questions_matching": 83
+        },
+        {
+          "model": "Ada_ItemCF_Contentsep_Processed",
+          "setting": "tau=30",
+          "questions_matching": 85
+        },
+        {
+          "model": "Ada_ItemCF_KG_Processed",
+          "setting": "tau=30 (common, from raw)",
+          "questions_matching": 83
+        }
+      ],
+      "question_id": "val_00600",
+      "history_len": 7,
+      "history": [
+        "Saint-Émilion Grand Cru (Red, France)",
+        "Kokoro (Red, New Zealand)",
+        "Don David Reserve Malbec (Red, Argentina)",
+        "La Reine Des Bois Châteauneuf-du-Pape (Red, France)",
+        "Châteauneuf-du-Pape (Red, France)",
+        "Earth Smoke Pinot Noir (Red, New Zealand)",
+        "Australia Felix Sagrantino (Red, Australia)"
+      ],
+      "answer": {
+        "WineID": 112616,
+        "name": "Les Cédres Châteauneuf-du-Pape (Red, France)",
+        "HistoryLikes": 65,
+        "pop_group": "tail",
+        "gate_g": 0.9848484848484849,
+        "collaborative_norm": 0.2965812442414361,
+        "knowledge_norm": 0.9076405698643066,
+        "adaptive_score": 0.30583971887208566
+      },
+      "answer_rank": {
+        "item_cf": 111,
+        "content_processed": 3,
+        "fixed_two_branch": 8,
+        "adaptive": 104,
+        "primary_adaptive": 104,
+        "ease": 64
+      },
+      "top5": {
+        "item_cf": [
+          {
+            "WineID": 195069,
+            "name": "Elspeth Syrah (Red, New Zealand)",
+            "HistoryLikes": 15,
+            "pop_group": "tail",
+            "gate_g": 0.9375
+          },
+          {
+            "WineID": 197511,
+            "name": "Single Vineyard Pinot Rosé (Rosé, New Zealand)",
+            "HistoryLikes": 1,
+            "pop_group": "tail",
+            "gate_g": 0.5
+          },
+          {
+            "WineID": 111457,
+            "name": "Châteauneuf-du-Pape (Red, France)",
+            "HistoryLikes": 362,
+            "pop_group": "head",
+            "gate_g": 0.9972451790633609
+          },
+          {
+            "WineID": 111458,
+            "name": "Saint-Estèphe (Grand Cru Classé) (Red, France)",
+            "HistoryLikes": 458,
+            "pop_group": "head",
+            "gate_g": 0.9978213507625272
+          },
+          {
+            "WineID": 174333,
+            "name": "The Factor (Red, Australia)",
+            "HistoryLikes": 138,
+            "pop_group": "head",
+            "gate_g": 0.9928057553956835
+          }
+        ],
+        "adaptive": [
+          {
+            "WineID": 195069,
+            "name": "Elspeth Syrah (Red, New Zealand)",
+            "HistoryLikes": 15,
+            "pop_group": "tail",
+            "gate_g": 0.9375
+          },
+          {
+            "WineID": 111457,
+            "name": "Châteauneuf-du-Pape (Red, France)",
+            "HistoryLikes": 362,
+            "pop_group": "head",
+            "gate_g": 0.9972451790633609
+          },
+          {
+            "WineID": 111458,
+            "name": "Saint-Estèphe (Grand Cru Classé) (Red, France)",
+            "HistoryLikes": 458,
+            "pop_group": "head",
+            "gate_g": 0.9978213507625272
+          },
+          {
+            "WineID": 174333,
+            "name": "The Factor (Red, Australia)",
+            "HistoryLikes": 138,
+            "pop_group": "head",
+            "gate_g": 0.9928057553956835
+          },
+          {
+            "WineID": 174403,
+            "name": "Polish Hill Riesling (White, Australia)",
+            "HistoryLikes": 87,
+            "pop_group": "head",
+            "gate_g": 0.9886363636363636
+          }
+        ],
+        "fixed_two_branch": [
+          {
+            "WineID": 111457,
+            "name": "Châteauneuf-du-Pape (Red, France)",
+            "HistoryLikes": 362,
+            "pop_group": "head",
+            "gate_g": 0.9972451790633609
+          },
+          {
+            "WineID": 195069,
+            "name": "Elspeth Syrah (Red, New Zealand)",
+            "HistoryLikes": 15,
+            "pop_group": "tail",
+            "gate_g": 0.9375
+          },
+          {
+            "WineID": 111558,
+            "name": "Cuvée Réservée Châteauneuf-du-Pape Rouge (Red, France)",
+            "HistoryLikes": 290,
+            "pop_group": "head",
+            "gate_g": 0.9965635738831615
+          },
+          {
+            "WineID": 197511,
+            "name": "Single Vineyard Pinot Rosé (Rosé, New Zealand)",
+            "HistoryLikes": 1,
+            "pop_group": "tail",
+            "gate_g": 0.5
+          },
+          {
+            "WineID": 111458,
+            "name": "Saint-Estèphe (Grand Cru Classé) (Red, France)",
+            "HistoryLikes": 458,
+            "pop_group": "head",
+            "gate_g": 0.9978213507625272
+          }
+        ]
+      }
+    }
+  ]
+}

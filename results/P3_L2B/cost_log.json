@@ -1,0 +1,40 @@
+{
+  "note": "Wall time, one machine, CPU only. The adaptive model adds one vector of 911 gate values (computed once from catalog.csv) to the Gate 1 branches; no training.",
+  "offline_build_seconds": {
+    "item_cf_similarity": 0.12267651000001933,
+    "feature_loading": {
+      "raw": 0.0220760690001498,
+      "processed": 0.017604225000013685,
+      "processed_tuned": 0.05212727499997527
+    },
+    "gate_vector": "negligible (911 divisions)",
+    "ease_for_secondary": 0.1460446559999582,
+    "kg_ppr_for_secondary": {
+      "raw": 0.8803452909999123,
+      "processed": 0.8853443680000055
+    }
+  },
+  "tuning_validation_A": {
+    "tuning_seconds": 1.32404740700008,
+    "settings": 58
+  },
+  "inference_single_question": {
+    "model": "Ada_ItemCF_Content_Processed",
+    "latency_ms_mean": 1.201449671002106,
+    "latency_ms_p50": 0.9732879998409771,
+    "latency_ms_p95": 2.4487787000452963,
+    "latency_ms_max": 9.904647999974259
+  },
+  "money_usd": 0,
+  "llm_tokens": 0,
+  "gpu": "none",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "note": "P2 pins pandas==3.1.1 (EDA/requirements.txt); this run used the versions listed here."
+  }
+}

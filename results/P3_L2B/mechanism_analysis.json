@@ -1,0 +1,221 @@
+{
+  "criteria": {
+    "reference": "B1_ItemCF on the same split",
+    "delta_overall_ndcg": 0.005,
+    "epsilon_tail_ndcg": 0.005,
+    "fixed_before_results": true
+  },
+  "primary_tau": 1.0,
+  "hit_complementarity_B": {
+    "all": {
+      "n": 2267,
+      "itemcf_hits": 471,
+      "content_processed_hits": 197,
+      "kg_ppr_processed_hits": 164,
+      "ease_hits": 489,
+      "content_hit_itemcf_miss": 81,
+      "kg_hit_itemcf_miss": 66,
+      "any_of_itemcf_content_kg (oracle, not achievable)": 581,
+      "Ada_ItemCF_Content_Raw": {
+        "hits": 471,
+        "gained_vs_itemcf": 1,
+        "lost_vs_itemcf": 1,
+        "captures_content_only_hits": 0
+      },
+      "Ada_ItemCF_Content_Processed": {
+        "hits": 475,
+        "gained_vs_itemcf": 4,
+        "lost_vs_itemcf": 0,
+        "captures_content_only_hits": 0
+      },
+      "Ada_ItemCF_Contentsep_Processed": {
+        "hits": 433,
+        "gained_vs_itemcf": 24,
+        "lost_vs_itemcf": 62,
+        "captures_content_only_hits": 15
+      },
+      "Fix_ItemCF_Content_Raw": {
+        "hits": 440,
+        "gained_vs_itemcf": 57,
+        "lost_vs_itemcf": 88,
+        "captures_content_only_hits": 27
+      },
+      "Fix_ItemCF_Content_Processed": {
+        "hits": 441,
+        "gained_vs_itemcf": 84,
+        "lost_vs_itemcf": 114,
+        "captures_content_only_hits": 51
+      },
+      "Ada_EASE_Content_Raw": {
+        "hits": 475,
+        "gained_vs_itemcf": 69,
+        "lost_vs_itemcf": 65,
+        "captures_content_only_hits": 10
+      },
+      "Ada_EASE_Content_Processed": {
+        "hits": 485,
+        "gained_vs_itemcf": 73,
+        "lost_vs_itemcf": 59,
+        "captures_content_only_hits": 10
+      },
+      "Ada_EASE_Contentsep_Processed": {
+        "hits": 435,
+        "gained_vs_itemcf": 52,
+        "lost_vs_itemcf": 88,
+        "captures_content_only_hits": 11
+      },
+      "Ada_ItemCF_KG_Raw": {
+        "hits": 455,
+        "gained_vs_itemcf": 24,
+        "lost_vs_itemcf": 40,
+        "captures_content_only_hits": 8
+      },
+      "Ada_ItemCF_KG_Processed": {
+        "hits": 451,
+        "gained_vs_itemcf": 25,
+        "lost_vs_itemcf": 45,
+        "captures_content_only_hits": 9
+      }
+    },
+    "head": {
+      "n": 1692,
+      "itemcf_hits": 465,
+      "content_processed_hits": 178,
+      "kg_ppr_processed_hits": 141,
+      "ease_hits": 488,
+      "content_hit_itemcf_miss": 67,
+      "kg_hit_itemcf_miss": 47,
+      "any_of_itemcf_content_kg (oracle, not achievable)": 548,
+      "Ada_ItemCF_Content_Raw": {
+        "hits": 466,
+        "gained_vs_itemcf": 1,
+        "lost_vs_itemcf": 0,
+        "captures_content_only_hits": 0
+      },
+      "Ada_ItemCF_Content_Processed": {
+        "hits": 469,
+        "gained_vs_itemcf": 4,
+        "lost_vs_itemcf": 0,
+        "captures_content_only_hits": 0
+      },
+      "Ada_ItemCF_Contentsep_Processed": {
+        "hits": 425,
+        "gained_vs_itemcf": 21,
+        "lost_vs_itemcf": 61,
+        "captures_content_only_hits": 12
+      },
+      "Fix_ItemCF_Content_Raw": {
+        "hits": 430,
+        "gained_vs_itemcf": 53,
+        "lost_vs_itemcf": 88,
+        "captures_content_only_hits": 27
+      },
+      "Fix_ItemCF_Content_Processed": {
+        "hits": 431,
+        "gained_vs_itemcf": 80,
+        "lost_vs_itemcf": 114,
+        "captures_content_only_hits": 49
+      },
+      "Ada_EASE_Content_Raw": {
+        "hits": 474,
+        "gained_vs_itemcf": 69,
+        "lost_vs_itemcf": 60,
+        "captures_content_only_hits": 10
+      },
+      "Ada_EASE_Content_Processed": {
+        "hits": 484,
+        "gained_vs_itemcf": 73,
+        "lost_vs_itemcf": 54,
+        "captures_content_only_hits": 10
+      },
+      "Ada_EASE_Contentsep_Processed": {
+        "hits": 429,
+        "gained_vs_itemcf": 50,
+        "lost_vs_itemcf": 86,
+        "captures_content_only_hits": 10
+      },
+      "Ada_ItemCF_KG_Raw": {
+        "hits": 447,
+        "gained_vs_itemcf": 21,
+        "lost_vs_itemcf": 39,
+        "captures_content_only_hits": 7
+      },
+      "Ada_ItemCF_KG_Processed": {
+        "hits": 442,
+        "gained_vs_itemcf": 21,
+        "lost_vs_itemcf": 44,
+        "captures_content_only_hits": 8
+      }
+    },
+    "tail": {
+      "n": 575,
+      "itemcf_hits": 6,
+      "content_processed_hits": 19,
+      "kg_ppr_processed_hits": 23,
+      "ease_hits": 1,
+      "content_hit_itemcf_miss": 14,
+      "kg_hit_itemcf_miss": 19,
+      "any_of_itemcf_content_kg (oracle, not achievable)": 33,
+      "Ada_ItemCF_Content_Raw": {
+        "hits": 5,
+        "gained_vs_itemcf": 0,
+        "lost_vs_itemcf": 1,
+        "captures_content_only_hits": 0
+      },
+      "Ada_ItemCF_Content_Processed": {
+        "hits": 6,
+        "gained_vs_itemcf": 0,
+        "lost_vs_itemcf": 0,
+        "captures_content_only_hits": 0
+      },
+      "Ada_ItemCF_Contentsep_Processed": {
+        "hits": 8,
+        "gained_vs_itemcf": 3,
+        "lost_vs_itemcf": 1,
+        "captures_content_only_hits": 3
+      },
+      "Fix_ItemCF_Content_Raw": {
+        "hits": 10,
+        "gained_vs_itemcf": 4,
+        "lost_vs_itemcf": 0,
+        "captures_content_only_hits": 0
+      },
+      "Fix_ItemCF_Content_Processed": {
+        "hits": 10,
+        "gained_vs_itemcf": 4,
+        "lost_vs_itemcf": 0,
+        "captures_content_only_hits": 2
+      },
+      "Ada_EASE_Content_Raw": {
+        "hits": 1,
+        "gained_vs_itemcf": 0,
+        "lost_vs_itemcf": 5,
+        "captures_content_only_hits": 0
+      },
+      "Ada_EASE_Content_Processed": {
+        "hits": 1,
+        "gained_vs_itemcf": 0,
+        "lost_vs_itemcf": 5,
+        "captures_content_only_hits": 0
+      },
+      "Ada_EASE_Contentsep_Processed": {
+        "hits": 6,
+        "gained_vs_itemcf": 2,
+        "lost_vs_itemcf": 2,
+        "captures_content_only_hits": 1
+      },
+      "Ada_ItemCF_KG_Raw": {
+        "hits": 8,
+        "gained_vs_itemcf": 3,
+        "lost_vs_itemcf": 1,
+        "captures_content_only_hits": 1
+      },
+      "Ada_ItemCF_KG_Processed": {
+        "hits": 9,
+        "gained_vs_itemcf": 4,
+        "lost_vs_itemcf": 1,
+        "captures_content_only_hits": 1
+      }
+    }
+  }
+}
