@@ -1,0 +1,37 @@
+model,variant,group,setting,split,n,HR@10,NDCG@10,MRR,NDCG@10_head,NDCG@10_tail,HR@10_tail,tail_hits,Coverage@10,TailShare@10
+B0_MostPop,,reference,log(1+HistoryLikes),A,2268,0.105820,0.049670,0.049565,0.066658,0.000000,0.000000,0,0.019759,0.000000
+B0_MostPop,,reference,log(1+HistoryLikes),B,2267,0.119541,0.055468,0.052338,0.074318,0.000000,0.000000,0,0.019759,0.000000
+B0_MostPop,,reference,log(1+HistoryLikes),all,4535,0.112679,0.052568,0.050951,0.070490,0.000000,0.000000,0,0.019759,0.000000
+B1_ItemCF,,reference,"item-based CF, mean cosine to liked wines",A,2268,0.192240,0.098148,0.087753,0.127599,0.012035,0.020761,12,0.646542,0.052734
+B1_ItemCF,,reference,"item-based CF, mean cosine to liked wines",B,2267,0.207764,0.103420,0.089749,0.137369,0.003523,0.010435,6,0.647640,0.051875
+B1_ItemCF,,reference,"item-based CF, mean cosine to liked wines",all,4535,0.200000,0.100783,0.088751,0.132487,0.007790,0.015611,18,0.776070,0.052304
+Content_Raw,raw,reference,"content cosine, raw features",A,2268,0.078924,0.039370,0.037108,0.047659,0.015132,0.036332,21,0.695939,0.455908
+Content_Raw,raw,reference,"content cosine, raw features",B,2267,0.072342,0.037982,0.037883,0.046369,0.013300,0.027826,16,0.693743,0.449581
+Content_Raw,raw,reference,"content cosine, raw features",all,4535,0.075634,0.038676,0.037495,0.047014,0.014218,0.032090,37,0.757409,0.452745
+Content_Processed,processed,reference,"content cosine, processed features (default weights)",A,2268,0.091270,0.048182,0.045288,0.055550,0.026640,0.055363,32,0.736553,0.473280
+Content_Processed,processed,reference,"content cosine, processed features (default weights)",B,2267,0.086899,0.046651,0.045269,0.056767,0.016883,0.033043,19,0.751921,0.464667
+Content_Processed,processed,reference,"content cosine, processed features (default weights)",all,4535,0.089085,0.047417,0.045278,0.056159,0.021774,0.044232,51,0.809001,0.468975
+M0_Hybrid_Raw,raw,reference,alpha/beta/gamma=0.2/0.6/0.2 (common),A,2268,0.192240,0.100288,0.090164,0.130779,0.011136,0.019031,11,0.479693,0.023765
+M0_Hybrid_Raw,raw,reference,alpha/beta/gamma=0.2/0.6/0.2 (common),B,2267,0.203352,0.101789,0.088993,0.135442,0.002762,0.006957,4,0.424808,0.022364
+M0_Hybrid_Raw,raw,reference,alpha/beta/gamma=0.2/0.6/0.2 (common),all,4535,0.197795,0.101039,0.089578,0.133112,0.006960,0.013010,15,0.579583,0.023065
+M1_Hybrid_Processed,processed,reference,alpha/beta/gamma=0.2/0.6/0.2 (common),A,2268,0.194004,0.100548,0.090044,0.130951,0.011653,0.017301,10,0.482986,0.028395
+M1_Hybrid_Processed,processed,reference,alpha/beta/gamma=0.2/0.6/0.2 (common),B,2267,0.205558,0.104184,0.091617,0.138140,0.004264,0.010435,6,0.456641,0.027349
+M1_Hybrid_Processed,processed,reference,alpha/beta/gamma=0.2/0.6/0.2 (common),all,4535,0.199779,0.102365,0.090830,0.134548,0.007968,0.013877,16,0.596048,0.027872
+EASE,,reference,lambda=300,A,2268,0.206790,0.105249,0.091396,0.140425,0.002399,0.005190,3,0.222832,0.003483
+EASE,,reference,lambda=300,B,2267,0.215704,0.107812,0.092297,0.144239,0.000619,0.001739,1,0.208562,0.003088
+EASE,,reference,lambda=300,all,4535,0.211246,0.106530,0.091846,0.142333,0.001512,0.003469,4,0.244786,0.003286
+FE_EASE_Raw,raw,strict_controlled_primary,"rho=3, lambda=300 (common, from raw; Gate 3 rule)",A,2268,0.185626,0.094561,0.081802,0.121038,0.017147,0.034602,20,0.869374,0.193078
+FE_EASE_Raw,raw,strict_controlled_primary,"rho=3, lambda=300 (common, from raw; Gate 3 rule)",B,2267,0.195854,0.097534,0.082360,0.124886,0.017049,0.038261,22,0.867179,0.186017
+FE_EASE_Raw,raw,strict_controlled_primary,"rho=3, lambda=300 (common, from raw; Gate 3 rule)",all,4535,0.190739,0.096047,0.082081,0.122963,0.017098,0.036427,42,0.928650,0.189548
+FE_EASE_Processed,processed,strict_controlled_primary,"rho=3, lambda=300 (common, from raw; Gate 3 rule)",A,2268,0.153880,0.075253,0.067702,0.093347,0.022346,0.050173,29,0.869374,0.310450
+FE_EASE_Processed,processed,strict_controlled_primary,"rho=3, lambda=300 (common, from raw; Gate 3 rule)",B,2267,0.166299,0.079229,0.069058,0.099951,0.018250,0.036522,21,0.855104,0.300485
+FE_EASE_Processed,processed,strict_controlled_primary,"rho=3, lambda=300 (common, from raw; Gate 3 rule)",all,4535,0.160088,0.077240,0.068380,0.096651,0.020304,0.043365,50,0.902305,0.305469
+FE_EASEmax_Raw,raw,strict_controlled_secondary,"rho=0.3, lambda=300 (common, from raw; max overall NDCG@10)",A,2268,0.205908,0.107159,0.093818,0.140844,0.008667,0.017301,10,0.464325,0.024691
+FE_EASEmax_Raw,raw,strict_controlled_secondary,"rho=0.3, lambda=300 (common, from raw; max overall NDCG@10)",B,2267,0.213939,0.108326,0.093357,0.143224,0.005635,0.015652,9,0.447859,0.024702
+FE_EASEmax_Raw,raw,strict_controlled_secondary,"rho=0.3, lambda=300 (common, from raw; max overall NDCG@10)",all,4535,0.209923,0.107742,0.093588,0.142035,0.007155,0.016479,19,0.576290,0.024697
+FE_EASEmax_Processed,processed,strict_controlled_secondary,"rho=0.3, lambda=300 (common, from raw; max overall NDCG@10)",A,2268,0.211199,0.108183,0.093373,0.141373,0.011140,0.022491,13,0.513721,0.038977
+FE_EASEmax_Processed,processed,strict_controlled_secondary,"rho=0.3, lambda=300 (common, from raw; max overall NDCG@10)",B,2267,0.213939,0.107990,0.092921,0.142469,0.006530,0.015652,9,0.503842,0.037009
+FE_EASEmax_Processed,processed,strict_controlled_secondary,"rho=0.3, lambda=300 (common, from raw; max overall NDCG@10)",all,4535,0.212569,0.108086,0.093147,0.141921,0.008841,0.019081,22,0.620198,0.037993
+FE_EASEsep_Processed,processed,separately_tuned,"rho=1, lambda=300 (processed's own, primary rule)",A,2268,0.188272,0.095941,0.084106,0.123130,0.016444,0.034602,20,0.783754,0.151764
+FE_EASEsep_Processed,processed,separately_tuned,"rho=1, lambda=300 (processed's own, primary rule)",B,2267,0.197177,0.098771,0.085390,0.127979,0.012821,0.024348,14,0.787047,0.145214
+FE_EASEsep_Processed,processed,separately_tuned,"rho=1, lambda=300 (processed's own, primary rule)",all,4535,0.192723,0.097356,0.084748,0.125556,0.014637,0.029488,34,0.847420,0.148490

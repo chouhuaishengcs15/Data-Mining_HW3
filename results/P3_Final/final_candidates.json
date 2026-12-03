@@ -1,0 +1,294 @@
+{
+  "status": "CANDIDATES ONLY. The formal main method and the final configuration are NOT locked; they are chosen by Peter and the team, not by this file.",
+  "provisional_main_method": "ItemCF (as stated by Peter; not locked)",
+  "api": "model/p3/recommend.py: recommend.build(name).recommend(history, candidates)",
+  "tie_break": "WineID ascending (PROVISIONAL, pending P4)",
+  "models": {
+    "MostPop": {
+      "result_table_name": "B0_MostPop",
+      "kind": "pop",
+      "features": null,
+      "setting": "log(1 + HistoryLikes)",
+      "setting_frozen_in": "none (no hyperparameter)",
+      "hyperparameters_selected_on": "not applicable",
+      "validation_B": {
+        "HR@10": 0.119541,
+        "NDCG@10": 0.055468,
+        "MRR": 0.052338,
+        "NDCG@10_head": 0.074318,
+        "NDCG@10_tail": 0.0,
+        "Coverage@10": 0.019759,
+        "TailShare@10": 0.0
+      },
+      "validation_A": {
+        "HR@10": 0.10582,
+        "NDCG@10": 0.04967,
+        "MRR": 0.049565,
+        "NDCG@10_head": 0.066658,
+        "NDCG@10_tail": 0.0,
+        "Coverage@10": 0.019759,
+        "TailShare@10": 0.0
+      }
+    },
+    "ItemCF": {
+      "result_table_name": "B1_ItemCF",
+      "kind": "itemcf",
+      "features": null,
+      "setting": "item-item cosine on binary likes, mean over the liked wines",
+      "setting_frozen_in": "none (no hyperparameter)",
+      "hyperparameters_selected_on": "not applicable",
+      "validation_B": {
+        "HR@10": 0.207764,
+        "NDCG@10": 0.10342,
+        "MRR": 0.089749,
+        "NDCG@10_head": 0.137369,
+        "NDCG@10_tail": 0.003523,
+        "Coverage@10": 0.64764,
+        "TailShare@10": 0.051875
+      },
+      "validation_A": {
+        "HR@10": 0.19224,
+        "NDCG@10": 0.098148,
+        "MRR": 0.087753,
+        "NDCG@10_head": 0.127599,
+        "NDCG@10_tail": 0.012035,
+        "Coverage@10": 0.646542,
+        "TailShare@10": 0.052734
+      }
+    },
+    "Content_Raw": {
+      "result_table_name": "Content_Raw",
+      "kind": "content",
+      "features": "raw",
+      "setting": "cosine(user profile, wine), P2 raw features",
+      "setting_frozen_in": "none (P2 raw features)",
+      "hyperparameters_selected_on": "not applicable",
+      "validation_B": {
+        "HR@10": 0.072342,
+        "NDCG@10": 0.037982,
+        "MRR": 0.037883,
+        "NDCG@10_head": 0.046369,
+        "NDCG@10_tail": 0.0133,
+        "Coverage@10": 0.693743,
+        "TailShare@10": 0.449581
+      },
+      "validation_A": {
+        "HR@10": 0.078924,
+        "NDCG@10": 0.03937,
+        "MRR": 0.037108,
+        "NDCG@10_head": 0.047659,
+        "NDCG@10_tail": 0.015132,
+        "Coverage@10": 0.695939,
+        "TailShare@10": 0.455908
+      }
+    },
+    "Content_Processed": {
+      "result_table_name": "Content_Processed",
+      "kind": "content",
+      "features": "processed",
+      "setting": "cosine(user profile, wine), P2 processed features",
+      "setting_frozen_in": "none (P2 processed features, default field weights)",
+      "hyperparameters_selected_on": "not applicable",
+      "validation_B": {
+        "HR@10": 0.086899,
+        "NDCG@10": 0.046651,
+        "MRR": 0.045269,
+        "NDCG@10_head": 0.056767,
+        "NDCG@10_tail": 0.016883,
+        "Coverage@10": 0.751921,
+        "TailShare@10": 0.464667
+      },
+      "validation_A": {
+        "HR@10": 0.09127,
+        "NDCG@10": 0.048182,
+        "MRR": 0.045288,
+        "NDCG@10_head": 0.05555,
+        "NDCG@10_tail": 0.02664,
+        "Coverage@10": 0.736553,
+        "TailShare@10": 0.47328
+      }
+    },
+    "FixedHybrid_Raw": {
+      "result_table_name": "M0_Hybrid_Raw",
+      "kind": "hybrid",
+      "features": "raw",
+      "setting": "alpha/beta/gamma = 0.2/0.6/0.2, P2 raw features, per-question min-max",
+      "setting_frozen_in": "results/P3/candidate_config.json",
+      "hyperparameters_selected_on": "Validation A",
+      "validation_B": {
+        "HR@10": 0.203352,
+        "NDCG@10": 0.101789,
+        "MRR": 0.088993,
+        "NDCG@10_head": 0.135442,
+        "NDCG@10_tail": 0.002762,
+        "Coverage@10": 0.424808,
+        "TailShare@10": 0.022364
+      },
+      "validation_A": {
+        "HR@10": 0.19224,
+        "NDCG@10": 0.100288,
+        "MRR": 0.090164,
+        "NDCG@10_head": 0.130779,
+        "NDCG@10_tail": 0.011136,
+        "Coverage@10": 0.479693,
+        "TailShare@10": 0.023765
+      }
+    },
+    "FixedHybrid_Processed": {
+      "result_table_name": "M1_Hybrid_Processed",
+      "kind": "hybrid",
+      "features": "processed",
+      "setting": "alpha/beta/gamma = 0.2/0.6/0.2, P2 processed features, per-question min-max",
+      "setting_frozen_in": "results/P3/candidate_config.json",
+      "hyperparameters_selected_on": "Validation A",
+      "validation_B": {
+        "HR@10": 0.205558,
+        "NDCG@10": 0.104184,
+        "MRR": 0.091617,
+        "NDCG@10_head": 0.13814,
+        "NDCG@10_tail": 0.004264,
+        "Coverage@10": 0.456641,
+        "TailShare@10": 0.027349
+      },
+      "validation_A": {
+        "HR@10": 0.194004,
+        "NDCG@10": 0.100548,
+        "MRR": 0.090044,
+        "NDCG@10_head": 0.130951,
+        "NDCG@10_tail": 0.011653,
+        "Coverage@10": 0.482986,
+        "TailShare@10": 0.028395
+      }
+    },
+    "EASE": {
+      "result_table_name": "EASE",
+      "kind": "ease",
+      "features": null,
+      "setting": "lambda = 300",
+      "setting_frozen_in": "results/P3_L2/candidate_config.json",
+      "hyperparameters_selected_on": "Validation A",
+      "validation_B": {
+        "HR@10": 0.215704,
+        "NDCG@10": 0.107812,
+        "MRR": 0.092297,
+        "NDCG@10_head": 0.144239,
+        "NDCG@10_tail": 0.000619,
+        "Coverage@10": 0.208562,
+        "TailShare@10": 0.003088
+      },
+      "validation_A": {
+        "HR@10": 0.20679,
+        "NDCG@10": 0.105249,
+        "MRR": 0.091396,
+        "NDCG@10_head": 0.140425,
+        "NDCG@10_tail": 0.002399,
+        "Coverage@10": 0.222832,
+        "TailShare@10": 0.003483
+      }
+    },
+    "FE_EASE_Raw": {
+      "result_table_name": "FE_EASE_Raw",
+      "kind": "fease_primary",
+      "features": "raw",
+      "setting": "rho = 3, lambda = 300, P2 raw features",
+      "setting_frozen_in": "results/P3_L2D/candidate_config.json (primary rule)",
+      "hyperparameters_selected_on": "Validation A",
+      "validation_B": {
+        "HR@10": 0.195854,
+        "NDCG@10": 0.097534,
+        "MRR": 0.08236,
+        "NDCG@10_head": 0.124886,
+        "NDCG@10_tail": 0.017049,
+        "Coverage@10": 0.867179,
+        "TailShare@10": 0.186017
+      },
+      "validation_A": {
+        "HR@10": 0.185626,
+        "NDCG@10": 0.094561,
+        "MRR": 0.081802,
+        "NDCG@10_head": 0.121038,
+        "NDCG@10_tail": 0.017147,
+        "Coverage@10": 0.869374,
+        "TailShare@10": 0.193078
+      }
+    },
+    "FE_EASE_Processed": {
+      "result_table_name": "FE_EASE_Processed",
+      "kind": "fease_primary",
+      "features": "processed",
+      "setting": "rho = 3, lambda = 300, P2 processed features",
+      "setting_frozen_in": "results/P3_L2D/candidate_config.json (primary rule)",
+      "hyperparameters_selected_on": "Validation A",
+      "validation_B": {
+        "HR@10": 0.166299,
+        "NDCG@10": 0.079229,
+        "MRR": 0.069058,
+        "NDCG@10_head": 0.099951,
+        "NDCG@10_tail": 0.01825,
+        "Coverage@10": 0.855104,
+        "TailShare@10": 0.300485
+      },
+      "validation_A": {
+        "HR@10": 0.15388,
+        "NDCG@10": 0.075253,
+        "MRR": 0.067702,
+        "NDCG@10_head": 0.093347,
+        "NDCG@10_tail": 0.022346,
+        "Coverage@10": 0.869374,
+        "TailShare@10": 0.31045
+      }
+    },
+    "FE_EASEmax_Raw": {
+      "result_table_name": "FE_EASEmax_Raw",
+      "kind": "fease_secondary",
+      "features": "raw",
+      "setting": "rho = 0.3, lambda = 300, P2 raw features",
+      "setting_frozen_in": "results/P3_L2D/candidate_config.json (secondary rule)",
+      "hyperparameters_selected_on": "Validation A",
+      "validation_B": {
+        "HR@10": 0.213939,
+        "NDCG@10": 0.108326,
+        "MRR": 0.093357,
+        "NDCG@10_head": 0.143224,
+        "NDCG@10_tail": 0.005635,
+        "Coverage@10": 0.447859,
+        "TailShare@10": 0.024702
+      },
+      "validation_A": {
+        "HR@10": 0.205908,
+        "NDCG@10": 0.107159,
+        "MRR": 0.093818,
+        "NDCG@10_head": 0.140844,
+        "NDCG@10_tail": 0.008667,
+        "Coverage@10": 0.464325,
+        "TailShare@10": 0.024691
+      }
+    },
+    "FE_EASEmax_Processed": {
+      "result_table_name": "FE_EASEmax_Processed",
+      "kind": "fease_secondary",
+      "features": "processed",
+      "setting": "rho = 0.3, lambda = 300, P2 processed features",
+      "setting_frozen_in": "results/P3_L2D/candidate_config.json (secondary rule)",
+      "hyperparameters_selected_on": "Validation A",
+      "validation_B": {
+        "HR@10": 0.213939,
+        "NDCG@10": 0.10799,
+        "MRR": 0.092921,
+        "NDCG@10_head": 0.142469,
+        "NDCG@10_tail": 0.00653,
+        "Coverage@10": 0.503842,
+        "TailShare@10": 0.037009
+      },
+      "validation_A": {
+        "HR@10": 0.211199,
+        "NDCG@10": 0.108183,
+        "MRR": 0.093373,
+        "NDCG@10_head": 0.141373,
+        "NDCG@10_tail": 0.01114,
+        "Coverage@10": 0.513721,
+        "TailShare@10": 0.038977
+      }
+    }
+  }
+}

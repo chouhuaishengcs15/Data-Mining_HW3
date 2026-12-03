@@ -6,6 +6,9 @@ Validation B 已被 P2 用過，**不是獨立測試集**。
 後續：L2-A Multi-representation Benchmark（EASE、KG-PPR、Text embedding）見 [`README_L2.md`](README_L2.md)，結果在 `results/P3_L2/`。
 L2-B Interaction-aware Adaptive Hybrid 見 [`README_L2B.md`](README_L2B.md)，結果在 `results/P3_L2B/`。
 L2-C Learnable Hybrid（LightFM）與 Strong CF（Item-KNN、RP3beta、SLIM）見 [`README_L2C.md`](README_L2C.md)，結果在 `results/P3_L2C/`。
+L2-D Feature-enhanced EASE 見 [`README_L2D.md`](README_L2D.md)，結果在 `results/P3_L2D/`。
+
+**交接與總整理**：[`P3_HANDOFF.md`](P3_HANDOFF.md)（給 P4／P5 的 API、排名格式、指標定義、正式測試流程）、`P3_Final.ipynb`（最終展示）、`results/P3_Final/`（全部模型總表、raw vs processed、成本、稽核）。
 
 ## 方法
 

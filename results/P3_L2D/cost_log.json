@@ -1,0 +1,63 @@
+{
+  "note": "Wall time, one machine, CPU only. Compared with EASE the only extra offline work is X X^T (1,007 x 1,007).",
+  "feature_preprocessing_seconds": {
+    "p2_features_load": {
+      "raw": 0.03276106499998832,
+      "processed": 0.028625642999998036,
+      "processed_tuned": 0.05219258299996454
+    },
+    "feature_gram_XXt": {
+      "raw": 0.011332208999988325,
+      "processed": 0.008692157000041334
+    }
+  },
+  "model_build_seconds": {
+    "gram_RtR": 0.00479898100002174,
+    "cholesky_solve_per_setting": {
+      "none_0": 0.048987279000016315,
+      "raw_0.03": 0.039984468000000106,
+      "raw_0.1": 0.0376657269999896,
+      "raw_0.3": 0.03742330500000435,
+      "raw_1": 0.03659108700003344,
+      "raw_3": 0.031032497000012427,
+      "raw_10": 0.046236238999995294,
+      "processed_0.03": 0.03429240500003061,
+      "processed_0.1": 0.038026250999962485,
+      "processed_0.3": 0.033740846999990026,
+      "processed_1": 0.20121454299999186,
+      "processed_3": 0.11936863300002187,
+      "processed_10": 0.058427434999998695
+    }
+  },
+  "training_seconds": 0,
+  "search_validation_A": {
+    "tuning_seconds": 6.185231591000047,
+    "settings": 14
+  },
+  "online_inference_single_question": {
+    "EASE": {
+      "latency_ms_mean": 0.054149582359058424,
+      "latency_ms_p95": 0.07618420001449522
+    },
+    "FE_EASE_Processed": {
+      "latency_ms_mean": 0.05394308511595056,
+      "latency_ms_p95": 0.07483439998736686
+    },
+    "FE_EASEmax_Processed": {
+      "latency_ms_mean": 0.05290219603111817,
+      "latency_ms_p95": 0.07329320003464092
+    }
+  },
+  "money_usd": 0,
+  "llm_tokens": 0,
+  "gpu": "none",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "note": "P2 pins pandas==3.1.1 (EDA/requirements.txt); this run used the versions listed here."
+  }
+}

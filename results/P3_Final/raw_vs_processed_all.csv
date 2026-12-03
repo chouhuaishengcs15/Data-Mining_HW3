@@ -1,0 +1,14 @@
+round,model,raw_model,processed_model,strict_controlled,NDCG@10_raw_B,NDCG@10_processed_B,diff_B,ci95_low_B,ci95_high_B,tail_diff_B,tail_ci95_low_B,tail_ci95_high_B,diff_A,ci95_low_A,ci95_high_A,B_ci_excludes_0,same_sign_on_A_and_B
+L1 Gate 1,Feature content (cosine),Content_Raw,Content_Processed,True,0.037982,0.046651,0.008669,0.002197,0.014845,0.003582,-0.004810,0.011576,0.008813,0.002207,0.015477,True,True
+L1 Gate 1,Fixed hybrid: content + item-CF + popularity,M0_Hybrid_Raw,M1_Hybrid_Processed,True,0.101789,0.104184,0.002394,-0.001518,0.006328,0.001502,0.000203,0.003286,0.000260,-0.003718,0.004223,False,True
+L2-A Gate 2,KG-PPR,KGPPR_Raw,KGPPR_Processed,True,0.036269,0.035516,-0.000752,-0.002772,0.001294,-0.000891,-0.005378,0.003286,-0.002166,-0.004256,-0.000067,False,True
+L2-A Gate 2,Text embedding (e5-small-v2),Text_Raw,Text_Processed,True,0.037260,0.036777,-0.000483,-0.002876,0.001955,0.001048,-0.000848,0.003294,-0.001208,-0.003454,0.001153,False,True
+L2-A Gate 2,Fixed hybrid with KG-PPR in the content slot,HybKG_Raw,HybKG_Processed,True,0.104174,0.104002,-0.000172,-0.001374,0.001092,0.000107,0.000000,0.000291,-0.001489,-0.003251,0.000126,False,True
+L2-A Gate 2,Fixed hybrid with text embedding in the content slot,HybText_Raw,HybText_Processed,True,0.100748,0.100663,-0.000085,-0.001665,0.001443,0.000000,0.000000,0.000000,-0.000839,-0.002486,0.000733,False,True
+L2-B Gate 3,Fixed two-branch: item-CF + content,Fix_ItemCF_Content_Raw,Fix_ItemCF_Content_Processed,True,0.098244,0.097503,-0.000741,-0.006207,0.004726,0.000837,-0.002527,0.004210,-0.002007,-0.007071,0.002824,False,True
+L2-B Gate 3,Adaptive: item-CF + content,Ada_ItemCF_Content_Raw,Ada_ItemCF_Content_Processed,True,0.103926,0.104818,0.000892,0.000345,0.001547,0.000563,0.000000,0.001651,0.000196,-0.000595,0.001039,True,True
+L2-B Gate 3,Adaptive: EASE + content,Ada_EASE_Content_Raw,Ada_EASE_Content_Processed,True,0.105822,0.107282,0.001460,0.000716,0.002351,0.000040,0.000000,0.000119,0.000886,0.000053,0.001758,True,True
+L2-B Gate 3,Adaptive: item-CF + KG-PPR,Ada_ItemCF_KG_Raw,Ada_ItemCF_KG_Processed,True,0.102053,0.101848,-0.000205,-0.001452,0.001117,0.000506,-0.000244,0.001699,-0.000574,-0.001540,0.000391,False,True
+L2-C Gate 4,LightFM (identity + metadata),LF1,LF2,True,0.091871,0.094705,0.002835,-0.002122,0.007807,0.001348,0.000051,0.002793,-0.004008,-0.008507,0.000365,False,False
+L2-D Gate 5,"Feature-enhanced EASE, rho = 0.3",FE_EASEmax_Raw,FE_EASEmax_Processed,True,0.108326,0.107990,-0.000337,-0.002710,0.002002,0.000895,-0.001824,0.003482,0.001025,-0.001389,0.003506,False,False
+L2-D Gate 5,"Feature-enhanced EASE, rho = 3",FE_EASE_Raw,FE_EASE_Processed,True,0.097534,0.079229,-0.018305,-0.023197,-0.013389,0.001202,-0.004654,0.006811,-0.019308,-0.024387,-0.014505,True,True

@@ -1,0 +1,162 @@
+{
+  "name": "P3 L2-D feature-enhanced EASE (CEASE-style, FEASE-inspired adaptation; not a FEASE reproduction)",
+  "iteration": "L2-D (exploratory; Validation A and B have both been used in five earlier rounds)",
+  "objective": "||R - RB||^2 + eta ||X^T - X^T B||^2 + lambda ||B||^2, diag(B) = 0",
+  "closed_form": "G = R^T R + eta X X^T + lambda I; P = G^-1; B[i,j] = -P[i,j]/P[j,j]; B[j,j] = 0; score = r_u B",
+  "lambda": 300,
+  "lambda_source": "Gate 2 EASE, not re-tuned",
+  "scale_rule": "eta = rho * mean(diag(R^T R)) / mean(diag(X X^T)); same rule and same rho for raw and processed",
+  "scale_values": {
+    "mean_diag_RtR": 57.29493545183714,
+    "mean_diag_XXt_raw": 0.9999999947116427,
+    "mean_diag_XXt_processed": 1.0000000009140764,
+    "mean_offdiag_XXt_raw": 0.2084481282729221,
+    "mean_offdiag_XXt_processed": 0.03751826119968427
+  },
+  "rho_grid_planned": [
+    0.0,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0
+  ],
+  "rho_grid_used": [
+    0.0,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0
+  ],
+  "scale_correction": {
+    "rule": "extend the grid once by RHO_EXTENSION if a selected rho is the largest planned value",
+    "applied": false,
+    "extension": []
+  },
+  "criteria": {
+    "reference": "B1_ItemCF on the same split",
+    "delta_overall_ndcg": 0.005,
+    "epsilon_tail_ndcg": 0.005,
+    "fixed_before_results": true
+  },
+  "criteria_note": "Gate 3 thresholds, unchanged; reference is item-CF on the same split",
+  "selection_split": "Validation A (odd question ids), n=2268",
+  "primary_rule": "rho > 0 with overall NDCG@10 >= item-CF - delta; highest tail NDCG@10; ties -> overall -> smaller rho",
+  "secondary_rule": "rho > 0 with the highest overall NDCG@10; ties -> HR@10 -> MRR -> smaller rho",
+  "common_selected_on": "RAW variant",
+  "primary_common": {
+    "rho": 3.0,
+    "eta": 171.8848072644997,
+    "A_overall_NDCG@10": 0.09456111147768358,
+    "A_tail_NDCG@10": 0.01714720065848501,
+    "A_overall_diff_vs_itemcf": -0.003586477879417335,
+    "A_tail_gain_vs_itemcf": 0.005111962873685472,
+    "A_meets_tail_target": true
+  },
+  "secondary_common": {
+    "rho": 0.3,
+    "eta": 17.188480726449967,
+    "A_overall_NDCG@10": 0.10715850554730257,
+    "A_tail_NDCG@10": 0.008666718944501215,
+    "A_overall_diff_vs_itemcf": 0.009010916190201654,
+    "A_tail_gain_vs_itemcf": -0.003368518840298323,
+    "A_meets_tail_target": false
+  },
+  "separately_tuned_processed": {
+    "primary": {
+      "rho": 1.0,
+      "eta": 57.294935399465196,
+      "A_overall_NDCG@10": 0.0959412262314361,
+      "A_tail_NDCG@10": 0.016444230453919125,
+      "A_overall_diff_vs_itemcf": -0.0022063631256648147,
+      "A_tail_gain_vs_itemcf": 0.004408992669119587,
+      "A_meets_tail_target": false
+    },
+    "secondary": {
+      "rho": 0.3,
+      "eta": 17.188480619839556,
+      "A_overall_NDCG@10": 0.1081832084427938,
+      "A_tail_NDCG@10": 0.0111398808269478,
+      "A_overall_diff_vs_itemcf": 0.010035619085692893,
+      "A_tail_gain_vs_itemcf": -0.0008953569578517388,
+      "A_meets_tail_target": false
+    }
+  },
+  "reference_on_A": {
+    "item_cf": {
+      "HR@10": 0.19223985890652556,
+      "NDCG@10": 0.09814758935710091,
+      "MRR": 0.08775321499288281,
+      "NDCG@10_head": 0.12759903267591166,
+      "NDCG@10_tail": 0.012035237784799539,
+      "HR@10_tail": 0.020761245674740483,
+      "Coverage@10": 0.6465422612513722,
+      "TailShare@10": 0.0527336860670194
+    },
+    "ease": {
+      "NDCG@10": 0.10524910266411439,
+      "NDCG@10_tail": 0.0023993993204749855,
+      "HR@10": 0.20679012345679013,
+      "Coverage@10": 0.22283205268935236
+    }
+  },
+  "tie_break": "WineID ascending (PROVISIONAL, pending P4)",
+  "k": 10,
+  "bootstrap": {
+    "n_boot": 2000,
+    "seed": 0
+  },
+  "inputs": {
+    "data/dataset/history.csv": {
+      "sha256_lf": "0863c1eaafe4d507ffb1f920e11ffc43b220c009bd98b738b8517eb20977f941"
+    },
+    "data/dataset/catalog.csv": {
+      "sha256_lf": "ffbc249b098790ac46fca99069ecfac704705f3301e870c29e2f31e5f88c1960"
+    },
+    "data/dataset/wines.csv": {
+      "sha256_lf": "1717551e3fe44664f6587d9f891b9391692eb0531d425c10b22f9179b2508e44"
+    },
+    "data/dataset/val_questions.jsonl": {
+      "sha256_lf": "d823d307db0086ee9cf793f011bd9a91b71fed678e7ecdcfc484529ea38b57d9"
+    },
+    "data/dataset/val_answers.jsonl": {
+      "sha256_lf": "d5595b1a530d2effbc3912162e3d8bc80a3cc40efa3362a088fb407eeadbf94d"
+    },
+    "EDA/processed/item_features_raw.npz": {
+      "sha256_bytes": "b9f46051e876de794378df517aea38caf5d968045b174a509bfb2b540edad838"
+    },
+    "EDA/processed/item_features_processed.npz": {
+      "sha256_bytes": "779910fbee4ae8837240edf84e1f91b3dde4cdf7d3c3fb3efed426fb7bfe6332"
+    },
+    "EDA/processed/kg_triples.tsv": {
+      "sha256_lf": "c5554912b96d7730e3af64408eeaf43e97bcb6b0c55523a5f47b5ad46f14551a"
+    },
+    "EDA/processed/wines_normalized.csv": {
+      "sha256_lf": "2462226f0846a03aedf188e1c8e4998d3514a944c4787e41390d172a0d97fa30"
+    },
+    "results/P3_L2/text/cards_raw.jsonl": {
+      "sha256": "663c1137c2b6667a35b730af9277e400ef85ec25f890a8c9641c74ebddaa0fc3"
+    },
+    "results/P3_L2/text/embeddings_raw.npy": {
+      "sha256_bytes": "7c715784a9f088c1cc320349ebd6bfa0223459fb1c85dca44f847ef42e38850f"
+    },
+    "results/P3_L2/text/cards_processed.jsonl": {
+      "sha256": "0aeba77f848bb20e70a792338cb56b35bd88e77d26e9abda79711a486cb7ef3b"
+    },
+    "results/P3_L2/text/embeddings_processed.npy": {
+      "sha256_bytes": "a9214c191a6bef74f45bc23e4bf86b4e1ee1858ffc798fe7c20910165954ad84"
+    },
+    "results/P3/candidate_config.json (Gate 1, frozen)": {
+      "sha256_bytes": "b543536ebaa25676aa4e9022e4ac92baa1ba977925dee84eb4665ee3456962d4"
+    },
+    "results/P3_L2/candidate_config.json (Gate 2, frozen)": {
+      "sha256_bytes": "2e5a3b5d880ca4e13af7390f97b14804cad064d182b76f7ab7f4cf635b5a8be7"
+    },
+    "results/P3_L2B/candidate_config.json (Gate 3, frozen)": {
+      "sha256_bytes": "92822626abee60423f265789eca5bbb74c8eb65b1baa52f62cb9f7b1299112c4"
+    }
+  }
+}

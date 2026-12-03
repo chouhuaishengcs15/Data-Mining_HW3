@@ -1,0 +1,14 @@
+model,feature_preprocessing_seconds,model_build_seconds,training_seconds,online_inference_ms_mean,online_inference_ms_p95,source,note
+MostPop,0.000000,0.000000,0.000000,0.025745,0.029456,results/P3_L2/cost_log.json,
+Item-CF,0.000000,0.098927,0.000000,0.058597,0.093955,results/P3_L2/cost_log.json,
+Feature content (P2 raw / processed),0.470000,0.011259,0.000000,0.768139,1.137359,EDA/processed/cost_log.json + results/P3_L2,
+Fixed hybrid (Gate 1),0.470000,0.110186,0.000000,0.861902,1.278438,results/P3_L2/cost_log.json,
+EASE,0.000000,0.033839,0.000000,0.057430,0.079916,results/P3_L2/cost_log.json,
+KG-PPR,0.470000,0.762032,0.000000,0.061980,0.088068,results/P3_L2/cost_log.json,
+Text embedding (e5-small-v2),19.876878,0.043228,0.000000,0.230630,0.329068,results/P3_L2/cost_log.json,"feature preprocessing includes encoding 1,007 cards on CPU (model download 129 MB)"
+Adaptive hybrid (L2-B),0.470000,0.110186,0.000000,1.201450,2.448779,results/P3_L2B/cost_log.json,
+Item-KNN (tuned),0.000000,0.021279,0.000000,0.058505,0.099078,results/P3_L2C/cost_log.json,
+RP3beta,0.000000,0.023595,0.000000,0.039650,0.067757,results/P3_L2C/cost_log.json,
+SLIM-ElasticNet,0.000000,0.000000,1.102625,0.032203,0.053298,results/P3_L2C/cost_log.json,"1,007 elastic-net regressions"
+LightFM LF2 (per seed),0.470000,0.000000,0.889291,0.049940,0.059239,results/P3_L2C/cost_log.json,iterative training; a new user needs retraining or fold-in
+Feature-enhanced EASE,0.478692,0.038540,0.000000,0.052902,0.073293,results/P3_L2D/cost_log.json,

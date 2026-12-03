@@ -57,8 +57,14 @@ class Bundle:
         return self.items[self.valid[i]]
 
 
-def load_bundle(split="val"):
-    if split != "val":
+def load_bundle(split="val", allow_test_questions=False):
+    """Questions + candidate masks. Only "val" by default.
+
+    allow_test_questions=True additionally permits split="test": it reads test QUESTIONS only (history and
+    exclude list). It exists for the final ranking export, which needs Peter's explicit approval; the test
+    ANSWERS stay blocked by guard.py in every case.
+    """
+    if split != "val" and not (split == "test" and allow_test_questions):
         raise PermissionError("This round is validation-only; the test split is locked until the next gate.")
     cat = load_catalog()
     items = cat["WineID"].to_numpy()
