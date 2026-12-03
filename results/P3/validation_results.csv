@@ -1,0 +1,43 @@
+model,group,setting,split,n,HR@10,NDCG@10,MRR,NDCG@10_head,NDCG@10_tail,Coverage@10,TailShare@10
+B0_MostPop,baseline,log(1+HistoryLikes),A,2268,0.105820,0.049670,0.049565,0.066658,0.000000,0.019759,0.000000
+B0_MostPop,baseline,log(1+HistoryLikes),B,2267,0.119541,0.055468,0.052338,0.074318,0.000000,0.019759,0.000000
+B0_MostPop,baseline,log(1+HistoryLikes),all,4535,0.112679,0.052568,0.050951,0.070490,0.000000,0.019759,0.000000
+B1_ItemCF,baseline,"item-based CF, mean cosine to liked wines",A,2268,0.192240,0.098148,0.087753,0.127599,0.012035,0.646542,0.052734
+B1_ItemCF,baseline,"item-based CF, mean cosine to liked wines",B,2267,0.207764,0.103420,0.089749,0.137369,0.003523,0.647640,0.051875
+B1_ItemCF,baseline,"item-based CF, mean cosine to liked wines",all,4535,0.200000,0.100783,0.088751,0.132487,0.007790,0.776070,0.052304
+Content_Raw,baseline,"content cosine, raw features",A,2268,0.078924,0.039370,0.037108,0.047659,0.015132,0.695939,0.455908
+Content_Raw,baseline,"content cosine, raw features",B,2267,0.072342,0.037982,0.037883,0.046369,0.013300,0.693743,0.449581
+Content_Raw,baseline,"content cosine, raw features",all,4535,0.075634,0.038676,0.037495,0.047014,0.014218,0.757409,0.452745
+Content_Processed,baseline,"content cosine, processed features (default weights)",A,2268,0.091270,0.048182,0.045288,0.055550,0.026640,0.736553,0.473280
+Content_Processed,baseline,"content cosine, processed features (default weights)",B,2267,0.086899,0.046651,0.045269,0.056767,0.016883,0.751921,0.464667
+Content_Processed,baseline,"content cosine, processed features (default weights)",all,4535,0.089085,0.047417,0.045278,0.056159,0.021774,0.809001,0.468975
+B2_ContentPop_Raw,baseline,"P2 formula, beta=1.0",A,2268,0.143739,0.074706,0.068782,0.100046,0.000616,0.178924,0.004101
+B2_ContentPop_Raw,baseline,"P2 formula, beta=1.0",B,2267,0.153948,0.077662,0.069526,0.103657,0.001168,0.174533,0.004764
+B2_ContentPop_Raw,baseline,"P2 formula, beta=1.0",all,4535,0.148842,0.076184,0.069154,0.101853,0.000891,0.193194,0.004432
+B2_ContentPop_Processed,baseline,"P2 formula, beta=1.5",A,2268,0.156966,0.082450,0.076368,0.110452,0.000577,0.165752,0.001587
+B2_ContentPop_Processed,baseline,"P2 formula, beta=1.5",B,2267,0.167181,0.083989,0.075508,0.112531,0.000000,0.170143,0.003000
+B2_ContentPop_Processed,baseline,"P2 formula, beta=1.5",all,4535,0.162073,0.083219,0.075938,0.111492,0.000289,0.181120,0.002293
+M0_Hybrid_Raw,strict_controlled,alpha/beta/gamma=0.2/0.6/0.2 (common),A,2268,0.192240,0.100288,0.090164,0.130779,0.011136,0.479693,0.023765
+M0_Hybrid_Raw,strict_controlled,alpha/beta/gamma=0.2/0.6/0.2 (common),B,2267,0.203352,0.101789,0.088993,0.135442,0.002762,0.424808,0.022364
+M0_Hybrid_Raw,strict_controlled,alpha/beta/gamma=0.2/0.6/0.2 (common),all,4535,0.197795,0.101039,0.089578,0.133112,0.006960,0.579583,0.023065
+M1_Hybrid_Processed,strict_controlled,alpha/beta/gamma=0.2/0.6/0.2 (common),A,2268,0.194004,0.100548,0.090044,0.130951,0.011653,0.482986,0.028395
+M1_Hybrid_Processed,strict_controlled,alpha/beta/gamma=0.2/0.6/0.2 (common),B,2267,0.205558,0.104184,0.091617,0.138140,0.004264,0.456641,0.027349
+M1_Hybrid_Processed,strict_controlled,alpha/beta/gamma=0.2/0.6/0.2 (common),all,4535,0.199779,0.102365,0.090830,0.134548,0.007968,0.596048,0.027872
+M0sep_Hybrid_Raw,separately_tuned,alpha/beta/gamma=0.2/0.6/0.2,A,2268,0.192240,0.100288,0.090164,0.130779,0.011136,0.479693,0.023765
+M0sep_Hybrid_Raw,separately_tuned,alpha/beta/gamma=0.2/0.6/0.2,B,2267,0.203352,0.101789,0.088993,0.135442,0.002762,0.424808,0.022364
+M0sep_Hybrid_Raw,separately_tuned,alpha/beta/gamma=0.2/0.6/0.2,all,4535,0.197795,0.101039,0.089578,0.133112,0.006960,0.579583,0.023065
+M1sep_Hybrid_Processed,separately_tuned,alpha/beta/gamma=0.2/0.4/0.4,A,2268,0.192240,0.100793,0.090821,0.132162,0.009076,0.265642,0.009303
+M1sep_Hybrid_Processed,separately_tuned,alpha/beta/gamma=0.2/0.4/0.4,B,2267,0.203352,0.102725,0.090197,0.136709,0.002722,0.229418,0.007102
+M1sep_Hybrid_Processed,separately_tuned,alpha/beta/gamma=0.2/0.4/0.4,all,4535,0.197795,0.101759,0.090509,0.134437,0.005907,0.291987,0.008203
+X_Content_ProcessedTuned,extra_p2_tuned_features,"content cosine, P2 field weights tuned on A",A,2268,0.092593,0.048173,0.044844,0.056581,0.023590,0.755214,0.496737
+X_Content_ProcessedTuned,extra_p2_tuned_features,"content cosine, P2 field weights tuned on A",B,2267,0.090428,0.048722,0.046754,0.058716,0.019314,0.796926,0.492148
+X_Content_ProcessedTuned,extra_p2_tuned_features,"content cosine, P2 field weights tuned on A",all,4535,0.091510,0.048448,0.045799,0.057649,0.021458,0.840834,0.494443
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,"P2 formula, beta=1.5",A,2268,0.167989,0.088446,0.080057,0.118312,0.001122,0.185510,0.002601
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,"P2 formula, beta=1.5",B,2267,0.176445,0.091431,0.082530,0.121699,0.002364,0.176729,0.002338
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,"P2 formula, beta=1.5",all,4535,0.172216,0.089938,0.081293,0.120006,0.001742,0.197585,0.002470
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,alpha/beta/gamma=0.2/0.6/0.2 (common),A,2268,0.194885,0.099948,0.088726,0.130147,0.011653,0.481888,0.029145
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,alpha/beta/gamma=0.2/0.6/0.2 (common),B,2267,0.203794,0.104513,0.092631,0.138438,0.004683,0.459934,0.027702
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,alpha/beta/gamma=0.2/0.6/0.2 (common),all,4535,0.199338,0.102230,0.090678,0.134295,0.008177,0.594951,0.028423
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,alpha/beta/gamma=0.2/0.6/0.2,A,2268,0.194885,0.099948,0.088726,0.130147,0.011653,0.481888,0.029145
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,alpha/beta/gamma=0.2/0.6/0.2,B,2267,0.203794,0.104513,0.092631,0.138438,0.004683,0.459934,0.027702
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,alpha/beta/gamma=0.2/0.6/0.2,all,4535,0.199338,0.102230,0.090678,0.134295,0.008177,0.594951,0.028423

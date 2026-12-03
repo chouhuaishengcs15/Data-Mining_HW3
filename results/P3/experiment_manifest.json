@@ -1,0 +1,88 @@
+{
+  "experiment": "P3-V1 fixed hybrid, validation only (Gate 1)",
+  "base_commit": "60182060ded18002a835ec512795b37f6040c42b",
+  "branch": "p3-hybrid-baseline",
+  "commands": [
+    "python model/p3/check_data_p3.py",
+    "python model/p3/reproduce_p2.py",
+    "python model/p3/run_validation.py --stage all",
+    "python -m pytest model/p3/tests -q"
+  ],
+  "answers_of_test_split_read": false,
+  "test_evaluation_run": false,
+  "splits": {
+    "A": "odd question ids, tuning",
+    "B": "even question ids, reporting (already used by P2)"
+  },
+  "frozen_config_sha256": "b543536ebaa25676aa4e9022e4ac92baa1ba977925dee84eb4665ee3456962d4",
+  "seed": 0,
+  "n_boot": 2000,
+  "inputs": {
+    "data/dataset/history.csv": {
+      "sha256_lf": "0863c1eaafe4d507ffb1f920e11ffc43b220c009bd98b738b8517eb20977f941"
+    },
+    "data/dataset/catalog.csv": {
+      "sha256_lf": "ffbc249b098790ac46fca99069ecfac704705f3301e870c29e2f31e5f88c1960"
+    },
+    "data/dataset/wines.csv": {
+      "sha256_lf": "1717551e3fe44664f6587d9f891b9391692eb0531d425c10b22f9179b2508e44"
+    },
+    "data/dataset/val_questions.jsonl": {
+      "sha256_lf": "d823d307db0086ee9cf793f011bd9a91b71fed678e7ecdcfc484529ea38b57d9"
+    },
+    "data/dataset/val_answers.jsonl": {
+      "sha256_lf": "d5595b1a530d2effbc3912162e3d8bc80a3cc40efa3362a088fb407eeadbf94d"
+    },
+    "EDA/processed/item_features_raw.npz": {
+      "sha256_bytes": "b9f46051e876de794378df517aea38caf5d968045b174a509bfb2b540edad838"
+    },
+    "EDA/processed/item_features_processed.npz": {
+      "sha256_bytes": "779910fbee4ae8837240edf84e1f91b3dde4cdf7d3c3fb3efed426fb7bfe6332"
+    }
+  },
+  "inputs_note": "sha256_lf = text with CRLF folded to LF; equals the committed git blob and data/dataset/SHA256SUMS. The working tree has CRLF line endings. Test answers are not hashed because they are not opened.",
+  "item_similarity_cache": {
+    "path": "results/P3/cache/item_similarity.npz (not committed)",
+    "key": "b77f7d057c2fdfc3a5b5a9fd532877a0f8c1b9cc31697378093b6bded77ac14c",
+    "key_inputs": "history.csv sha256_lf + item index + collaborative.PARAMS"
+  },
+  "deterministic_outputs_sha256": {
+    "candidate_config.json": "b543536ebaa25676aa4e9022e4ac92baa1ba977925dee84eb4665ee3456962d4",
+    "validation_grid_search.csv": "320cfee80116a5eb6bac6e00e261f31e7a7568540285bb58f4dbfbcc69ff446e",
+    "validation_results.csv": "128a4cbd81bde2bae21a3f93f32d3c21cbf550fb1c9a75b13c373e789a885a97",
+    "validation_slice_results.csv": "24717bf92aa5cc3253beabc0a76dc86847475d5cadab61a9ab9ab58cb620f6e6",
+    "validation_ablation_results.csv": "e946a2fdafd6bfa8e20704eceb58864db6a439abe4d0f518c8f7a312e1979d76",
+    "validation_popularity_sensitivity.csv": "fbb55916f8584d3fec592090cae25b2d18d763d693a200b7fcdf3540ae1607a9",
+    "validation_grid_search_B_postfreeze.csv": "1dbdb95a9a0be75d30445522e5252fec1d34eabf47785f2942d5bc9b0186b2ab",
+    "bootstrap_results.json": "94f04fa67dde9a1c8640f93dc739950bb02c20088f5814f37188aa433cfab195",
+    "per_question_metrics.csv.gz": "b21888b468a0c37f7cb44aaa1f9d4ac5e998fd356349cf3a495d4f9eb33ca549",
+    "validation_top10.csv.gz": "2f7b39a866d2a5d3fbf9ded1ccb87a93ec2178ea944b1cb0e6c9a49db5efee5b",
+    "validation_score_components.csv.gz": "a9fb7bb3438b795d7bdeb0ca31138d3a3c997b7751f239004c8e2299d78d136d"
+  },
+  "full_rankings_sha256": {
+    "B0_MostPop": "97d5755dbcadfa943780ade3f4d234d6212f2e63d87cc6d987bbb7016b64b3f8",
+    "B1_ItemCF": "d9c86f977b85ffe333c9371f928225ac295e260c66988b3bfd3588c9aac94b4a",
+    "Content_Raw": "4ee0bdda13511d323a9eb7425d6338d412b629707abf6720d3520225bb17e2c7",
+    "Content_Processed": "5cdfa7f157ad4e3765ecf8d3a5e67b6a98dae2377a4f587a006176bb9c15eecd",
+    "B2_ContentPop_Raw": "e293970747739c1c774c680b4c5b5098dad3641802cbaf36f42180a53aca0664",
+    "B2_ContentPop_Processed": "3db7830438e1762947c08bc5a4e70fd4e44e57ae216c16d2bcb8b94f80da4d91",
+    "M0_Hybrid_Raw": "f6e88e160994445e4cc73dcec175a29ad5c90676d9ac5c8600b757b3a8adc63b",
+    "M1_Hybrid_Processed": "560e9abce6cc5c6cd7a8194181daaf702f57e50914a44bdd2459f423498b560e",
+    "M0sep_Hybrid_Raw": "4eb082bf8a62108e3a3834673597d8355eb7cd60475135b87a2074d313373299",
+    "M1sep_Hybrid_Processed": "e33cf7fcd56ba4f74e3779abec5bfdd63f8a35592f431ec8577c0e0c1d937f20",
+    "X_Content_ProcessedTuned": "c7f107def0af7be289592e7cbeab110eddac11a621eda311ba6d5f046813d03c",
+    "X_B2_ContentPop_ProcessedTuned": "7e0e346b58596406f5efa21e5b32b09ae446b2739cc93350871ec15d7b93fadc",
+    "X_Hybrid_ProcessedTuned_common": "995542b71928f581e530c1bbf828d346bc2048894e017f42cb032b0a36f0e175",
+    "X_Hybrid_ProcessedTuned_sep": "f0f261f0c0d43e512ed661840fa8bbbc68cf80312eff7bb8cec67daa331b73d4"
+  },
+  "full_rankings_note": "results/P3/rankings/*.jsonl.gz, gzip written with mtime=0; rebuild with run_validation.py --stage B",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "note": "P2 pins pandas==3.1.1 (EDA/requirements.txt); this run used the versions listed here."
+  }
+}

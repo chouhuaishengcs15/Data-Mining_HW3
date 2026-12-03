@@ -1,0 +1,36 @@
+method,slice,n,HR@10,NDCG@10,MRR
+MostPop,all,2267,0.1187,0.0552,0.0522
+MostPop,answer=tail,575,0.0000,0.0000,0.0034
+MostPop,answer=head,1692,0.1590,0.0740,0.0689
+MostPop,history 3-4,712,0.1334,0.0611,0.0548
+MostPop,history 10+,449,0.0757,0.0339,0.0380
+content: raw,all,2267,0.0745,0.0387,0.0382
+content: raw,answer=tail,575,0.0313,0.0142,0.0160
+content: raw,answer=head,1692,0.0892,0.0471,0.0457
+content: raw,history 3-4,712,0.0702,0.0371,0.0373
+content: raw,history 10+,449,0.0668,0.0341,0.0343
+content+pop: raw,all,2267,0.1539,0.0777,0.0695
+content+pop: raw,answer=tail,575,0.0035,0.0012,0.0050
+content+pop: raw,answer=head,1692,0.2051,0.1037,0.0915
+content+pop: raw,history 3-4,712,0.1615,0.0838,0.0755
+content+pop: raw,history 10+,449,0.1225,0.0600,0.0551
+content: processed (default weights),all,2267,0.0878,0.0470,0.0454
+content: processed (default weights),answer=tail,575,0.0348,0.0173,0.0216
+content: processed (default weights),answer=head,1692,0.1058,0.0571,0.0535
+content: processed (default weights),history 3-4,712,0.0815,0.0461,0.0460
+content: processed (default weights),history 10+,449,0.0846,0.0441,0.0429
+content+pop: processed (default weights),all,2267,0.1672,0.0840,0.0755
+content+pop: processed (default weights),answer=tail,575,0.0000,0.0000,0.0045
+content+pop: processed (default weights),answer=head,1692,0.2240,0.1125,0.0997
+content+pop: processed (default weights),history 3-4,712,0.1952,0.0984,0.0847
+content+pop: processed (default weights),history 10+,449,0.1381,0.0665,0.0606
+content: processed (weights tuned on A),all,2267,0.0904,0.0489,0.0470
+content: processed (weights tuned on A),answer=tail,575,0.0400,0.0197,0.0229
+content: processed (weights tuned on A),answer=head,1692,0.1076,0.0588,0.0552
+content: processed (weights tuned on A),history 3-4,712,0.0899,0.0505,0.0490
+content: processed (weights tuned on A),history 10+,449,0.0802,0.0462,0.0470
+content+pop: processed (weights tuned on A),all,2267,0.1764,0.0914,0.0825
+content+pop: processed (weights tuned on A),answer=tail,575,0.0070,0.0024,0.0060
+content+pop: processed (weights tuned on A),answer=head,1692,0.2340,0.1217,0.1085
+content+pop: processed (weights tuned on A),history 3-4,712,0.1924,0.1011,0.0897
+content+pop: processed (weights tuned on A),history 10+,449,0.1470,0.0719,0.0654

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1250 520" width="1250" height="520" font-family="Helvetica, Arial, sans-serif">
+<rect width="1250" height="520" fill="#ffffff"/>
+<text x="24" y="30" font-size="17" font-weight="600" fill="#1f2933">P3-V1 fixed-weight hybrid recommender (validation phase)</text>
+<text x="24" y="62" font-size="12" font-weight="600" fill="#52606d">OFFLINE: built once, from data before 2020 only</text>
+<text x="514" y="62" font-size="12" font-weight="600" fill="#52606d">PER QUESTION: one user, about 900 candidate wines</text>
+<text x="514" y="82" font-size="12" font-weight="400" fill="#52606d">input: history H (liked wines) and candidates = catalog minus wines already rated</text>
+<rect x="24" y="100" width="210" height="74" rx="8" fill="#eef2f7" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="129.0" y="122" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">P2 item features X</text>
+<text x="129.0" y="142" text-anchor="middle" font-size="12" fill="#52606d">raw 1,007 x 1,476</text>
+<text x="129.0" y="159" text-anchor="middle" font-size="12" fill="#52606d">processed 1,007 x 1,403</text>
+<rect x="24" y="210" width="210" height="74" rx="8" fill="#eef2f7" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="129.0" y="232" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">P1 history.csv</text>
+<text x="129.0" y="252" text-anchor="middle" font-size="12" fill="#52606d">105,143 ratings, 2012-2019</text>
+<text x="129.0" y="269" text-anchor="middle" font-size="12" fill="#52606d">liked = rating &#8805; 4</text>
+<rect x="24" y="320" width="210" height="74" rx="8" fill="#eef2f7" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="129.0" y="342" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">P1 catalog.csv</text>
+<text x="129.0" y="362" text-anchor="middle" font-size="12" fill="#52606d">911 wines, HistoryLikes</text>
+<text x="129.0" y="379" text-anchor="middle" font-size="12" fill="#52606d">head / tail group</text>
+<rect x="274" y="210" width="200" height="74" rx="8" fill="#e6f0fa" stroke="#4a7fb5" stroke-width="1.5"/>
+<text x="374.0" y="232" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Item-item similarity S</text>
+<text x="374.0" y="252" text-anchor="middle" font-size="12" fill="#52606d">R: 10,024 x 1,007 binary likes</text>
+<text x="374.0" y="269" text-anchor="middle" font-size="12" fill="#52606d">S = cosine of item columns</text>
+<rect x="514" y="100" width="240" height="74" rx="8" fill="#e8f3ec" stroke="#4f9a6a" stroke-width="1.5"/>
+<text x="634.0" y="122" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">C: content</text>
+<text x="634.0" y="142" text-anchor="middle" font-size="12" fill="#52606d">profile = L2(mean x over H)</text>
+<text x="634.0" y="159" text-anchor="middle" font-size="12" fill="#52606d">cosine(profile, candidate x)</text>
+<rect x="514" y="210" width="240" height="74" rx="8" fill="#e8f3ec" stroke="#4f9a6a" stroke-width="1.5"/>
+<text x="634.0" y="232" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">F: item-based CF</text>
+<text x="634.0" y="252" text-anchor="middle" font-size="12" fill="#52606d">mean of S[j, i] over j in H</text>
+<text x="634.0" y="269" text-anchor="middle" font-size="12" fill="#52606d">no training</text>
+<rect x="514" y="320" width="240" height="74" rx="8" fill="#e8f3ec" stroke="#4f9a6a" stroke-width="1.5"/>
+<text x="634.0" y="342" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">P: popularity</text>
+<text x="634.0" y="362" text-anchor="middle" font-size="12" fill="#52606d">log(1 + HistoryLikes)</text>
+<text x="634.0" y="379" text-anchor="middle" font-size="12" fill="#52606d">same for every user</text>
+<rect x="790" y="210" width="210" height="74" rx="8" fill="#fdf3e1" stroke="#c98a1b" stroke-width="1.5"/>
+<text x="895.0" y="232" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Min-max per branch</text>
+<text x="895.0" y="252" text-anchor="middle" font-size="12" fill="#52606d">over the question's candidates</text>
+<text x="895.0" y="269" text-anchor="middle" font-size="12" fill="#52606d">flat branch: all zeros</text>
+<rect x="1036" y="210" width="190" height="74" rx="8" fill="#fdf3e1" stroke="#c98a1b" stroke-width="1.5"/>
+<text x="1131.0" y="232" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Weighted fusion</text>
+<text x="1131.0" y="252" text-anchor="middle" font-size="12" fill="#52606d">&#945;&#183;C + &#946;&#183;F + &#947;&#183;P</text>
+<text x="1131.0" y="269" text-anchor="middle" font-size="12" fill="#52606d">&#945;=0.2, &#946;=0.6, &#947;=0.2</text>
+<rect x="1036" y="320" width="190" height="74" rx="8" fill="#f4ecf7" stroke="#8e5aa8" stroke-width="1.5"/>
+<text x="1131.0" y="342" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Full ranking, top-10</text>
+<text x="1131.0" y="362" text-anchor="middle" font-size="12" fill="#52606d">score descending</text>
+<text x="1131.0" y="379" text-anchor="middle" font-size="12" fill="#52606d">ties: WineID ascending*</text>
+<rect x="790" y="430" width="436" height="74" rx="8" fill="#f7f7f7" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="1008.0" y="452" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Evaluation (separate module)</text>
+<text x="1008.0" y="472" text-anchor="middle" font-size="12" fill="#52606d">validation answers only: HR@10, NDCG@10, MRR</text>
+<text x="1008.0" y="489" text-anchor="middle" font-size="12" fill="#52606d">weights frozen on Validation A before Validation B is scored</text>
+<line x1="234" y1="137.0" x2="503.0" y2="137.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="512,137.0 503.0,133.0 503.0,141.0" fill="#7b8794"/>
+<line x1="234" y1="247.0" x2="263.0" y2="247.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="272,247.0 263.0,243.0 263.0,251.0" fill="#7b8794"/>
+<line x1="474" y1="247.0" x2="503.0" y2="247.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="512,247.0 503.0,243.0 503.0,251.0" fill="#7b8794"/>
+<line x1="234" y1="357.0" x2="503.0" y2="357.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="512,357.0 503.0,353.0 503.0,361.0" fill="#7b8794"/>
+<line x1="754" y1="137.0" x2="785.0" y2="224.5" stroke="#7b8794" stroke-width="1.5"/><polygon points="788,233.0 788.8,223.2 781.2,225.9" fill="#7b8794"/>
+<line x1="754" y1="247.0" x2="779.0" y2="247.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="788,247.0 779.0,243.0 779.0,251.0" fill="#7b8794"/>
+<line x1="754" y1="357.0" x2="785.0" y2="269.5" stroke="#7b8794" stroke-width="1.5"/><polygon points="788,261.0 781.2,268.1 788.8,270.8" fill="#7b8794"/>
+<line x1="1000" y1="247.0" x2="1025.0" y2="247.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="1034,247.0 1025.0,243.0 1025.0,251.0" fill="#7b8794"/>
+<line x1="1131" y1="284" x2="1131.0" y2="309.0" stroke="#7b8794" stroke-width="1.5"/><polygon points="1131,318 1135.0,309.0 1127.0,309.0" fill="#7b8794"/>
+<line x1="1131" y1="394" x2="1131.0" y2="419.0" stroke="#7b8794" stroke-width="1.5" stroke-dasharray="5 4"/><polygon points="1131,428 1135.0,419.0 1127.0,419.0" fill="#7b8794"/>
+<text x="24" y="452" font-size="12" font-weight="400" fill="#52606d">* provisional tie rule until P4 publishes the shared evaluator.</text>
+<text x="24" y="472" font-size="12" font-weight="400" fill="#52606d">Raw vs processed comparison: only X changes; S, P, weights, candidates and ranking rule stay fixed.</text>
+<text x="24" y="492" font-size="12" font-weight="400" fill="#52606d">The exclude list is used only to mask candidates, never as a preference signal.</text>
+</svg>

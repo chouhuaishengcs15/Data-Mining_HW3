@@ -1,0 +1,74 @@
+                                     method slice    n  HR@10  NDCG@10    MRR
+                                    MostPop   all 2267 0.1187   0.0552 0.0522
+                               content: raw   all 2267 0.0745   0.0387 0.0382
+                           content+pop: raw   all 2267 0.1539   0.0777 0.0695
+       content: processed (default weights)   all 2267 0.0878   0.0470 0.0454
+   content+pop: processed (default weights)   all 2267 0.1672   0.0840 0.0755
+    content: processed (weights tuned on A)   all 2267 0.0904   0.0489 0.0470
+content+pop: processed (weights tuned on A)   all 2267 0.1764   0.0914 0.0825
+
+NDCG@10 by slice (half B)
+ slice                                           all  answer=tail  answer=head  history 3-4  history 10+
+method                                                                                                 
+MostPop                                      0.0552       0.0000       0.0740       0.0611       0.0339
+content: raw                                 0.0387       0.0142       0.0471       0.0371       0.0341
+content+pop: raw                             0.0777       0.0012       0.1037       0.0838       0.0600
+content: processed (default weights)         0.0470       0.0173       0.0571       0.0461       0.0441
+content+pop: processed (default weights)     0.0840       0.0000       0.1125       0.0984       0.0665
+content: processed (weights tuned on A)      0.0489       0.0197       0.0588       0.0505       0.0462
+content+pop: processed (weights tuned on A)  0.0914       0.0024       0.1217       0.1011       0.0719
+
+ablation (half B)
+ removed_field  NDCG@10   delta
+      country   0.0735 -0.0179
+       winery   0.0896 -0.0018
+         food   0.0909 -0.0006
+         type   0.0911 -0.0003
+        style   0.0911 -0.0003
+    foodgroup   0.0915  0.0001
+          abv   0.0922  0.0008
+       region   0.0925  0.0011
+{
+  "protocol": "validation only; tuned on odd question ids (A), reported on even (B)",
+  "n_tune_A": 2268,
+  "n_report_B": 2267,
+  "tuned_field_weights": {
+    "type": 2.0,
+    "style": 0.5,
+    "grape": 0.0,
+    "food": 2.0,
+    "foodgroup": 0.5,
+    "abv": 0.5,
+    "country": 4.0,
+    "region": 0.5,
+    "winery": 1.0
+  },
+  "beta_tuned_on_A": {
+    "raw": 1.0,
+    "processed (default weights)": 1.5,
+    "processed (weights tuned on A)": 1.5
+  },
+  "ndcg10_diff_bootstrap_95ci": {
+    "processed(tuned) - raw, content only": [
+      0.010186029076850341,
+      0.003407532801939722,
+      0.01697858524605555
+    ],
+    "processed(default) - raw, content only": [
+      0.008275993682387905,
+      0.001773553319980454,
+      0.014321307366995552
+    ],
+    "processed(tuned)+pop - raw+pop": [
+      0.013768652732972893,
+      0.006683487275511646,
+      0.020526095254869123
+    ],
+    "processed(tuned)+pop - MostPop": [
+      0.03621775976755696,
+      0.027680249794417428,
+      0.04537389147579751
+    ]
+  },
+  "runtime_seconds": 19.6
+}

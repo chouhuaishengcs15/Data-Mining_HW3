@@ -1,0 +1,295 @@
+model,group,split,slice,n,HR@10,NDCG@10,MRR
+B0_MostPop,baseline,A,overall,2268,0.105820,0.049670,0.049565
+B0_MostPop,baseline,A,head items,1690,0.142012,0.066658,0.065404
+B0_MostPop,baseline,A,tail items,578,0.000000,0.000000,0.003253
+B0_MostPop,baseline,A,history 3-4,747,0.099063,0.047557,0.048400
+B0_MostPop,baseline,A,history 5-6,624,0.113782,0.055672,0.055250
+B0_MostPop,baseline,A,history 7-9,501,0.103792,0.049459,0.049724
+B0_MostPop,baseline,A,history 10+,396,0.108586,0.044463,0.042601
+B0_MostPop,baseline,B,overall,2267,0.119541,0.055468,0.052338
+B0_MostPop,baseline,B,head items,1692,0.160165,0.074318,0.068967
+B0_MostPop,baseline,B,tail items,575,0.000000,0.000000,0.003403
+B0_MostPop,baseline,B,history 3-4,712,0.133427,0.061083,0.054905
+B0_MostPop,baseline,B,history 5-6,598,0.117057,0.056139,0.054212
+B0_MostPop,baseline,B,history 7-9,508,0.139764,0.065292,0.059119
+B0_MostPop,baseline,B,history 10+,449,0.077951,0.034556,0.038097
+B0_MostPop,baseline,all,overall,4535,0.112679,0.052568,0.050951
+B0_MostPop,baseline,all,head items,3382,0.151094,0.070490,0.067187
+B0_MostPop,baseline,all,tail items,1153,0.000000,0.000000,0.003328
+B0_MostPop,baseline,all,history 3-4,1459,0.115833,0.054158,0.051575
+B0_MostPop,baseline,all,history 5-6,1222,0.115385,0.055901,0.054742
+B0_MostPop,baseline,all,history 7-9,1009,0.121903,0.057431,0.054454
+B0_MostPop,baseline,all,history 10+,845,0.092308,0.039199,0.040207
+B1_ItemCF,baseline,A,overall,2268,0.192240,0.098148,0.087753
+B1_ItemCF,baseline,A,head items,1690,0.250888,0.127599,0.112152
+B1_ItemCF,baseline,A,tail items,578,0.020761,0.012035,0.016413
+B1_ItemCF,baseline,A,history 3-4,747,0.178046,0.088233,0.077456
+B1_ItemCF,baseline,A,history 5-6,624,0.219551,0.117154,0.102569
+B1_ItemCF,baseline,A,history 7-9,501,0.195609,0.096478,0.086495
+B1_ItemCF,baseline,A,history 10+,396,0.171717,0.089012,0.085423
+B1_ItemCF,baseline,B,overall,2267,0.207764,0.103420,0.089749
+B1_ItemCF,baseline,B,head items,1692,0.274823,0.137369,0.117318
+B1_ItemCF,baseline,B,tail items,575,0.010435,0.003523,0.008626
+B1_ItemCF,baseline,B,history 3-4,712,0.213483,0.111470,0.097183
+B1_ItemCF,baseline,B,history 5-6,598,0.219064,0.110792,0.095735
+B1_ItemCF,baseline,B,history 7-9,508,0.206693,0.097851,0.084362
+B1_ItemCF,baseline,B,history 10+,449,0.184855,0.087138,0.076085
+B1_ItemCF,baseline,all,overall,4535,0.200000,0.100783,0.088751
+B1_ItemCF,baseline,all,head items,3382,0.262862,0.132487,0.114737
+B1_ItemCF,baseline,all,tail items,1153,0.015611,0.007790,0.012530
+B1_ItemCF,baseline,all,history 3-4,1459,0.195339,0.099573,0.087083
+B1_ItemCF,baseline,all,history 5-6,1222,0.219313,0.114041,0.099225
+B1_ItemCF,baseline,all,history 7-9,1009,0.201189,0.097169,0.085421
+B1_ItemCF,baseline,all,history 10+,845,0.178698,0.088016,0.080461
+Content_Raw,baseline,A,overall,2268,0.078924,0.039370,0.037108
+Content_Raw,baseline,A,head items,1690,0.093491,0.047659,0.044230
+Content_Raw,baseline,A,tail items,578,0.036332,0.015132,0.016282
+Content_Raw,baseline,A,history 3-4,747,0.095047,0.051254,0.047175
+Content_Raw,baseline,A,history 5-6,624,0.083333,0.040611,0.037576
+Content_Raw,baseline,A,history 7-9,501,0.065868,0.030124,0.029478
+Content_Raw,baseline,A,history 10+,396,0.058081,0.026691,0.027033
+Content_Raw,baseline,B,overall,2267,0.072342,0.037982,0.037883
+Content_Raw,baseline,B,head items,1692,0.087470,0.046369,0.045299
+Content_Raw,baseline,B,tail items,575,0.027826,0.013300,0.016060
+Content_Raw,baseline,B,history 3-4,712,0.070225,0.036681,0.036533
+Content_Raw,baseline,B,history 5-6,598,0.088629,0.047656,0.045294
+Content_Raw,baseline,B,history 7-9,508,0.062992,0.031752,0.033377
+Content_Raw,baseline,B,history 10+,449,0.064588,0.034209,0.035251
+Content_Raw,baseline,all,overall,4535,0.075634,0.038676,0.037495
+Content_Raw,baseline,all,head items,3382,0.090479,0.047014,0.044765
+Content_Raw,baseline,all,tail items,1153,0.032090,0.014218,0.016171
+Content_Raw,baseline,all,history 3-4,1459,0.082934,0.044142,0.041982
+Content_Raw,baseline,all,history 5-6,1222,0.085925,0.044059,0.041353
+Content_Raw,baseline,all,history 7-9,1009,0.064420,0.030944,0.031441
+Content_Raw,baseline,all,history 10+,845,0.061538,0.030686,0.031399
+Content_Processed,baseline,A,overall,2268,0.091270,0.048182,0.045288
+Content_Processed,baseline,A,head items,1690,0.103550,0.055550,0.051446
+Content_Processed,baseline,A,tail items,578,0.055363,0.026640,0.027281
+Content_Processed,baseline,A,history 3-4,747,0.104418,0.056352,0.051504
+Content_Processed,baseline,A,history 5-6,624,0.099359,0.052245,0.048734
+Content_Processed,baseline,A,history 7-9,501,0.079840,0.044426,0.044152
+Content_Processed,baseline,A,history 10+,396,0.068182,0.031119,0.029568
+Content_Processed,baseline,B,overall,2267,0.086899,0.046651,0.045269
+Content_Processed,baseline,B,head items,1692,0.105201,0.056767,0.053294
+Content_Processed,baseline,B,tail items,575,0.033043,0.016883,0.021655
+Content_Processed,baseline,B,history 3-4,712,0.084270,0.046705,0.045870
+Content_Processed,baseline,B,history 5-6,598,0.090301,0.047490,0.045573
+Content_Processed,baseline,B,history 7-9,508,0.088583,0.047721,0.046049
+Content_Processed,baseline,B,history 10+,449,0.084633,0.044237,0.043029
+Content_Processed,baseline,all,overall,4535,0.089085,0.047417,0.045278
+Content_Processed,baseline,all,head items,3382,0.104376,0.056159,0.052371
+Content_Processed,baseline,all,tail items,1153,0.044232,0.021774,0.024475
+Content_Processed,baseline,all,history 3-4,1459,0.094585,0.051644,0.048755
+Content_Processed,baseline,all,history 5-6,1222,0.094926,0.049918,0.047187
+Content_Processed,baseline,all,history 7-9,1009,0.084242,0.046085,0.045107
+Content_Processed,baseline,all,history 10+,845,0.076923,0.038089,0.036721
+B2_ContentPop_Raw,baseline,A,overall,2268,0.143739,0.074706,0.068782
+B2_ContentPop_Raw,baseline,A,head items,1690,0.192308,0.100046,0.090652
+B2_ContentPop_Raw,baseline,A,tail items,578,0.001730,0.000616,0.004837
+B2_ContentPop_Raw,baseline,A,history 3-4,747,0.147256,0.081692,0.076187
+B2_ContentPop_Raw,baseline,A,history 5-6,624,0.142628,0.074045,0.068801
+B2_ContentPop_Raw,baseline,A,history 7-9,501,0.137725,0.073478,0.069419
+B2_ContentPop_Raw,baseline,A,history 10+,396,0.146465,0.064124,0.053978
+B2_ContentPop_Raw,baseline,B,overall,2267,0.153948,0.077662,0.069526
+B2_ContentPop_Raw,baseline,B,head items,1692,0.205083,0.103657,0.091470
+B2_ContentPop_Raw,baseline,B,tail items,575,0.003478,0.001168,0.004956
+B2_ContentPop_Raw,baseline,B,history 3-4,712,0.161517,0.083850,0.075540
+B2_ContentPop_Raw,baseline,B,history 5-6,598,0.167224,0.081751,0.070871
+B2_ContentPop_Raw,baseline,B,history 7-9,508,0.155512,0.079815,0.072293
+B2_ContentPop_Raw,baseline,B,history 10+,449,0.122494,0.059969,0.055070
+B2_ContentPop_Raw,baseline,all,overall,4535,0.148842,0.076184,0.069154
+B2_ContentPop_Raw,baseline,all,head items,3382,0.198699,0.101853,0.091061
+B2_ContentPop_Raw,baseline,all,tail items,1153,0.002602,0.000891,0.004896
+B2_ContentPop_Raw,baseline,all,history 3-4,1459,0.154215,0.082745,0.075871
+B2_ContentPop_Raw,baseline,all,history 5-6,1222,0.154664,0.077816,0.069814
+B2_ContentPop_Raw,baseline,all,history 7-9,1009,0.146680,0.076669,0.070866
+B2_ContentPop_Raw,baseline,all,history 10+,845,0.133728,0.061916,0.054558
+B2_ContentPop_Processed,baseline,A,overall,2268,0.156966,0.082450,0.076368
+B2_ContentPop_Processed,baseline,A,head items,1690,0.210059,0.110452,0.100987
+B2_ContentPop_Processed,baseline,A,tail items,578,0.001730,0.000577,0.004383
+B2_ContentPop_Processed,baseline,A,history 3-4,747,0.155288,0.084004,0.078720
+B2_ContentPop_Processed,baseline,A,history 5-6,624,0.165064,0.089670,0.083207
+B2_ContentPop_Processed,baseline,A,history 7-9,501,0.163673,0.084659,0.076430
+B2_ContentPop_Processed,baseline,A,history 10+,396,0.138889,0.065346,0.061075
+B2_ContentPop_Processed,baseline,B,overall,2267,0.167181,0.083989,0.075508
+B2_ContentPop_Processed,baseline,B,head items,1692,0.223995,0.112531,0.099653
+B2_ContentPop_Processed,baseline,B,tail items,575,0.000000,0.000000,0.004458
+B2_ContentPop_Processed,baseline,B,history 3-4,712,0.195225,0.098396,0.084706
+B2_ContentPop_Processed,baseline,B,history 5-6,598,0.170569,0.084140,0.075082
+B2_ContentPop_Processed,baseline,B,history 7-9,508,0.149606,0.079089,0.076299
+B2_ContentPop_Processed,baseline,B,history 10+,449,0.138085,0.066487,0.060592
+B2_ContentPop_Processed,baseline,all,overall,4535,0.162073,0.083219,0.075938
+B2_ContentPop_Processed,baseline,all,head items,3382,0.217031,0.111492,0.100320
+B2_ContentPop_Processed,baseline,all,tail items,1153,0.000867,0.000289,0.004421
+B2_ContentPop_Processed,baseline,all,history 3-4,1459,0.174777,0.091027,0.081641
+B2_ContentPop_Processed,baseline,all,history 5-6,1222,0.167758,0.086964,0.079231
+B2_ContentPop_Processed,baseline,all,history 7-9,1009,0.156591,0.081855,0.076364
+B2_ContentPop_Processed,baseline,all,history 10+,845,0.138462,0.065952,0.060819
+M0_Hybrid_Raw,strict_controlled,A,overall,2268,0.192240,0.100288,0.090164
+M0_Hybrid_Raw,strict_controlled,A,head items,1690,0.251479,0.130779,0.115936
+M0_Hybrid_Raw,strict_controlled,A,tail items,578,0.019031,0.011136,0.014810
+M0_Hybrid_Raw,strict_controlled,A,history 3-4,747,0.186078,0.091614,0.079420
+M0_Hybrid_Raw,strict_controlled,A,history 5-6,624,0.222756,0.123976,0.110140
+M0_Hybrid_Raw,strict_controlled,A,history 7-9,501,0.171657,0.091849,0.087477
+M0_Hybrid_Raw,strict_controlled,A,history 10+,396,0.181818,0.090002,0.082353
+M0_Hybrid_Raw,strict_controlled,B,overall,2267,0.203352,0.101789,0.088993
+M0_Hybrid_Raw,strict_controlled,B,head items,1692,0.270095,0.135442,0.116592
+M0_Hybrid_Raw,strict_controlled,B,tail items,575,0.006957,0.002762,0.007779
+M0_Hybrid_Raw,strict_controlled,B,history 3-4,712,0.220506,0.114193,0.098182
+M0_Hybrid_Raw,strict_controlled,B,history 5-6,598,0.209030,0.107249,0.094718
+M0_Hybrid_Raw,strict_controlled,B,history 7-9,508,0.198819,0.092493,0.080604
+M0_Hybrid_Raw,strict_controlled,B,history 10+,449,0.173719,0.085366,0.076286
+M0_Hybrid_Raw,strict_controlled,all,overall,4535,0.197795,0.101039,0.089578
+M0_Hybrid_Raw,strict_controlled,all,head items,3382,0.260792,0.133112,0.116264
+M0_Hybrid_Raw,strict_controlled,all,tail items,1153,0.013010,0.006960,0.011303
+M0_Hybrid_Raw,strict_controlled,all,history 3-4,1459,0.202879,0.102633,0.088576
+M0_Hybrid_Raw,strict_controlled,all,history 5-6,1222,0.216039,0.115791,0.102593
+M0_Hybrid_Raw,strict_controlled,all,history 7-9,1009,0.185332,0.092173,0.084017
+M0_Hybrid_Raw,strict_controlled,all,history 10+,845,0.177515,0.087538,0.079129
+M1_Hybrid_Processed,strict_controlled,A,overall,2268,0.194004,0.100548,0.090044
+M1_Hybrid_Processed,strict_controlled,A,head items,1690,0.254438,0.130951,0.115153
+M1_Hybrid_Processed,strict_controlled,A,tail items,578,0.017301,0.011653,0.016629
+M1_Hybrid_Processed,strict_controlled,A,history 3-4,747,0.190094,0.094945,0.082393
+M1_Hybrid_Processed,strict_controlled,A,history 5-6,624,0.216346,0.116863,0.103758
+M1_Hybrid_Processed,strict_controlled,A,history 7-9,501,0.191617,0.097966,0.088599
+M1_Hybrid_Processed,strict_controlled,A,history 10+,396,0.169192,0.088677,0.084696
+M1_Hybrid_Processed,strict_controlled,B,overall,2267,0.205558,0.104184,0.091617
+M1_Hybrid_Processed,strict_controlled,B,head items,1692,0.271868,0.138140,0.119666
+M1_Hybrid_Processed,strict_controlled,B,tail items,575,0.010435,0.004264,0.009080
+M1_Hybrid_Processed,strict_controlled,B,history 3-4,712,0.224719,0.119601,0.104256
+M1_Hybrid_Processed,strict_controlled,B,history 5-6,598,0.210702,0.103630,0.089405
+M1_Hybrid_Processed,strict_controlled,B,history 7-9,508,0.198819,0.097571,0.086629
+M1_Hybrid_Processed,strict_controlled,B,history 10+,449,0.175947,0.087954,0.080163
+M1_Hybrid_Processed,strict_controlled,all,overall,4535,0.199779,0.102365,0.090830
+M1_Hybrid_Processed,strict_controlled,all,head items,3382,0.263158,0.134548,0.117410
+M1_Hybrid_Processed,strict_controlled,all,tail items,1153,0.013877,0.007968,0.012864
+M1_Hybrid_Processed,strict_controlled,all,history 3-4,1459,0.206991,0.106978,0.093062
+M1_Hybrid_Processed,strict_controlled,all,history 5-6,1222,0.213584,0.110387,0.096734
+M1_Hybrid_Processed,strict_controlled,all,history 7-9,1009,0.195243,0.097767,0.087607
+M1_Hybrid_Processed,strict_controlled,all,history 10+,845,0.172781,0.088292,0.082287
+M0sep_Hybrid_Raw,separately_tuned,A,overall,2268,0.192240,0.100288,0.090164
+M0sep_Hybrid_Raw,separately_tuned,A,head items,1690,0.251479,0.130779,0.115936
+M0sep_Hybrid_Raw,separately_tuned,A,tail items,578,0.019031,0.011136,0.014810
+M0sep_Hybrid_Raw,separately_tuned,A,history 3-4,747,0.186078,0.091614,0.079420
+M0sep_Hybrid_Raw,separately_tuned,A,history 5-6,624,0.222756,0.123976,0.110140
+M0sep_Hybrid_Raw,separately_tuned,A,history 7-9,501,0.171657,0.091849,0.087477
+M0sep_Hybrid_Raw,separately_tuned,A,history 10+,396,0.181818,0.090002,0.082353
+M0sep_Hybrid_Raw,separately_tuned,B,overall,2267,0.203352,0.101789,0.088993
+M0sep_Hybrid_Raw,separately_tuned,B,head items,1692,0.270095,0.135442,0.116592
+M0sep_Hybrid_Raw,separately_tuned,B,tail items,575,0.006957,0.002762,0.007779
+M0sep_Hybrid_Raw,separately_tuned,B,history 3-4,712,0.220506,0.114193,0.098182
+M0sep_Hybrid_Raw,separately_tuned,B,history 5-6,598,0.209030,0.107249,0.094718
+M0sep_Hybrid_Raw,separately_tuned,B,history 7-9,508,0.198819,0.092493,0.080604
+M0sep_Hybrid_Raw,separately_tuned,B,history 10+,449,0.173719,0.085366,0.076286
+M0sep_Hybrid_Raw,separately_tuned,all,overall,4535,0.197795,0.101039,0.089578
+M0sep_Hybrid_Raw,separately_tuned,all,head items,3382,0.260792,0.133112,0.116264
+M0sep_Hybrid_Raw,separately_tuned,all,tail items,1153,0.013010,0.006960,0.011303
+M0sep_Hybrid_Raw,separately_tuned,all,history 3-4,1459,0.202879,0.102633,0.088576
+M0sep_Hybrid_Raw,separately_tuned,all,history 5-6,1222,0.216039,0.115791,0.102593
+M0sep_Hybrid_Raw,separately_tuned,all,history 7-9,1009,0.185332,0.092173,0.084017
+M0sep_Hybrid_Raw,separately_tuned,all,history 10+,845,0.177515,0.087538,0.079129
+M1sep_Hybrid_Processed,separately_tuned,A,overall,2268,0.192240,0.100793,0.090821
+M1sep_Hybrid_Processed,separately_tuned,A,head items,1690,0.252663,0.132162,0.117695
+M1sep_Hybrid_Processed,separately_tuned,A,tail items,578,0.015571,0.009076,0.012243
+M1sep_Hybrid_Processed,separately_tuned,A,history 3-4,747,0.187416,0.096751,0.085864
+M1sep_Hybrid_Processed,separately_tuned,A,history 5-6,624,0.217949,0.117074,0.103407
+M1sep_Hybrid_Processed,separately_tuned,A,history 7-9,501,0.187625,0.098318,0.089858
+M1sep_Hybrid_Processed,separately_tuned,A,history 10+,396,0.166667,0.085895,0.081557
+M1sep_Hybrid_Processed,separately_tuned,B,overall,2267,0.203352,0.102725,0.090197
+M1sep_Hybrid_Processed,separately_tuned,B,head items,1692,0.270095,0.136709,0.118526
+M1sep_Hybrid_Processed,separately_tuned,B,tail items,575,0.006957,0.002722,0.006834
+M1sep_Hybrid_Processed,separately_tuned,B,history 3-4,712,0.223315,0.119633,0.104612
+M1sep_Hybrid_Processed,separately_tuned,B,history 5-6,598,0.207358,0.101225,0.087090
+M1sep_Hybrid_Processed,separately_tuned,B,history 7-9,508,0.198819,0.097095,0.085973
+M1sep_Hybrid_Processed,separately_tuned,B,history 10+,449,0.171492,0.084280,0.076255
+M1sep_Hybrid_Processed,separately_tuned,all,overall,4535,0.197795,0.101759,0.090509
+M1sep_Hybrid_Processed,separately_tuned,all,head items,3382,0.261384,0.134437,0.118111
+M1sep_Hybrid_Processed,separately_tuned,all,tail items,1153,0.011275,0.005907,0.009546
+M1sep_Hybrid_Processed,separately_tuned,all,history 3-4,1459,0.204935,0.107918,0.095013
+M1sep_Hybrid_Processed,separately_tuned,all,history 5-6,1222,0.212766,0.109318,0.095422
+M1sep_Hybrid_Processed,separately_tuned,all,history 7-9,1009,0.193261,0.097703,0.087902
+M1sep_Hybrid_Processed,separately_tuned,all,history 10+,845,0.169231,0.085037,0.078740
+X_Content_ProcessedTuned,extra_p2_tuned_features,A,overall,2268,0.092593,0.048173,0.044844
+X_Content_ProcessedTuned,extra_p2_tuned_features,A,head items,1690,0.107101,0.056581,0.051353
+X_Content_ProcessedTuned,extra_p2_tuned_features,A,tail items,578,0.050173,0.023590,0.025811
+X_Content_ProcessedTuned,extra_p2_tuned_features,A,history 3-4,747,0.101740,0.054755,0.050234
+X_Content_ProcessedTuned,extra_p2_tuned_features,A,history 5-6,624,0.112179,0.055686,0.048924
+X_Content_ProcessedTuned,extra_p2_tuned_features,A,history 7-9,501,0.073852,0.041158,0.042097
+X_Content_ProcessedTuned,extra_p2_tuned_features,A,history 10+,396,0.068182,0.032797,0.031720
+X_Content_ProcessedTuned,extra_p2_tuned_features,B,overall,2267,0.090428,0.048722,0.046754
+X_Content_ProcessedTuned,extra_p2_tuned_features,B,head items,1692,0.108156,0.058716,0.054842
+X_Content_ProcessedTuned,extra_p2_tuned_features,B,tail items,575,0.038261,0.019314,0.022953
+X_Content_ProcessedTuned,extra_p2_tuned_features,B,history 3-4,712,0.088483,0.050206,0.049094
+X_Content_ProcessedTuned,extra_p2_tuned_features,B,history 5-6,598,0.096990,0.049686,0.045738
+X_Content_ProcessedTuned,extra_p2_tuned_features,B,history 7-9,508,0.092520,0.047258,0.044497
+X_Content_ProcessedTuned,extra_p2_tuned_features,B,history 10+,449,0.082405,0.046741,0.046949
+X_Content_ProcessedTuned,extra_p2_tuned_features,all,overall,4535,0.091510,0.048448,0.045799
+X_Content_ProcessedTuned,extra_p2_tuned_features,all,head items,3382,0.107629,0.057649,0.053099
+X_Content_ProcessedTuned,extra_p2_tuned_features,all,tail items,1153,0.044232,0.021458,0.024385
+X_Content_ProcessedTuned,extra_p2_tuned_features,all,history 3-4,1459,0.095271,0.052535,0.049678
+X_Content_ProcessedTuned,extra_p2_tuned_features,all,history 5-6,1222,0.104746,0.052750,0.047365
+X_Content_ProcessedTuned,extra_p2_tuned_features,all,history 7-9,1009,0.083251,0.044229,0.043305
+X_Content_ProcessedTuned,extra_p2_tuned_features,all,history 10+,845,0.075740,0.040206,0.039812
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,A,overall,2268,0.167989,0.088446,0.080057
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,A,head items,1690,0.224260,0.118312,0.105595
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,A,tail items,578,0.003460,0.001122,0.005388
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,A,history 3-4,747,0.174029,0.091563,0.081684
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,A,history 5-6,624,0.174679,0.094476,0.085784
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,A,history 7-9,501,0.157685,0.087254,0.081563
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,A,history 10+,396,0.159091,0.074571,0.066061
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,B,overall,2267,0.176445,0.091431,0.082530
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,B,head items,1692,0.234043,0.121699,0.108539
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,B,tail items,575,0.006957,0.002364,0.005994
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,B,history 3-4,712,0.192416,0.101094,0.089711
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,B,history 5-6,598,0.175585,0.092465,0.084237
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,B,history 7-9,508,0.181102,0.093893,0.085562
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,B,history 10+,449,0.146993,0.071945,0.065436
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,all,overall,4535,0.172216,0.089938,0.081293
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,all,head items,3382,0.229154,0.120006,0.107068
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,all,tail items,1153,0.005204,0.001742,0.005690
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,all,history 3-4,1459,0.183002,0.096214,0.085601
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,all,history 5-6,1222,0.175123,0.093492,0.085027
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,all,history 7-9,1009,0.169475,0.090597,0.083576
+X_B2_ContentPop_ProcessedTuned,extra_p2_tuned_features,all,history 10+,845,0.152663,0.073176,0.065729
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,A,overall,2268,0.194885,0.099948,0.088726
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,A,head items,1690,0.255621,0.130147,0.113204
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,A,tail items,578,0.017301,0.011653,0.017153
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,A,history 3-4,747,0.191432,0.095313,0.082430
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,A,history 5-6,624,0.221154,0.116852,0.101499
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,A,history 7-9,501,0.183633,0.094664,0.086797
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,A,history 10+,396,0.174242,0.088743,0.082913
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,B,overall,2267,0.203794,0.104513,0.092631
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,B,head items,1692,0.268913,0.138438,0.120857
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,B,tail items,575,0.012174,0.004683,0.009574
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,B,history 3-4,712,0.221910,0.119852,0.105541
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,B,history 5-6,598,0.209030,0.104605,0.090988
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,B,history 7-9,508,0.206693,0.099981,0.086998
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,B,history 10+,449,0.164811,0.085193,0.080721
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,all,overall,4535,0.199338,0.102230,0.090678
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,all,head items,3382,0.262271,0.134295,0.117033
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,all,tail items,1153,0.014744,0.008177,0.013374
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,all,history 3-4,1459,0.206306,0.107288,0.093708
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,all,history 5-6,1222,0.215221,0.110859,0.096355
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,all,history 7-9,1009,0.195243,0.097341,0.086899
+X_Hybrid_ProcessedTuned_common,extra_p2_tuned_features,all,history 10+,845,0.169231,0.086856,0.081748
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,A,overall,2268,0.194885,0.099948,0.088726
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,A,head items,1690,0.255621,0.130147,0.113204
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,A,tail items,578,0.017301,0.011653,0.017153
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,A,history 3-4,747,0.191432,0.095313,0.082430
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,A,history 5-6,624,0.221154,0.116852,0.101499
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,A,history 7-9,501,0.183633,0.094664,0.086797
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,A,history 10+,396,0.174242,0.088743,0.082913
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,B,overall,2267,0.203794,0.104513,0.092631
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,B,head items,1692,0.268913,0.138438,0.120857
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,B,tail items,575,0.012174,0.004683,0.009574
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,B,history 3-4,712,0.221910,0.119852,0.105541
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,B,history 5-6,598,0.209030,0.104605,0.090988
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,B,history 7-9,508,0.206693,0.099981,0.086998
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,B,history 10+,449,0.164811,0.085193,0.080721
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,all,overall,4535,0.199338,0.102230,0.090678
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,all,head items,3382,0.262271,0.134295,0.117033
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,all,tail items,1153,0.014744,0.008177,0.013374
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,all,history 3-4,1459,0.206306,0.107288,0.093708
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,all,history 5-6,1222,0.215221,0.110859,0.096355
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,all,history 7-9,1009,0.195243,0.097341,0.086899
+X_Hybrid_ProcessedTuned_sep,extra_p2_tuned_features,all,history 10+,845,0.169231,0.086856,0.081748

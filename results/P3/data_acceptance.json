@@ -1,0 +1,236 @@
+{
+  "checks": [
+    {
+      "check": "catalog.csv: content (line endings folded to LF) matches SHA256SUMS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "catalog.csv: committed git blob matches SHA256SUMS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "history.csv: content (line endings folded to LF) matches SHA256SUMS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "history.csv: committed git blob matches SHA256SUMS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "stats.json: content (line endings folded to LF) matches SHA256SUMS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "stats.json: committed git blob matches SHA256SUMS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "val_answers.jsonl: content (line endings folded to LF) matches SHA256SUMS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "val_answers.jsonl: committed git blob matches SHA256SUMS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "val_questions.jsonl: content (line endings folded to LF) matches SHA256SUMS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "val_questions.jsonl: committed git blob matches SHA256SUMS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "wines.csv: content (line endings folded to LF) matches SHA256SUMS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "wines.csv: committed git blob matches SHA256SUMS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "history rows",
+      "pass": true,
+      "detail": "105143"
+    },
+    {
+      "check": "history ends before 2020-01-01",
+      "pass": true,
+      "detail": "2019-12-31 23:48:57"
+    },
+    {
+      "check": "Liked flag == (Rating >= 4.0)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "one row per (user, wine)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "history likes / users / wines match stats.json",
+      "pass": true,
+      "detail": "(57696, 10024, 990)"
+    },
+    {
+      "check": "1,007 wines, unique ids, no missing attribute",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "catalog has 911 wines sorted by WineID",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "catalog is a subset of wines",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "catalog HistoryLikes == likes counted from history.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "PopGroup head/tail counts match stats.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "every head wine has at least as many likes as every tail wine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "4,535 questions with unique ids and unique users",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "q['history'] == the user's liked wines in history.csv (same set)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "q['history'] is ordered oldest first",
+      "pass": true,
+      "detail": "4535/4535 identical order"
+    },
+    {
+      "check": "every question has >= 3 history likes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "exclude == every wine the user rated before 2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "q['candidates'] == catalog - exclude, in catalog order",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "no history wine is a candidate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "candidate counts (min, median, max) match stats.json",
+      "pass": true,
+      "detail": "[852, 901, 908]"
+    },
+    {
+      "check": "one answer per question",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "ground truth is among its question's candidates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "tail-answer count matches stats.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "history-length buckets match stats.json",
+      "pass": true,
+      "detail": "{'3-4': 1459, '5-6': 1222, '7-9': 1009, '10+': 845}"
+    },
+    {
+      "check": "validation halves: A (odd ids) 2,268 / B (even ids) 2,267",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "bundle candidate mask equals q['candidates']",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "[raw] shape 1007 x 1476",
+      "pass": true,
+      "detail": "(1007, 1476)"
+    },
+    {
+      "check": "[raw] rows aligned with sorted WineID of wines.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "[raw] rows L2-normalized, finite, non-negative",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "[raw] every history and candidate wine has a feature row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "[processed] shape 1007 x 1403",
+      "pass": true,
+      "detail": "(1007, 1403)"
+    },
+    {
+      "check": "[processed] rows aligned with sorted WineID of wines.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "[processed] rows L2-normalized, finite, non-negative",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "[processed] every history and candidate wine has a feature row",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "working-tree files with CRLF line endings (content otherwise identical): ['catalog.csv', 'history.csv', 'stats.json', 'val_answers.jsonl', 'val_questions.jsonl', 'wines.csv']"
+  ],
+  "summary": {
+    "total": 45,
+    "failed": 0
+  }
+}

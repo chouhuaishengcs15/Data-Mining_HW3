@@ -1,0 +1,192 @@
+{
+  "name": "P3-V1 fixed-weight hybrid (Content + Item-CF + Popularity)",
+  "selection_split": "Validation A (odd question ids), n=2268",
+  "selection_rule": "maximize NDCG@10 on Validation A; ties -> higher HR@10 -> higher MRR -> lexicographically smallest integer weights (a, b, c)",
+  "k": 10,
+  "grid": "alpha, beta, gamma in {0.0, 0.1, ..., 1.0}, sum 1 (66 integer triples / 10)",
+  "normalization": "per-question min-max over that question's candidates; branch set to 0 if max-min <= 1e-12",
+  "tie_break": "WineID ascending (PROVISIONAL, pending P4)",
+  "content": {
+    "pooling": "uniform mean of liked-wine vectors, then L2",
+    "recency": 0,
+    "processed_field_weights": "P2 DEFAULT_WEIGHTS",
+    "processed_tuned_field_weights": {
+      "type": 2.0,
+      "style": 0.5,
+      "grape": 0.0,
+      "food": 2.0,
+      "foodgroup": 0.5,
+      "abv": 0.5,
+      "country": 4.0,
+      "region": 0.5,
+      "winery": 1.0
+    }
+  },
+  "item_cf": {
+    "interaction": "binary Liked==1",
+    "similarity": "cosine over item columns",
+    "top_k": null,
+    "shrinkage": 0,
+    "dtype": "float64"
+  },
+  "popularity": "log(1 + HistoryLikes), history before 2020 only",
+  "strict_common_weights": {
+    "int": [
+      2,
+      6,
+      2
+    ],
+    "alpha": 0.2,
+    "beta": 0.6,
+    "gamma": 0.2,
+    "A_metrics": {
+      "HR@10": 0.19223985890652556,
+      "NDCG@10": 0.10028816285270539,
+      "MRR": 0.09016382275246457
+    },
+    "selected_on": "raw hybrid, Validation A",
+    "constraint": "alpha >= 0.1",
+    "applies_to": [
+      "M0_Hybrid_Raw",
+      "M1_Hybrid_Processed"
+    ]
+  },
+  "unrestricted_best_on_A": {
+    "raw": {
+      "int": [
+        2,
+        6,
+        2
+      ],
+      "alpha": 0.2,
+      "beta": 0.6,
+      "gamma": 0.2,
+      "A_metrics": {
+        "HR@10": 0.19223985890652556,
+        "NDCG@10": 0.10028816285270539,
+        "MRR": 0.09016382275246457
+      }
+    },
+    "processed": {
+      "int": [
+        2,
+        4,
+        4
+      ],
+      "alpha": 0.2,
+      "beta": 0.4,
+      "gamma": 0.4,
+      "A_metrics": {
+        "HR@10": 0.19223985890652556,
+        "NDCG@10": 0.100793333733975,
+        "MRR": 0.09082088192536494
+      }
+    },
+    "processed_tuned": {
+      "int": [
+        2,
+        6,
+        2
+      ],
+      "alpha": 0.2,
+      "beta": 0.6,
+      "gamma": 0.2,
+      "A_metrics": {
+        "HR@10": 0.1948853615520282,
+        "NDCG@10": 0.0999483956527303,
+        "MRR": 0.08872554871848652
+      }
+    }
+  },
+  "separately_tuned_weights": {
+    "raw": {
+      "int": [
+        2,
+        6,
+        2
+      ],
+      "alpha": 0.2,
+      "beta": 0.6,
+      "gamma": 0.2,
+      "A_metrics": {
+        "HR@10": 0.19223985890652556,
+        "NDCG@10": 0.10028816285270539,
+        "MRR": 0.09016382275246457
+      }
+    },
+    "processed": {
+      "int": [
+        2,
+        4,
+        4
+      ],
+      "alpha": 0.2,
+      "beta": 0.4,
+      "gamma": 0.4,
+      "A_metrics": {
+        "HR@10": 0.19223985890652556,
+        "NDCG@10": 0.100793333733975,
+        "MRR": 0.09082088192536494
+      }
+    },
+    "processed_tuned": {
+      "int": [
+        2,
+        6,
+        2
+      ],
+      "alpha": 0.2,
+      "beta": 0.6,
+      "gamma": 0.2,
+      "A_metrics": {
+        "HR@10": 0.1948853615520282,
+        "NDCG@10": 0.0999483956527303,
+        "MRR": 0.08872554871848652
+      }
+    }
+  },
+  "b2_content_pop_beta_on_A": {
+    "raw": 1.0,
+    "processed": 1.5,
+    "processed_tuned": 1.5
+  },
+  "b2_beta_grid": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    5.0
+  ],
+  "bootstrap": {
+    "n_boot": 2000,
+    "seed": 0
+  },
+  "inputs": {
+    "data/dataset/history.csv": {
+      "sha256_lf": "0863c1eaafe4d507ffb1f920e11ffc43b220c009bd98b738b8517eb20977f941"
+    },
+    "data/dataset/catalog.csv": {
+      "sha256_lf": "ffbc249b098790ac46fca99069ecfac704705f3301e870c29e2f31e5f88c1960"
+    },
+    "data/dataset/wines.csv": {
+      "sha256_lf": "1717551e3fe44664f6587d9f891b9391692eb0531d425c10b22f9179b2508e44"
+    },
+    "data/dataset/val_questions.jsonl": {
+      "sha256_lf": "d823d307db0086ee9cf793f011bd9a91b71fed678e7ecdcfc484529ea38b57d9"
+    },
+    "data/dataset/val_answers.jsonl": {
+      "sha256_lf": "d5595b1a530d2effbc3912162e3d8bc80a3cc40efa3362a088fb407eeadbf94d"
+    },
+    "EDA/processed/item_features_raw.npz": {
+      "sha256_bytes": "b9f46051e876de794378df517aea38caf5d968045b174a509bfb2b540edad838"
+    },
+    "EDA/processed/item_features_processed.npz": {
+      "sha256_bytes": "779910fbee4ae8837240edf84e1f91b3dde4cdf7d3c3fb3efed426fb7bfe6332"
+    }
+  },
+  "item_similarity_cache_key": "b77f7d057c2fdfc3a5b5a9fd532877a0f8c1b9cc31697378093b6bded77ac14c"
+}

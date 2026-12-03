@@ -1,0 +1,59 @@
+{
+  "note": "Wall time on one machine, one Python process, CPU only (NumPy BLAS may use several threads). Offline build and tuning are one-off costs; per-request cost is the latency block. Grid search is NOT part of per-request cost.",
+  "offline_build": {
+    "p2_feature_engineering_seconds_reported_by_P2": 0.47,
+    "feature_loading_seconds": {
+      "raw": 0.01582997900004557,
+      "processed": 0.011249601999224978,
+      "processed_tuned": 0.03605465000055119
+    },
+    "feature_loading_note": "raw / processed are read from P2's npz; processed_tuned is rebuilt with wine_kg.item_features",
+    "cf_matrix_build_seconds": 0.09649430599984044,
+    "cf_matrix": {
+      "users": 10024,
+      "items": 1007,
+      "likes": 57696
+    },
+    "load_questions_seconds": 0.18110935099957715
+  },
+  "tuning_validation_A": {
+    "grid_search_seconds": 5.946508051999444,
+    "weight_settings_evaluated": 198,
+    "note": "3 feature variants x 66 weight triples, on cached branch scores"
+  },
+  "batch_scoring_all_4535_validation_questions": {
+    "content_seconds_per_variant": {
+      "raw": 3.601672006992885,
+      "processed": 3.363473419994989,
+      "processed_tuned": 3.3571007090349667
+    },
+    "item_cf_seconds": 0.29170769297343213,
+    "normalize_seconds": 0.17406972000026144,
+    "evaluate_and_rank_14_models_seconds": 2.4694049990002895
+  },
+  "inference_M1_single_question_api": {
+    "questions": 4535,
+    "total_seconds": 4.041086073997576,
+    "latency_ms_mean": 0.8910884396907555,
+    "latency_ms_p50": 0.8668520003993763,
+    "latency_ms_p95": 1.108146000206034,
+    "latency_ms_max": 6.589116000213835,
+    "includes": "profile, content cosine, CF lookup, popularity, 3 min-max, fusion, full sort of ~900 candidates"
+  },
+  "analysis": {
+    "bootstrap_seconds": 1.31753539500005,
+    "write_rankings_seconds": 26.95527820799998
+  },
+  "money_usd": 0,
+  "llm_tokens": 0,
+  "gpu": "none",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "note": "P2 pins pandas==3.1.1 (EDA/requirements.txt); this run used the versions listed here."
+  }
+}

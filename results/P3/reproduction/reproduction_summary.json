@@ -1,0 +1,62 @@
+{
+  "protocol": "P2 original rules: +1e-6*pop tie term, pessimistic rank, tuned on A (odd ids), reported on B (even ids)",
+  "tuned_field_weights": {
+    "p2_original": {
+      "type": 2.0,
+      "style": 0.5,
+      "grape": 0.0,
+      "food": 2.0,
+      "foodgroup": 0.5,
+      "abv": 0.5,
+      "country": 4.0,
+      "region": 0.5,
+      "winery": 1.0
+    },
+    "p3_reimplementation": {
+      "type": 2.0,
+      "style": 0.5,
+      "grape": 0.0,
+      "food": 2.0,
+      "foodgroup": 0.5,
+      "abv": 0.5,
+      "country": 4.0,
+      "region": 0.5,
+      "winery": 1.0
+    },
+    "match": true
+  },
+  "beta_tuned_on_A": {
+    "p2_original": {
+      "raw": 1.0,
+      "processed (default weights)": 1.5,
+      "processed (weights tuned on A)": 1.5
+    },
+    "p3_reimplementation": {
+      "raw": 1.0,
+      "processed (default weights)": 1.5,
+      "processed (weights tuned on A)": 1.5
+    },
+    "match": true
+  },
+  "cells_compared": 105,
+  "cells_differing_rerun_vs_original": 6,
+  "cells_differing_p3_vs_original": 6,
+  "cells_differing_p3_vs_rerun": 0,
+  "max_absdiff_p3_vs_original": 0.0002,
+  "max_absdiff_rerun_vs_original": 0.0002,
+  "near_ties_content_only": {
+    "raw": {
+      "B_questions_with_near_tie_at_answer": 1584,
+      "B_mean_near_tied_candidates": 6.255844728716365
+    },
+    "processed (default weights)": {
+      "B_questions_with_near_tie_at_answer": 962,
+      "B_mean_near_tied_candidates": 1.144684605205117
+    },
+    "processed (weights tuned on A)": {
+      "B_questions_with_near_tie_at_answer": 1155,
+      "B_mean_near_tied_candidates": 1.3396559329510367
+    }
+  },
+  "runtime_seconds": 15.1
+}
