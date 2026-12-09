@@ -1,0 +1,229 @@
+{
+  "records": [
+    {
+      "model": "Random",
+      "family": "Non-personalized lower bound",
+      "setting": "uniform random (5 seeds)",
+      "n_seeds": 5,
+      "valA_NDCG@10": 0.005012450304519324,
+      "valB_HR@10": 0.009263343625937361,
+      "valB_NDCG@10": 0.004401434713783408,
+      "valB_MRR": 0.007944148698005896,
+      "valB_NDCG@10_head": 0.004712773684080308,
+      "valB_NDCG@10_tail": 0.003485285952492356,
+      "valB_tail_hits": 4.6,
+      "valB_Coverage@10": 1.0,
+      "valB_TailShare@10": 0.804093515659462,
+      "valB_HR@10_std": 0.0028244923852813624,
+      "valB_NDCG@10_std": 0.0015840559664443631,
+      "build_sec": 0.0,
+      "infer_ms_per_q": 0.0029731054904294646
+    },
+    {
+      "model": "UserCF",
+      "family": "Neighborhood CF (User-based)",
+      "setting": "cosine, top_k=200, shrink=0.0",
+      "n_seeds": 1,
+      "valA_NDCG@10": 0.10031314994729791,
+      "valB_HR@10": 0.20599911777679752,
+      "valB_NDCG@10": 0.10385205302599027,
+      "valB_MRR": 0.08954689525120728,
+      "valB_NDCG@10_head": 0.1391445651358865,
+      "valB_NDCG@10_tail": 0.0,
+      "valB_tail_hits": 0,
+      "valB_Coverage@10": 0.1734357848518112,
+      "valB_TailShare@10": 0.0020291133656815175,
+      "valB_HR@10_std": 0.0,
+      "valB_NDCG@10_std": 0.0,
+      "build_sec": 0.007311334018595517,
+      "infer_ms_per_q": 0.09210787386486621
+    },
+    {
+      "model": "PureSVD",
+      "family": "Matrix Factorization (Spectral SVD)",
+      "setting": "TruncatedSVD, d=16",
+      "n_seeds": 1,
+      "valA_NDCG@10": 0.08449527841815373,
+      "valB_HR@10": 0.14997794441993825,
+      "valB_NDCG@10": 0.07443886147638168,
+      "valB_MRR": 0.06791212052884467,
+      "valB_NDCG@10_head": 0.09973575589063668,
+      "valB_NDCG@10_tail": 0.0,
+      "valB_tail_hits": 0,
+      "valB_Coverage@10": 0.10318331503841932,
+      "valB_TailShare@10": 0.0,
+      "valB_HR@10_std": 0.0,
+      "valB_NDCG@10_std": 0.0,
+      "build_sec": 0.0202634169254452,
+      "infer_ms_per_q": 0.0016961228246199914
+    },
+    {
+      "model": "BPR_MF",
+      "family": "Matrix Factorization (Pairwise BPR)",
+      "setting": "d=64, lr=0.05, reg=0.02, epochs=50 (3 seeds)",
+      "n_seeds": 3,
+      "valA_NDCG@10": 0.08387570704724123,
+      "valB_HR@10": 0.18747243052492282,
+      "valB_NDCG@10": 0.09097543345142346,
+      "valB_MRR": 0.0795780070075844,
+      "valB_NDCG@10_head": 0.12189202578863888,
+      "valB_NDCG@10_tail": 0.0,
+      "valB_tail_hits": 0.0,
+      "valB_Coverage@10": 0.16209293816319062,
+      "valB_TailShare@10": 0.00047051904131745334,
+      "valB_HR@10_std": 0.006361801985820888,
+      "valB_NDCG@10_std": 0.0025677443664842746,
+      "build_sec": 4.0280802086927,
+      "infer_ms_per_q": 0.0017233767766794356
+    }
+  ],
+  "tuning_logs": {
+    "UserCF": [
+      {
+        "top_k": 20,
+        "shrink": 0.0,
+        "valA_NDCG@10": 0.06829140948326211,
+        "valA_HR@10": 0.13095238095238096
+      },
+      {
+        "top_k": 20,
+        "shrink": 10.0,
+        "valA_NDCG@10": 0.07807284181968702,
+        "valA_HR@10": 0.15123456790123457
+      },
+      {
+        "top_k": 50,
+        "shrink": 0.0,
+        "valA_NDCG@10": 0.08244843273952648,
+        "valA_HR@10": 0.15608465608465608
+      },
+      {
+        "top_k": 50,
+        "shrink": 10.0,
+        "valA_NDCG@10": 0.09004571441887657,
+        "valA_HR@10": 0.17989417989417988
+      },
+      {
+        "top_k": 100,
+        "shrink": 0.0,
+        "valA_NDCG@10": 0.09615850801269613,
+        "valA_HR@10": 0.19223985890652556
+      },
+      {
+        "top_k": 100,
+        "shrink": 10.0,
+        "valA_NDCG@10": 0.09598319650360711,
+        "valA_HR@10": 0.1935626102292769
+      },
+      {
+        "top_k": 200,
+        "shrink": 0.0,
+        "valA_NDCG@10": 0.10031314994729791,
+        "valA_HR@10": 0.19797178130511464
+      },
+      {
+        "top_k": 200,
+        "shrink": 10.0,
+        "valA_NDCG@10": 0.09733833331843213,
+        "valA_HR@10": 0.19444444444444445
+      },
+      {
+        "top_k": null,
+        "shrink": 0.0,
+        "valA_NDCG@10": 0.0932400923931923,
+        "valA_HR@10": 0.18298059964726632
+      },
+      {
+        "top_k": null,
+        "shrink": 10.0,
+        "valA_NDCG@10": 0.09457349742396577,
+        "valA_HR@10": 0.1865079365079365
+      }
+    ],
+    "PureSVD": [
+      {
+        "n_factors": 8,
+        "valA_NDCG@10": 0.08334579820602732,
+        "valA_HR@10": 0.1728395061728395
+      },
+      {
+        "n_factors": 16,
+        "valA_NDCG@10": 0.08449527841815373,
+        "valA_HR@10": 0.16490299823633156
+      },
+      {
+        "n_factors": 32,
+        "valA_NDCG@10": 0.0693543815012564,
+        "valA_HR@10": 0.13271604938271606
+      },
+      {
+        "n_factors": 64,
+        "valA_NDCG@10": 0.04616359280334506,
+        "valA_HR@10": 0.09215167548500881
+      },
+      {
+        "n_factors": 128,
+        "valA_NDCG@10": 0.02551368095360171,
+        "valA_HR@10": 0.047619047619047616
+      }
+    ],
+    "BPR_MF": [
+      {
+        "n_factors": 32,
+        "reg": 0.005,
+        "n_epochs": 25,
+        "valA_NDCG@10": 0.06078651847735359,
+        "valA_HR@10": 0.12918871252204586
+      },
+      {
+        "n_factors": 32,
+        "reg": 0.005,
+        "n_epochs": 50,
+        "valA_NDCG@10": 0.07313567892348134,
+        "valA_HR@10": 0.15696649029982362
+      },
+      {
+        "n_factors": 32,
+        "reg": 0.02,
+        "n_epochs": 25,
+        "valA_NDCG@10": 0.05884558497319748,
+        "valA_HR@10": 0.1247795414462081
+      },
+      {
+        "n_factors": 32,
+        "reg": 0.02,
+        "n_epochs": 50,
+        "valA_NDCG@10": 0.08093828825595717,
+        "valA_HR@10": 0.1710758377425044
+      },
+      {
+        "n_factors": 64,
+        "reg": 0.005,
+        "n_epochs": 25,
+        "valA_NDCG@10": 0.07027507429471333,
+        "valA_HR@10": 0.14506172839506173
+      },
+      {
+        "n_factors": 64,
+        "reg": 0.005,
+        "n_epochs": 50,
+        "valA_NDCG@10": 0.08044481231087335,
+        "valA_HR@10": 0.16666666666666666
+      },
+      {
+        "n_factors": 64,
+        "reg": 0.02,
+        "n_epochs": 25,
+        "valA_NDCG@10": 0.06907000934875886,
+        "valA_HR@10": 0.14682539682539683
+      },
+      {
+        "n_factors": 64,
+        "reg": 0.02,
+        "n_epochs": 50,
+        "valA_NDCG@10": 0.08295287501881493,
+        "valA_HR@10": 0.17019400352733685
+      }
+    ]
+  }
+}
