@@ -1,0 +1,6 @@
+# P5 analysis and optional benchmark
+numpy
+pandas
+scipy
+matplotlib
+openpyxl
